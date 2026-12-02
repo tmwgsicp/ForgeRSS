@@ -687,6 +687,7 @@ CNINFO_DOWNLOAD_PDF=true                            # PDF 自动下载（默认 
 
 - **GitHub Issues**: [提交问题](https://github.com/tmwgsicp/ForgeRSS/issues)
 - **邮箱**: creator@waytomaster.com
+- **托管版**: 订阅抓回来之后想消化、记住、写出来？试试 [Forgebrain](https://forgebrain.waytomaster.com/?utm_source=github&utm_medium=readme&utm_campaign=forgerss)，把订阅蒸馏成能对话的 Skill
 
 ---
 
