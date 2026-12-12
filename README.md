@@ -53,7 +53,7 @@
 | **IDSociety Science Speaks** | [订阅](https://cdn.jsdelivr.net/gh/tmwgsicp/ForgeRSS@main/feeds/feed_idsociety.xml) |
 | **巨潮资讯网公司公告** | [订阅](https://cdn.jsdelivr.net/gh/tmwgsicp/ForgeRSS@main/feeds/feed_cninfo_announcements.xml) |
 | **小宇宙播客（示例订阅）** | [订阅](https://cdn.jsdelivr.net/gh/tmwgsicp/ForgeRSS@main/feeds/feed_xiaoyuzhou.xml) |
-| **雪球用户动态（示例订阅）** | [订阅](https://cdn.jsdelivr.net/gh/tmwgsicp/ForgeRSS@main/feeds/feed_xueqiu_user.xml) |
+| **雪球用户动态** | 需本地运行（见下方说明） |
 | **国家药监局药品公告** | 需本地运行（见下方说明） |
 | **知乎热榜** | 需本地运行（见下方说明） |
 | **知乎用户动态** | 需本地运行（见下方说明） |
@@ -90,7 +90,7 @@
 | **快手用户** | 社交媒体 | **DrissionPage + 登录 + CDP** | `feed_kuaishou_user.xml` | **手动** | **仅本地** |
 | **微博用户** | 社交媒体 | **DrissionPage + 登录** | `feed_weibo_user.xml` | **手动** | **仅本地** |
 | 小宇宙播客 | 播客 | curl_cffi (Next.js SSR) | `feed_xiaoyuzhou.xml` | 6小时 | **CI/本地** |
-| 雪球用户 | 金融 | DrissionPage headless（无登录） | `feed_xueqiu_user.xml` | 6小时 | **CI/本地** |
+| 雪球用户 | 金融 | DrissionPage headless（无登录） | `feed_xueqiu_user.xml` | **手动** | **仅本地**（GitHub 机房 IP 被雪球拦截） |
 
 ---
 

@@ -32,11 +32,6 @@ env:
   # 不下载 mp3（CI 不持久化 downloads/）。Fork 后改成你自己关心的播客即可。
   XIAOYUZHOU_PODCAST_ID: ${{ vars.XIAOYUZHOU_PODCAST_ID || '63b7c6697dcc05cd33b51cd5' }}
   XIAOYUZHOU_DOWNLOAD_AUDIO: 'false'
-  # Xueqiu: 默认订阅一个示例账号作为 CI demo（用户 fork 后可改）
-  # 这里用「证券日报」(uid=8353550788) — 机构号高频更新，适合验证抓取健康。
-  # 无需登录，DrissionPage headless 直接过 Aliyun WAF。
-  XUEQIU_USER_ID: ${{ vars.XUEQIU_USER_ID || '8353550788' }}
-  XUEQIU_MAX_POSTS: '20'
 
 jobs:
   generate:
@@ -64,7 +59,11 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # A failing source must not block the feeds that did update: keep going,
+      # commit what succeeded, and fail the run at the end so it stays visible.
       - name: Run feed generators
+        id: generate
+        continue-on-error: true
         env:
           MAX_ARTICLES: ${{ github.event.inputs.max_articles || env.MAX_ARTICLES }}
         run: |
@@ -90,3 +89,9 @@ jobs:
             git commit -m "Update RSS feeds [skip ci]"
             git push
           fi
+
+      - name: Report failed generators
+        if: steps.generate.outcome == 'failure'
+        run: |
+          echo "::error::Some feed generators failed; see the 'Run feed generators' step. Feeds that succeeded were committed."
+          exit 1

@@ -23,6 +23,11 @@ from generators.http_utils import smart_fetch, parse_date
 logger = logging.getLogger(__name__)
 
 
+def _unescape(text: str) -> str:
+    """Undo the JSON-in-JS escaping used in the flight data."""
+    return re.sub(r'\\(.)', r'\1', text)
+
+
 class AnthropicEngineeringGenerator(BaseFeedGenerator):
     """RSS feed generator for Anthropic Engineering Blog."""
     
@@ -52,74 +57,82 @@ class AnthropicEngineeringGenerator(BaseFeedGenerator):
         return self._parse_from_nextjs_data(html)
     
     def _parse_from_nextjs_data(self, html: str) -> list[Article]:
-        """Parse articles from Next.js embedded JSON data."""
+        """Parse articles from the Next.js flight data embedded in the page.
+
+        The page links its posts under /research/ (older ones under
+        /engineering/), and the flight data holds two object shapes whose key
+        order differs. So the post list comes from the page links plus objects
+        tagged with the Engineering category, and each post's metadata is read
+        from the data between its slug and the next slug.
+        """
         soup = BeautifulSoup(html, "html.parser")
-        articles = []
-        
-        # Find the Next.js script tag containing article data
-        script_tag = None
-        for script in soup.find_all("script"):
-            if script.string and "publishedOn" in script.string and "engineeringArticle" in script.string:
-                script_tag = script
-                break
-        
-        if not script_tag:
-            self.logger.warning("Could not find Next.js data script, falling back to HTML parsing")
+        data = "".join(s.string or "" for s in soup.find_all("script") if s.string and "publishedOn" in s.string)
+        if not data:
+            self.logger.warning("No Next.js page data, falling back to HTML parsing")
             return self._parse_from_html(soup)
-        
-        script_content = script_tag.string
-        
-        # Extract article data from the escaped JSON
-        # Pattern: publishedOn, slug, title
-        pattern = r'\\"publishedOn\\":\\"([^"]+?)\\",\\"slug\\":\{[^}]*?\\"current\\":\\"([^"]+?)\\"'
-        matches = re.findall(pattern, script_content)
-        
-        self.logger.info(f"Found {len(matches)} articles from JSON data")
-        
-        for published_date, slug in matches:
-            try:
-                link = f"https://www.anthropic.com/engineering/{slug}"
-                
-                # Find title and summary for this slug
-                slug_pos = script_content.find(f'\\"current\\":\\"{slug}\\"')
-                if slug_pos == -1:
-                    continue
-                
-                search_section = script_content[slug_pos:slug_pos + 2000]
-                
-                # Extract title
-                title_match = re.search(r'\\"title\\":\\"(.*?)(?<!\\)\\"', search_section)
-                title = title_match.group(1) if title_match else slug.replace("-", " ").title()
-                
-                # Unescape title
-                title = re.sub(r'\\(.)', r'\1', title)
-                
-                # Extract summary
-                summary = None
-                summary_match = re.search(r'\\"summary\\":\\"(.*?)(?<!\\)\\"', search_section)
-                if summary_match:
-                    summary = re.sub(r'\\(.)', r'\1', summary_match.group(1))
-                
-                # Parse date
-                date = parse_date(published_date)
-                if not date:
-                    date = stable_fallback_date(link)
-                
-                articles.append(Article(
-                    url=link,
-                    title=title,
-                    published_at=date,
-                    summary=summary or title,
-                    category="Engineering",
-                ))
-                
-            except Exception as e:
-                self.logger.warning(f"Error parsing article {slug}: {e}")
+
+        slugs = []
+        for a in soup.select('a[href^="/research/"], a[href^="/engineering/"]'):
+            slug = a.get("href", "").rstrip("/").rsplit("/", 1)[-1]
+            if slug and slug not in ("research", "engineering") and slug not in slugs:
+                slugs.append(slug)
+        for m in re.finditer(r'\\"publishedOn\\":\\"[0-9-]+\\",\\"category\\":\\"Engineering\\"', data):
+            obj = data[data.rfind('{\\"_id\\":', 0, m.start()):m.end()]
+            sm = re.search(r'\\"current\\":\\"([^"\\]+)\\"', obj)
+            if sm and sm.group(1) not in slugs:
+                slugs.append(sm.group(1))
+
+        articles = []
+        for slug in slugs:
+            meta = self._slug_metadata(data, slug)
+            if not meta:
                 continue
-        
-        self.logger.info(f"Extracted {len(articles)} articles")
+            published_on, title, summary = meta
+            # /engineering/<slug> redirects to the current location; keep it
+            # stable so existing feed items keep their identity.
+            link = f"https://www.anthropic.com/engineering/{slug}"
+            articles.append(Article(
+                url=link,
+                title=(title or slug.replace("-", " ").title()).strip(),
+                published_at=parse_date(published_on) or stable_fallback_date(link),
+                summary=summary or title,
+                category="Engineering",
+            ))
+
+        if not articles:
+            self.logger.warning("No articles in page data, falling back to HTML parsing")
+            return self._parse_from_html(soup)
+
+        articles.sort(key=lambda a: a.published_at, reverse=True)
+        self.logger.info(f"Extracted {len(articles)} articles from page data")
         return articles
-    
+
+    @staticmethod
+    def _slug_metadata(data: str, slug: str) -> Optional[tuple[str, str, str]]:
+        """Return (publishedOn, title, summary) for the richest object of a slug."""
+        best = None
+        marker = '\\"current\\":\\"' + slug + '\\"'
+        pos = data.find(marker)
+        obj_marker = '\\"_type\\":\\"article\\"'
+        while pos != -1:
+            # Bound the lookup to this article object: from its type marker to
+            # the next article's, since publishedOn may sit before or after the slug.
+            start = data.rfind(obj_marker, 0, pos)
+            nxt = data.find(obj_marker, pos)
+            window = data[max(start, 0):nxt if nxt != -1 else len(data)]
+            date_m = re.search(r'\\"publishedOn\\":\\"([0-9-]+)\\"', window)
+            if date_m:
+                after = re.search(re.escape(marker) + r'\},\\"title\\":\\"(.*?)(?<!\\\\)\\"', window)
+                before = re.search(r'\\"title\\":\\"((?:(?!\\"title\\").)*?)(?<!\\\\)\\",\\"slug\\":\{[^{}]*$', data[max(start, pos - 600, 0):pos])
+                title = _unescape((after or before).group(1)) if (after or before) else ""
+                sum_m = re.search(r'\\"summary\\":\\"(.*?)(?<!\\\\)\\"', window)
+                summary = _unescape(sum_m.group(1)).strip() if sum_m else ""
+                cand = (date_m.group(1), title, summary)
+                if best is None or (summary and not best[2]) or (title and not best[1]):
+                    best = cand
+            pos = data.find(marker, pos + len(marker))
+        return best
+
     def _parse_from_html(self, soup: BeautifulSoup) -> list[Article]:
         """Fallback: parse articles from HTML links."""
         articles = []

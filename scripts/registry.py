@@ -78,6 +78,8 @@ DESKTOP_ONLY_GENERATORS = {
     "zsxq_topics",
     "douyin_user",
     "kuaishou_user",
+    # Xueqiu blocks GitHub Actions datacenter IPs (0 posts since 2026-09); run it locally.
+    "xueqiu_user",
     "weibo_user",
 }
 
