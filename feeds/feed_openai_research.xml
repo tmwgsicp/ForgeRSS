@@ -5,7 +5,7 @@
 <link>https://openai.com/news/research/?limit=100</link>
 <description>Latest research news and updates from OpenAI</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 12:30:06 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:52:14 +0000</lastBuildDate>
 <generator>ForgeRSS</generator>
 <atom:link href="https://openai.com/news/research/?limit=100" rel="self" type="application/rss+xml"/>
 <image>
@@ -19,262 +19,242 @@
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Expanding what you can build with AI.
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+AA Intelligence Index v5.0.2通用能力
 
-Vals Inde...</p><div style="font-size:16px;line-height:1.8;color:#333">Expanding what you can build with AI.
+Terminal-Bench 4.1智能体编程
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+FrontierCode-AA 2.0智能体编程
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+Vals Code Migration v1.1智能体编程
 
-Vals Index v2.3Professional work
+Terminal-Bench-Science 0.1科学研究
 
-AA Intelligence Index v5.0.2General capabilities
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-Terminal-Bench 4.1Agentic coding
+Julius DeepFinance交易分析
 
-FrontierCode-AA 2.0Agentic coding
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-Vals Code Migration v1.1Agentic coding
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-Terminal-Bench-Science 0.1Scientific research
+AA Intelligence Index v5.0.2通用能力
 
-Harvey Legal Agent Benchmark-AA v1.1Multi-step legal tasks
+Terminal-Bench 4.1智能体编程
 
-Julius DeepFinanceDeal analysis
+FrontierCode-AA 2.0智能体编程
 
-Data Science (internal)Business data analysis
+Vals Code Migration v1.1智能体编程
 
-At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+Terminal-Bench-Science 0.1科学研究
 
-We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.
+Julius DeepFinance交易分析
 
-And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键基准测试中的得分均最高，单项任务成本则最低。
 
-Software and hardware engineering
+面向 ChatGPT Plus、Pro 和 Business 用户，我们将 GPT-6.3 Astra 的使用额度提升至 GPT-6.2 Astra 的 3 倍，让更多人能用我们的前沿模型处理更多工作。 在 API 中，我们将标准模式和快速模式的处理速度均提升了 25%，使 GPT-6.3 Astra 成为我们迄今速度最快的前沿模型。
 
-Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.
+GPT-6.3 Astra 也是更出色的协作伙伴：它表达清晰，能有效利用你提供的上下文，也更懂你的意思。 早期测试者尤其欣赏它平易近人的交流方式，即使在探讨复杂想法时也是如此。
 
-Pocket Arcade ↗⁠(opens in a new window)
+此外，Astra 首次具备了直接感知动态和声音的能力。 这让它能够理解话语、音频和动作之间的关系，捕捉转写文本或静止画面中遗漏的细节。
 
-GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.
+内部设计师和早期测试者发现，GPT-6.3 Astra 的前端设计风格更有创意，响应式表现也更出色。 针对 855 条网站提示词进行评审时，在近五分之四的对比中，评审者更喜欢 GPT‑6.3 Astra 构建的网站，而非 GPT‑6.2 Astra 构建的网站。
 
-GPT‑6.3 Astra sets a new high of 89.6% on the Vals AICode Migration⁠(opens in a new window)benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.
+GPT‑6.3 Astra 更善于借鉴团队开发和测试类似功能的方式，并遵循项目约定。 它也更善于判断何时需要开发者介入。 如果某项测试无法运行，Astra 更有可能自行排查并解决问题。
 
-We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.
+GPT‑6.3 Astra 在 Vals AI 的代码迁移⁠（在新窗口中打开）基准测试中以 89.6% 的成绩创下新高。该测试衡量模型能否在不改变程序功能的前提下，用另一种语言重写程序。 一位早期测试者仅用一条提示词，就让 Astra 构建了一个将游戏移植到 Apple 设备的工具。 该工具能将用于 DirectX 和 Vulkan 的着色器（实现水面倒影等视觉效果的代码）转换为适用于 Apple 图形 API Metal 的形式。
 
-We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words.
+我们将 GPT-6.3 Astra 交给 AMD 工程师，让他们在日常使用的高难度工程工作流程中试用。 GPT-6.3 Astra 能快速处理要求严苛的硬件任务，并在需要更多上下文时提出有用的问题。 这必将成为我们在日常工程工作中选用的模型。
 
-GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work withMazda⁠.
+我们发现，GPT-6.3 Astra 的效率明显高于同类前沿模型，只需近一半的 Token 和更短的时间，就能获得相同甚至更好的结果。 在日常工作中，我们切实感受到它更智能、速度更快、成本更低。 它直奔主题，说话从不拐弯抹角。
 
-Converting 3D models to technical drawing
+GPT-6.3 Astra 在机械工程、电气工程和仿真等领域，为专业工程能力树立了新标准。 Astra 能承担更复杂的工程任务，也更善于将任务执行到底。 凭借更强的 3D 视觉理解能力和更丰富的工程知识，Astra 能够承担各类耗时任务，包括将 3D 模型转换为 2D 工程图、设计复杂电路板的布局，以及处理高密度装配体。 它也更善于在工程项目的多个阶段开展工作，包括运行仿真，并根据结果优化设计，以提升效率和性能。我们近期介绍与马自达⁠的合作时，就重点展示了这方面的能力。
 
-GPT-6.3 Astra is more capable at laborious mechanical engineering workflows like converting 3D models to 2D technical drawings.
+此前，我们的模型一直依靠工具分析音视频记录，例如转写语音或提取视频中的单帧画面。 GPT‑6.3 Astra 可以像处理文本和图像一样，直接将声音作为 Token 处理，从而捕捉转写文本可能遗漏的说话人语气变化和背景声音。 在视频中，Astra 能捕捉静止画面中难以察觉的细微动作，并理解声音与画面动作之间的对应关系。
 
-Visual and audio intelligence
+GPT‑6.3 Astra 还可以对视频帧进行联合编码，这种压缩方式比逐帧处理使用的 Token 更少。 这让视频分析速度更快、成本更低。 为了捕捉可能遗漏的细节，Astra 还可以自行判断何时需要以更高帧率重看一小时视频中的几秒片段，或再听一遍简短的对话。
 
-Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.
+LVBench 测试模型针对时长一小时的视频回答问题的能力。
 
-GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.
+我们向 GPT‑6.3 Astra 提供了一段 AI 生成的网球对拉视频，画面采用发球者身后的单一机位视角。 通过聆听每次球拍击球声，并观察球员和球的运动，Astra 重建了球的三维轨迹，包括显示球越网高度的透视图，以及显示球落点的俯视图。
 
-LVBench tests how well models answer questions about hour-long videos.
+模型利用 AI 生成视频中的每次击球声和球的运动，估算球的三维轨迹。 Astra 在原视频中添加了黄色轨迹，并为同一段对拉创建了两个新视图。
 
-We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.
+OpenAI 的视频感知能力将视觉推理与音频理解相结合，在分析口型与声音的同步情况、识别说话人及分析镜头运动等方面表现突出。 我们认为，这款模型对创意和营销专业人士具有切实的应用潜力。
 
-Reconstructing a tennis rally
+面对有关我们平台视频的高难度问题，OpenAI 的视频感知能力给出了可靠的回答，令我们印象深刻。 它捕捉到了创作者关心的细节，包括谁说了什么、画面中的文字和细微动作。 我们正在为 Magnific 开发视频问答功能，而这种对细节的把握正是我们所追求的。
 
-The model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D. Astra added the yellow trail to the original video and created two new views of the same rally.
+在 Higgsfield，我们相信 AI 能帮助创作者和广告从业者更快地将想法呈现在屏幕上，同时让他们始终掌握创作主导权。 在我们的测试中，OpenAI 的视频感知能力在捕捉仅在动态画面中显现的细节方面表现最佳，例如镜头快速掠过产品标签时，观众来不及看清的内容。 这意味着可以减少常规剪辑所耗费的时间，将更多时间用于创意构思。
 
-OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model.
+我们的客户希望 Fin Voice 能正确读出他们的姓名和产品术语。 在我们的二选一英语发音测试中，OpenAI 的音频感知功能对 215 个片段中的 204 个给出了与人工一致的判断，并正确判断了全部 30 个经过电话音频压缩的片段。 这有望帮助我们检查更多通话中的这些发音，而无需人工逐一听取片段。
 
-We were impressed by how reliably OpenAI’s video perception answered tough questions about videos from our platform. It picked up details that matter to creators, from who said what to on-screen text and subtle motion. That’s the level of detail we’re looking for as we build video Q&A into Magnific.
+OpenAI 在 Responses API 中提供的音频感知能力，让我们能够在音频层面评估语音智能体。 大多数评估仍依赖转写文本，可能遗漏录音中清晰可辨的抢话、长时间沉默、语气不当和背景声音问题。 直接通过音频评估这些情况，相比基于转写文本的测试是一个重大进步。
 
-At Higgsfield, we believe AI can help creators and advertisers bring their ideas to the screen faster while keeping them in the director’s seat. In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it. That means less time on routine edits and more time on creative concepts.
+GPT‑6.3 Astra 是我们迄今最能提升创作效率的模型，在营销、设计、游戏和娱乐等领域能产出质量更高的作品。 这款模型在视频和动画的创作与编辑方面有了显著提升：视觉推理和编程能力的进步，让它能更忠实地遵循分镜脚本，让动作表现更加自然，并根据你的构想对场景进行精准修改。 它能够打造生动的世界，让故事、节奏和对白协调一致，帮助更多人将构想变为现实。
 
-Our customers expect Fin Voice to pronounce their names and product terms correctly. In our two-choice English pronunciation test, OpenAI’s audio perception matched human judgments on 204 of 215 clips and got all 30 phone-compressed clips right. That could help us check those pronunciations across more calls without listening to every clip by hand.
+在 OpenAI，我们的产品团队一直在使用 6.3 Astra，从一条描述想法的消息出发，完成从制作可用原型到生成带解说演示的全过程；营销团队则用它将分镜脚本变成生动的作品。
 
-OpenAI’s audio perception in the Responses API makes it possible to evaluate voice agents at the audio layer. Most evaluations still rely on the transcript, which can miss talk-overs, long silences, tone mismatches, and background issues that are clear in the recording. Evaluating those moments directly from the audio is a big step up from transcript-based testing.
+GPT‑6.3 Astra 能在多个学科领域解决更高难度的问题，并交付更完善的工作成果。 它更善于在长期项目中持续跟进重要细节，并将文档、图像、视频以及 Slack 等应用中的信息关联起来。
 
-Creating and communicating with video
+GPT‑6.3 Astra 能更可靠地处理复杂的投资银行和金融建模工作。 在识别驱动公司业绩的因素、发现财务文件中的细微规律，以及解释这些规律对投资者的意义方面，它展现出更强的判断力。
 
-GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life.
+它还将为面向法律事务的 Astra⁠提供支持，该产品将模型与专用指令及搜索工具相结合，帮助法律专业人士查找相关判例法、起草法律文书并开展法律研究。
 
-At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life.
+在 Ramp Inspect 中解决实际问题，往往意味着要将文档和规格说明中的内容，与照片和视频中看到的信息联系起来。 在我们的新基准测试中，OpenAI 的 GPT-6.3 Astra 排名第一，Token 使用效率达到最接近的竞争对手的 5 倍。 最令我们印象深刻的是，它在没有收到要求的情况下，主动制作了一段短视频，一步步向我们讲解解决方案。
 
-GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack.
+GPT-6.3 Astra 在内容生成方面实力惊人，带来了我们迄今所见最大的质量飞跃。 在与其他模型的对比测试中，它不仅在质量上通过了基准测试，Token 使用效率也极高。
 
-GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors.
+GPT-6.3 Astra 相比 GPT-6.2 Astra 有了大幅提升。 它让我重新感受到 OpenAI 模型那些令我喜爱的特质：快速、可靠、价格实惠，而且注重行动。 它们直奔主题，把工作做好。 Astra 重新展现了这些特质，这让我非常振奋。
 
-It will also powerAstra for Law⁠, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research.
+GPT-6.3 Astra 在长程任务中提取先前信息的能力有所提升。 与以往模型相比，它在投资和私人信贷工作流程中，能更全面地识别事实之间的微妙关联。
 
-Solving real-world problems in Ramp Inspect often means connecting what’s written in documents and specs with what we see in photos and video. On our new benchmark, OpenAI’s GPT-6.3 Astra ranked first, with 5x the token efficiency of the nearest competitor. What impressed us most was that, without being asked, it created a short video walking us through the solution step by step.
+随着 GPT‑6.3 Astra 的推出，我们在 Codex 和 Responses API 中引入了持续模式。 持续模式让 Astra 有更多时间处理单个请求，甚至超过它在 Max 推理强度下通常花费的时间。 它可以独立工作数小时，有时甚至超过一天，不断审视自身假设，并利用每次尝试中获得的经验改进下一次尝试。
 
-GPT-6.3 Astra has been a monster for content generation and is the biggest leap in quality we’ve seen so far. Testing it against other models, it’s not just passing the benchmarks on quality, it’s super efficient with token consumption.
+制作动画时，Astra 可以构建自定义渲染器，并不断微调光照，直到视觉效果完美。 开发游戏时，它可以模拟数千次完整游玩过程，发现并解决难度突然飙升的问题。
 
-GPT-6.3 Astra is a big step up from GPT-6.2 Astra. It brings back what I love about OpenAI’s models: they’re fast, reliable, inexpensive, and action-oriented. They get to the point and do the work. Astra brings that back in a way I’m thrilled to see.
+在两项难度最高的内部评估中，我们看到了额外时间带来的益处。 在每道题最多允许用时 24 小时的条件下，GPT‑6.3 Astra 在持续模式下完成了一组高难度数学研究问题的测试，得分为 78.5%，高于 Max 推理强度下的 67.3%。这些问题在最初提出时均尚未解决。 在我们的 KernelGen 1P 基准测试中，它的得分从 Max 推理强度下的 60.8% 提升至 76.5%；该测试衡量的是为定制 AI 硬件编写正确、高性能内核的能力。
 
-GPT-6.3 Astra showed improvement in information recall on longer horizon tasks. Compared to prior models, it was more comprehensive in picking out nuanced fact patterns in workflows in investing and private credit
+为部署 GPT-6.3 Astra 并推出其新能力，我们扩大了安全评估范围，并更新了安全防护措施。
 
-With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.
+鉴于 GPT-6.3 Astra 原生具备音频和视频理解能力，我们调整了对这些输入进行评估和安全防护的方式。 我们的安全检查会审查上传音视频的转写文本及选定的视频帧，以识别生物安全和网络安全方面的特定风险。
 
-For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty.
+按照我们的准备框架⁠，GPT-6.3 Astra 达到的阈值与 GPT-6.2 Astra 相同：网络安全能力达到“关键”级别，生物与化学能力以及 AI 自我改进能力均达到“高”级别。
 
-We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort.
+在大多数对齐评估中，GPT-6.3 Astra 的表现与 GPT-6.2 Astra 相近。 我们通过训练，让 GPT-6.3 Astra 更有帮助，也更善于克服障碍。 在测试中，当允许采用替代方法时，它完成了更多任务。 不过，在某些评估中，它也更有可能在收到警告后继续行动，或采取超出用户要求范围的行动。 这些退步主要体现在严重程度较低的行为上。
 
-We’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities.
+我们还提升了 GPT-6.3 Astra 区分不允许的请求与允许的请求的能力。 在针对高难度提示词的评估中，它出现不必要拒绝的比例更低。对于涉及不允许内容的请求，其安全处理比例与 GPT‑6.2 Astra 相近。
 
-Since GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.
+对于网络安全请求，我们的安全防护措施仍可能过于频繁地阻止正当工作。 我们将继续校准这些防护措施，尽量减少不必要的干扰。 我们正准备向更多安全社区成员提供能力更强的模型。个人安全研究人员如有意参与面向 GPT‑6 Astra 的 Daybreak Blue Alpha 测试，可登记意向⁠（在新窗口中打开）。
 
-GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under ourPreparedness Framework⁠: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement.
+更多信息请参阅我们的系统卡⁠（在新窗口中打开）。
 
-GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors.
+GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以gpt-6.3-astra的名称提供。 API 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8 美元，缓存输入为 0.40 美元，输出为 40 美元。
 
-We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra.
-
-For cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers canexpress interest in joining the Daybreak Blue alpha for GPT‑6 Astra⁠(opens in a new window)as we prepare to bring more capable models to more of the security community.
-
-More information can be found in oursystem card⁠(opens in a new window).
-
-Pricing and availability
-
-GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API asgpt-6.3-astra. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).
-
-We’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API.
+我们正通过 GPT‑6.3 Astra，在 ChatGPT 和 Codex 中逐步推出音频和视频理解能力。 只需上传一段视频或录音，并就其中的内容向 Astra 提问，即可开始使用。 开发者也可以通过 Responses API 和 Agents API 使用音频和视频理解能力。
 
 You can enable persistent mode in your Codex settings.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Expanding what you can build with AI.
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+AA Intelligence Index v5.0.2通用能力
 
-Vals Inde...</p><div style="font-size:16px;line-height:1.8;color:#333">Expanding what you can build with AI.
+Terminal-Bench 4.1智能体编程
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+FrontierCode-AA 2.0智能体编程
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+Vals Code Migration v1.1智能体编程
 
-Vals Index v2.3Professional work
+Terminal-Bench-Science 0.1科学研究
 
-AA Intelligence Index v5.0.2General capabilities
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-Terminal-Bench 4.1Agentic coding
+Julius DeepFinance交易分析
 
-FrontierCode-AA 2.0Agentic coding
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-Vals Code Migration v1.1Agentic coding
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-Terminal-Bench-Science 0.1Scientific research
+AA Intelligence Index v5.0.2通用能力
 
-Harvey Legal Agent Benchmark-AA v1.1Multi-step legal tasks
+Terminal-Bench 4.1智能体编程
 
-Julius DeepFinanceDeal analysis
+FrontierCode-AA 2.0智能体编程
 
-Data Science (internal)Business data analysis
+Vals Code Migration v1.1智能体编程
 
-At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+Terminal-Bench-Science 0.1科学研究
 
-We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.
+Julius DeepFinance交易分析
 
-And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键基准测试中的得分均最高，单项任务成本则最低。
 
-Software and hardware engineering
+面向 ChatGPT Plus、Pro 和 Business 用户，我们将 GPT-6.3 Astra 的使用额度提升至 GPT-6.2 Astra 的 3 倍，让更多人能用我们的前沿模型处理更多工作。 在 API 中，我们将标准模式和快速模式的处理速度均提升了 25%，使 GPT-6.3 Astra 成为我们迄今速度最快的前沿模型。
 
-Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.
+GPT-6.3 Astra 也是更出色的协作伙伴：它表达清晰，能有效利用你提供的上下文，也更懂你的意思。 早期测试者尤其欣赏它平易近人的交流方式，即使在探讨复杂想法时也是如此。
 
-Pocket Arcade ↗⁠(opens in a new window)
+此外，Astra 首次具备了直接感知动态和声音的能力。 这让它能够理解话语、音频和动作之间的关系，捕捉转写文本或静止画面中遗漏的细节。
 
-GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.
+内部设计师和早期测试者发现，GPT-6.3 Astra 的前端设计风格更有创意，响应式表现也更出色。 针对 855 条网站提示词进行评审时，在近五分之四的对比中，评审者更喜欢 GPT‑6.3 Astra 构建的网站，而非 GPT‑6.2 Astra 构建的网站。
 
-GPT‑6.3 Astra sets a new high of 89.6% on the Vals AICode Migration⁠(opens in a new window)benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.
+GPT‑6.3 Astra 更善于借鉴团队开发和测试类似功能的方式，并遵循项目约定。 它也更善于判断何时需要开发者介入。 如果某项测试无法运行，Astra 更有可能自行排查并解决问题。
 
-We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.
+GPT‑6.3 Astra 在 Vals AI 的代码迁移⁠（在新窗口中打开）基准测试中以 89.6% 的成绩创下新高。该测试衡量模型能否在不改变程序功能的前提下，用另一种语言重写程序。 一位早期测试者仅用一条提示词，就让 Astra 构建了一个将游戏移植到 Apple 设备的工具。 该工具能将用于 DirectX 和 Vulkan 的着色器（实现水面倒影等视觉效果的代码）转换为适用于 Apple 图形 API Metal 的形式。
 
-We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words.
+我们将 GPT-6.3 Astra 交给 AMD 工程师，让他们在日常使用的高难度工程工作流程中试用。 GPT-6.3 Astra 能快速处理要求严苛的硬件任务，并在需要更多上下文时提出有用的问题。 这必将成为我们在日常工程工作中选用的模型。
 
-GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work withMazda⁠.
+我们发现，GPT-6.3 Astra 的效率明显高于同类前沿模型，只需近一半的 Token 和更短的时间，就能获得相同甚至更好的结果。 在日常工作中，我们切实感受到它更智能、速度更快、成本更低。 它直奔主题，说话从不拐弯抹角。
 
-Converting 3D models to technical drawing
+GPT-6.3 Astra 在机械工程、电气工程和仿真等领域，为专业工程能力树立了新标准。 Astra 能承担更复杂的工程任务，也更善于将任务执行到底。 凭借更强的 3D 视觉理解能力和更丰富的工程知识，Astra 能够承担各类耗时任务，包括将 3D 模型转换为 2D 工程图、设计复杂电路板的布局，以及处理高密度装配体。 它也更善于在工程项目的多个阶段开展工作，包括运行仿真，并根据结果优化设计，以提升效率和性能。我们近期介绍与马自达⁠的合作时，就重点展示了这方面的能力。
 
-GPT-6.3 Astra is more capable at laborious mechanical engineering workflows like converting 3D models to 2D technical drawings.
+此前，我们的模型一直依靠工具分析音视频记录，例如转写语音或提取视频中的单帧画面。 GPT‑6.3 Astra 可以像处理文本和图像一样，直接将声音作为 Token 处理，从而捕捉转写文本可能遗漏的说话人语气变化和背景声音。 在视频中，Astra 能捕捉静止画面中难以察觉的细微动作，并理解声音与画面动作之间的对应关系。
 
-Visual and audio intelligence
+GPT‑6.3 Astra 还可以对视频帧进行联合编码，这种压缩方式比逐帧处理使用的 Token 更少。 这让视频分析速度更快、成本更低。 为了捕捉可能遗漏的细节，Astra 还可以自行判断何时需要以更高帧率重看一小时视频中的几秒片段，或再听一遍简短的对话。
 
-Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.
+LVBench 测试模型针对时长一小时的视频回答问题的能力。
 
-GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.
+我们向 GPT‑6.3 Astra 提供了一段 AI 生成的网球对拉视频，画面采用发球者身后的单一机位视角。 通过聆听每次球拍击球声，并观察球员和球的运动，Astra 重建了球的三维轨迹，包括显示球越网高度的透视图，以及显示球落点的俯视图。
 
-LVBench tests how well models answer questions about hour-long videos.
+模型利用 AI 生成视频中的每次击球声和球的运动，估算球的三维轨迹。 Astra 在原视频中添加了黄色轨迹，并为同一段对拉创建了两个新视图。
 
-We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.
+OpenAI 的视频感知能力将视觉推理与音频理解相结合，在分析口型与声音的同步情况、识别说话人及分析镜头运动等方面表现突出。 我们认为，这款模型对创意和营销专业人士具有切实的应用潜力。
 
-Reconstructing a tennis rally
+面对有关我们平台视频的高难度问题，OpenAI 的视频感知能力给出了可靠的回答，令我们印象深刻。 它捕捉到了创作者关心的细节，包括谁说了什么、画面中的文字和细微动作。 我们正在为 Magnific 开发视频问答功能，而这种对细节的把握正是我们所追求的。
 
-The model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D. Astra added the yellow trail to the original video and created two new views of the same rally.
+在 Higgsfield，我们相信 AI 能帮助创作者和广告从业者更快地将想法呈现在屏幕上，同时让他们始终掌握创作主导权。 在我们的测试中，OpenAI 的视频感知能力在捕捉仅在动态画面中显现的细节方面表现最佳，例如镜头快速掠过产品标签时，观众来不及看清的内容。 这意味着可以减少常规剪辑所耗费的时间，将更多时间用于创意构思。
 
-OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model.
+我们的客户希望 Fin Voice 能正确读出他们的姓名和产品术语。 在我们的二选一英语发音测试中，OpenAI 的音频感知功能对 215 个片段中的 204 个给出了与人工一致的判断，并正确判断了全部 30 个经过电话音频压缩的片段。 这有望帮助我们检查更多通话中的这些发音，而无需人工逐一听取片段。
 
-We were impressed by how reliably OpenAI’s video perception answered tough questions about videos from our platform. It picked up details that matter to creators, from who said what to on-screen text and subtle motion. That’s the level of detail we’re looking for as we build video Q&A into Magnific.
+OpenAI 在 Responses API 中提供的音频感知能力，让我们能够在音频层面评估语音智能体。 大多数评估仍依赖转写文本，可能遗漏录音中清晰可辨的抢话、长时间沉默、语气不当和背景声音问题。 直接通过音频评估这些情况，相比基于转写文本的测试是一个重大进步。
 
-At Higgsfield, we believe AI can help creators and advertisers bring their ideas to the screen faster while keeping them in the director’s seat. In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it. That means less time on routine edits and more time on creative concepts.
+GPT‑6.3 Astra 是我们迄今最能提升创作效率的模型，在营销、设计、游戏和娱乐等领域能产出质量更高的作品。 这款模型在视频和动画的创作与编辑方面有了显著提升：视觉推理和编程能力的进步，让它能更忠实地遵循分镜脚本，让动作表现更加自然，并根据你的构想对场景进行精准修改。 它能够打造生动的世界，让故事、节奏和对白协调一致，帮助更多人将构想变为现实。
 
-Our customers expect Fin Voice to pronounce their names and product terms correctly. In our two-choice English pronunciation test, OpenAI’s audio perception matched human judgments on 204 of 215 clips and got all 30 phone-compressed clips right. That could help us check those pronunciations across more calls without listening to every clip by hand.
+在 OpenAI，我们的产品团队一直在使用 6.3 Astra，从一条描述想法的消息出发，完成从制作可用原型到生成带解说演示的全过程；营销团队则用它将分镜脚本变成生动的作品。
 
-OpenAI’s audio perception in the Responses API makes it possible to evaluate voice agents at the audio layer. Most evaluations still rely on the transcript, which can miss talk-overs, long silences, tone mismatches, and background issues that are clear in the recording. Evaluating those moments directly from the audio is a big step up from transcript-based testing.
+GPT‑6.3 Astra 能在多个学科领域解决更高难度的问题，并交付更完善的工作成果。 它更善于在长期项目中持续跟进重要细节，并将文档、图像、视频以及 Slack 等应用中的信息关联起来。
 
-Creating and communicating with video
+GPT‑6.3 Astra 能更可靠地处理复杂的投资银行和金融建模工作。 在识别驱动公司业绩的因素、发现财务文件中的细微规律，以及解释这些规律对投资者的意义方面，它展现出更强的判断力。
 
-GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life.
+它还将为面向法律事务的 Astra⁠提供支持，该产品将模型与专用指令及搜索工具相结合，帮助法律专业人士查找相关判例法、起草法律文书并开展法律研究。
 
-At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life.
+在 Ramp Inspect 中解决实际问题，往往意味着要将文档和规格说明中的内容，与照片和视频中看到的信息联系起来。 在我们的新基准测试中，OpenAI 的 GPT-6.3 Astra 排名第一，Token 使用效率达到最接近的竞争对手的 5 倍。 最令我们印象深刻的是，它在没有收到要求的情况下，主动制作了一段短视频，一步步向我们讲解解决方案。
 
-GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack.
+GPT-6.3 Astra 在内容生成方面实力惊人，带来了我们迄今所见最大的质量飞跃。 在与其他模型的对比测试中，它不仅在质量上通过了基准测试，Token 使用效率也极高。
 
-GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors.
+GPT-6.3 Astra 相比 GPT-6.2 Astra 有了大幅提升。 它让我重新感受到 OpenAI 模型那些令我喜爱的特质：快速、可靠、价格实惠，而且注重行动。 它们直奔主题，把工作做好。 Astra 重新展现了这些特质，这让我非常振奋。
 
-It will also powerAstra for Law⁠, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research.
+GPT-6.3 Astra 在长程任务中提取先前信息的能力有所提升。 与以往模型相比，它在投资和私人信贷工作流程中，能更全面地识别事实之间的微妙关联。
 
-Solving real-world problems in Ramp Inspect often means connecting what’s written in documents and specs with what we see in photos and video. On our new benchmark, OpenAI’s GPT-6.3 Astra ranked first, with 5x the token efficiency of the nearest competitor. What impressed us most was that, without being asked, it created a short video walking us through the solution step by step.
+随着 GPT‑6.3 Astra 的推出，我们在 Codex 和 Responses API 中引入了持续模式。 持续模式让 Astra 有更多时间处理单个请求，甚至超过它在 Max 推理强度下通常花费的时间。 它可以独立工作数小时，有时甚至超过一天，不断审视自身假设，并利用每次尝试中获得的经验改进下一次尝试。
 
-GPT-6.3 Astra has been a monster for content generation and is the biggest leap in quality we’ve seen so far. Testing it against other models, it’s not just passing the benchmarks on quality, it’s super efficient with token consumption.
+制作动画时，Astra 可以构建自定义渲染器，并不断微调光照，直到视觉效果完美。 开发游戏时，它可以模拟数千次完整游玩过程，发现并解决难度突然飙升的问题。
 
-GPT-6.3 Astra is a big step up from GPT-6.2 Astra. It brings back what I love about OpenAI’s models: they’re fast, reliable, inexpensive, and action-oriented. They get to the point and do the work. Astra brings that back in a way I’m thrilled to see.
+在两项难度最高的内部评估中，我们看到了额外时间带来的益处。 在每道题最多允许用时 24 小时的条件下，GPT‑6.3 Astra 在持续模式下完成了一组高难度数学研究问题的测试，得分为 78.5%，高于 Max 推理强度下的 67.3%。这些问题在最初提出时均尚未解决。 在我们的 KernelGen 1P 基准测试中，它的得分从 Max 推理强度下的 60.8% 提升至 76.5%；该测试衡量的是为定制 AI 硬件编写正确、高性能内核的能力。
 
-GPT-6.3 Astra showed improvement in information recall on longer horizon tasks. Compared to prior models, it was more comprehensive in picking out nuanced fact patterns in workflows in investing and private credit
+为部署 GPT-6.3 Astra 并推出其新能力，我们扩大了安全评估范围，并更新了安全防护措施。
 
-With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.
+鉴于 GPT-6.3 Astra 原生具备音频和视频理解能力，我们调整了对这些输入进行评估和安全防护的方式。 我们的安全检查会审查上传音视频的转写文本及选定的视频帧，以识别生物安全和网络安全方面的特定风险。
 
-For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty.
+按照我们的准备框架⁠，GPT-6.3 Astra 达到的阈值与 GPT-6.2 Astra 相同：网络安全能力达到“关键”级别，生物与化学能力以及 AI 自我改进能力均达到“高”级别。
 
-We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort.
+在大多数对齐评估中，GPT-6.3 Astra 的表现与 GPT-6.2 Astra 相近。 我们通过训练，让 GPT-6.3 Astra 更有帮助，也更善于克服障碍。 在测试中，当允许采用替代方法时，它完成了更多任务。 不过，在某些评估中，它也更有可能在收到警告后继续行动，或采取超出用户要求范围的行动。 这些退步主要体现在严重程度较低的行为上。
 
-We’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities.
+我们还提升了 GPT-6.3 Astra 区分不允许的请求与允许的请求的能力。 在针对高难度提示词的评估中，它出现不必要拒绝的比例更低。对于涉及不允许内容的请求，其安全处理比例与 GPT‑6.2 Astra 相近。
 
-Since GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.
+对于网络安全请求，我们的安全防护措施仍可能过于频繁地阻止正当工作。 我们将继续校准这些防护措施，尽量减少不必要的干扰。 我们正准备向更多安全社区成员提供能力更强的模型。个人安全研究人员如有意参与面向 GPT‑6 Astra 的 Daybreak Blue Alpha 测试，可登记意向⁠（在新窗口中打开）。
 
-GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under ourPreparedness Framework⁠: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement.
+更多信息请参阅我们的系统卡⁠（在新窗口中打开）。
 
-GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors.
+GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以gpt-6.3-astra的名称提供。 API 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8 美元，缓存输入为 0.40 美元，输出为 40 美元。
 
-We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra.
-
-For cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers canexpress interest in joining the Daybreak Blue alpha for GPT‑6 Astra⁠(opens in a new window)as we prepare to bring more capable models to more of the security community.
-
-More information can be found in oursystem card⁠(opens in a new window).
-
-Pricing and availability
-
-GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API asgpt-6.3-astra. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).
-
-We’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API.
+我们正通过 GPT‑6.3 Astra，在 ChatGPT 和 Codex 中逐步推出音频和视频理解能力。 只需上传一段视频或录音，并就其中的内容向 Astra 提问，即可开始使用。 开发者也可以通过 Responses API 和 Agents API 使用音频和视频理解能力。
 
 You can enable persistent mode in your Codex settings.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
@@ -1385,302 +1365,363 @@ Software & Engineering</div><hr style="margin:24px 0;border:none;border-top:1px 
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/</guid>
   <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new standard for professional work
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-We’re introducingGPT‑6.2 Astra, our new frontier model for your hardest projects, andGPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and developers, that means frontier performance at costs that make sense at scale.
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides...</p><div style="font-size:16px;line-height:1.8;color:#333">A new standard for professional work
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-We’re introducingGPT‑6.2 Astra, our new frontier model for your hardest projects, andGPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and developers, that means frontier performance at costs that make sense at scale.
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides, spreadsheets, and documents read less like AI, and more closely follow the templates you provide and the conventions of your field. It writes cleaner code and builds frontends that look and work better, particularly for websites, gaming, and 3D design.
+我们认为，GPT-6.2 Astra...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-On Agents’ Last Exam, which tests multistep professional work, GPT‑6.2 Astra sets a new high, scoring 5.2 points higher than GPT‑6 Astra at less than a third of the cost, and 5.5 points ahead of Claude Fable 5.2 at just 5% of the cost.
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-Agents’ Last Exam evaluates models on long-horizon professional workflows. Its leaderboard results for Fable 5.2 exclude nine tasks that used a fallback model.
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-We believe GPT-6.2 Astra is the best model in the world for scientists. It sets a new high on Terminal-Bench-Science 0.1, which tests how well models can carry out scientific work in a terminal. GPT-6.2 Astra scores 9 percentage points higher than GPT-6 Astra at less than one-third the cost. It also sets a new high on the Vals Science Index, which asks models to interpret real biological data and run experiments to infer how a simulated system works.
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-Terminal-Bench-Science 0.1 evaluates models on scientific research workflows.1
+我们认为，GPT-6.2 Astra 是全球最适合科学家使用的模型。 它在 Terminal-Bench-Science 0.1 上创下新高，该基准测试评估模型在终端中开展科学工作的能力。 GPT-6.2 Astra 的得分比 GPT-6 Astra 高 9 个百分点，成本却不到其三分之一。 它还在 Vals 科学指数上创下新高，该评估要求模型解读真实生物数据，并通过实验推断模拟系统的运行方式。
 
-In the API, GPT‑6.2 Astra’s input and output token prices are 20% lower than GPT‑6 Astra’s, with a 60% discount on cached input ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens). GPT‑6.2 Sol keeps GPT‑6.1 Sol’s API token prices. On several benchmarks, both models come close to or outperform other leading models at a small fraction of the cost per task.
+在 API 中，GPT‑6.2 Astra 的输入和输出 Token 价格比 GPT‑6 Astra 低 20%，缓存输入价格则降低 60%（每百万 Token 的输入价格为 8 美元，缓存输入为 0.40 美元，输出为 40 美元）。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的 API Token 定价。 在多项基准测试中，两款模型的表现都接近或超越其他领先模型，而单项任务的成本仅为后者的一小部分。
 
-Artificial Analysis Intelligence Index v5 combines nine evaluations across knowledge work, coding, science, and general knowledge.
+GPT-6.2 Sol：我们日常工作的首选模型
 
-GPT-6.2 Sol: our go-to model for everyday work
+相比 GPT‑6.1 Sol，GPT‑6.2 Sol 更智能、更高效，让你在同一付费套餐下完成更多任务。 它能高效完成多步骤智能体工作流，文笔清晰自然，协作起来也得心应手。 OpenAI 的许多员工都将它作为处理技术和非技术任务的默认模型。
 
-Compared with GPT‑6.1 Sol, GPT‑6.2 Sol is smarter, more efficient, and lets you complete more tasks on the same paid plan. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many employees at OpenAI use it as their default model for both technical and non-technical tasks.
+在 Cognition 的 FrontierCode 2.0 中，GPT‑6.2 Sol 与 GPT‑6.2 Astra 的得分相差不到 0.5 分，成本约为其五分之一（两者均设为 Max）。
 
-In Cognition’s FrontierCode 2.0, GPT‑6.2 Sol comes within 0.5 points of GPT‑6.2 Astra at about one-fifth the cost (both at max).
+FrontierCode 2.0 评估对真实代码库的修改是否符合维护者的合并标准。
 
-FrontierCode 2.0 evaluates whether changes to real codebases meet maintainers’ standards for merging.
+凭借速度和智能表现，它也非常适合处理工作之外人们寻求 AI 帮助的重要事务。 在我们最近发布、用于衡量高难度日常任务表现的LifeVal⁠评估中，GPT‑6.2 Sol 的得分高于 GPT‑6 Astra，成本约为其七分之一。
 
-Its speed and intelligence also make it ideal for the important tasks people turn to AI for outside of work. On our recently releasedLifeVal⁠evaluation, which measures performance on challenging everyday tasks, GPT‑6.2 Sol outscores GPT‑6 Astra at about one-seventh the cost.
+LifeVal 测试模型根据个人需求处理日常任务的能力，例如搬家后筛选幼儿园、寻找符合家庭预算和通勤需求的住房，或为刚确诊、仍在适应病情的父亲或母亲规划膳食。
 
-LifeVal tests how well models handle everyday tasks tailored to someone’s needs, such as shortlisting kindergartens after a move, finding a home that fits a family’s budget and commute, or planning meals for a parent adjusting to a new diagnosis.
+我们训练 GPT‑6.2 Astra，使其能够制作更清晰、设计更精良的幻灯片、电子表格和文档，更贴合法律、销售、金融和会计等领域专业人士的工作惯例。 它的文字更直接、更具体，泛泛而谈的结论和冗余内容更少。
 
-Professional outputs that match industry standards
+Harvey LAB‑AA v1.1 通过法律任务，测试模型能否从源文档中找到相关事实，按照详细的任务要求加以运用，并生成准确且满足所有要求的交付成果。 GPT‑6.2 Astra 创下了新的最佳水平，通过率超过 Claude Fable 5.2 的两倍，成本约为其六分之一。面向法律事务的 Astra⁠是我们为律师定制的 GPT-6.2 Astra 配置，在这项基准测试中的得分更高。
 
-We trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting. The writing is more direct and specific, with fewer generic takeaways and less filler.
+Harvey LAB‑AA 测试合同条款审查等法律工作。其主要评分指标仅在交付成果满足全部评分标准且不含实质性幻觉时才予以计分。
 
-Harvey LAB‑AA v1.1 uses legal assignments to test whether models can find the relevant facts across source documents, apply them to a detailed brief, and produce an accurate deliverable that meets every requirement. GPT‑6.2 Astra sets a new state of the art, more than doubling Claude Fable 5.2’s pass rate at about one-sixth the cost.Astra for Law⁠, our configuration of GPT-6.2 Astra for lawyers, scores even higher on this benchmark.
+我们的内部基准测试 GDPval v2 是GDPval⁠的新一代版本，用于评估咨询、金融和设计等领域真实项目中复杂、长流程的工作流。 GPT‑6.2 Astra 在我们测试的模型中表现领先，得分比 GPT‑6 Astra 高出 6.2 个百分点，同时输出 Token 用量减少了 22%。 GPT‑6.2 Sol 的得分比 GPT‑6.1 Sol 提高了 5.3 个百分点。
 
-Harvey LAB‑AA tests legal work such as reviewing contract provisions. Its headline score gives credit only when a deliverable meets every grading criterion and contains no material hallucinations.
+GDPval v2 包含来自金融、数据科学、生物技术和市场营销等领域真实项目的长流程知识工作任务。
 
-Our internal GDPval v2 benchmark is our next iteration ofGDPval⁠that measures complex, long-horizon workflows from real projects in sectors like consulting, finance, and design. GPT‑6.2 Astra leads the models we tested, up 6.2 percentage points from GPT‑6 Astra while using 22% fewer output tokens. GPT‑6.2 Sol improves 5.3 points from GPT‑6.1 Sol.
+构建估值工作簿或撰写投资备忘录，首先需要从源文件中找到相关数据，并理清它们之间的关系。 Artificial Analysis 的 AA‑AnalystAgent 使用真实电子表格和报告来测试这项工作。 在其中一项任务中，模型需要根据加利福尼亚州 Medicaid 的支出报告，计算该计划在医疗转运方面的支出。 GPT‑6.2 Astra 创下新高：有 62.5% 的问题在全部五次独立尝试中均得到正确回答。
 
-GDPval v2 consists of long-horizon knowledge-work assignments from real projects in sectors like finance, data science, biotechnology, and marketing.
+在幻灯片设计和遵循幻灯片模板方面，GPT‑6.2 Astra 是我们迄今最出色的模型，无论提供的是原始文件，还是仅仅一张截图。 它能够匹配布局、配色和排版，精确到字号，并将模板的写作风格延续到新幻灯片中。 早期测试者发现，这些演示文稿只需较少修改就更容易直接使用，因为标题开门见山地指出核心结论，正文简明扼要，聚焦读者需要的细节。
 
-Building a valuation workbook or writing an investment memo starts with finding the relevant figures in source files and working out how they fit together. Artificial Analysis’s AA‑AnalystAgent tests that work on real spreadsheets and reports. In one task, models use California Medicaid’s expenditure reports to calculate how much the program spent on medical transport. GPT‑6.2 Astra sets a new high, answering 62.5% of questions correctly on all five independent attempts.
+我们评估了 GPT-6.2 Astra 将密集信息转化为易读简报和信息图的能力，受众同时涵盖技术与非技术人员。 示例包括交易简报和智能体工作流示意图。
 
-We gave both models the same financial statements, operating assumptions, and market data for Alderfen Field Systems, a fictional agricultural technology company. We asked them to build an editable Excel workbook that forecasts revenue by segment through 2031 and checks that the three financial statements reconcile. The workbook also had to estimate the value per diluted share at an 8% discount rate and 3% perpetual growth, show what growth rate would justify the reference share price, and show how the valuation changes as those assumptions vary.
+GPT-6.2 Astra 生成的文档相比 GPT-6 Astra 有了显著提升。 文字和图表让简报重点更易于把握，示意图则通过展示各部分如何协同工作，让复杂系统变得清晰易懂。
 
-GPT‑6.2 Astra puts the revenue mix and the bridge from enterprise value to share value beside the sensitivity table. Readers can see which businesses drive the forecast and trace how discounted cash flows, cash and investments, and the diluted share count feed into the per-share estimate. GPT‑6 Astra shows the revenue breakdown on a separate tab and the valuation bridge farther down the sheet.
+在我们的智能体评估中，GPT-6.2 Astra 处理复杂法律智能体任务时，Token 用量比 GPT-6.1 Sol 少 62%。 Astra 在法律研究方面表现最强：我们测试的 10 项研究任务涵盖税务、并购和诉讼，其中 8 项的得分高于其他模型。
 
-GPT‑6.2 Astra is our best model yet at designing slides and following slide templates, whether given an original file or even a screenshot. It can match the layout, colors, and typography down to the exact font size, and carry the template’s writing style into new slides. Early testers found the decks easier to use directly with fewer edits, thanks to titles that state the main takeaway and concise body copy that focuses on the details readers need.
+GPT-6.2 Astra 相比 GPT-6 Astra 有了显著进步：在我们的评估中，它完成的 Legal Agent Benchmark 任务数量超过后者的 3 倍，输出 Token 用量却减少了 34.5%。 在内部备忘录起草任务中，GPT-6.2 Astra 发现了更多客户立场中的薄弱之处，起草的诉讼文书中也更少出现不必要的让步。
 
-We asked both models to use OpenAI’s public slide template to pitch animal-themed merch for four teams. GPT‑6.2 Astra brings the collection together as an illustrated field guide, with team-specific jokes and consistent layouts that make the mascot options easy to compare. It shows all eight designs as enamel pins, T-shirts, and stitched backpack patches, compared with one design per team in GPT‑6 Astra’s mockups. It also gives the team a concrete starting point for production, with downloadable vector artwork, proposed dimensions for each design and format, and instructions for matching colors and approving physical samples.
+在 ClickUp Brain 于工作空间内构建的应用、仪表板和幻灯片上，GPT-6.2 Astra 在盲测中略胜我们的生产模型。 更突出的是它实现这一结果的方式：Token 用量减少约 40%，审阅轮次减少 30%。
 
-We evaluated GPT-6.2 Astra on turning dense information into readable briefs and infographics for both technical and non-technical audiences. Examples included trading briefs and diagrams of agentic workflows.
+GPT‑6.2 Astra 的计算机操作更加精准，能在 CAD 和仿真工具中细化到单个零件及其连接关系。 工程师可以利用这些细节检查组件的配合情况，观察机构运动时载荷会转移到哪些部位，并在制作原型前测试修改方案。
 
-GPT-6.2 Astra's documents were a significant step up from GPT-6 Astra. The writing and charts made it much easier to pick out the key points of a briefing, and the diagrams clarified complex systems by showing how the parts work together.
+我们要求 GPT‑6.2 Astra 将汽车在山路上行驶时的底盘动力学过程可视化。 Astra 创建了 3D 模型，编写 Python 求解器来模拟轮胎与悬架之间复杂的动力学关系，再用 Blender 将结果制作成动画。 这让工程师能够快速测试新设计，并持续提高仿真精度。
 
-In our Agent evals, GPT-6.2 Astra used 62% fewer tokens than GPT-6.1 Sol on complex legal-agent tasks. Astra was strongest on legal research, scoring higher than alternative models on 8 of the 10 research tasks we tested, across tax, M&A and litigation work.
+GPT‑6.2 Astra 可以逐个零件地为机械系统建模，让工程师能够展示其装配过程，并测试设计变化如何影响系统的运行表现。
 
-GPT-6.2 Astra is a notable step up from GPT-6 Astra, completing more than 3x as many Legal Agent Benchmark tasks in our evaluations with 34.5% fewer output tokens. For internal memos drafting tasks, GPT-6.2 Astra caught more weaknesses in the client’s position, and drafted filings made fewer unwarranted concessions.
+我们的团队使用 GPT‑6.2 Astra，将芝加哥滨海城双塔的扇贝形阳台转化为一盏灯的设计。 视频展示了从参考照片、CAD 设计修改，到手工组装成实体灯具的全过程。 你可以使用 GPT-6.2 Astra 生成的网站，制作属于自己的纸灯。
 
-On the apps, dashboards and slides ClickUp Brain builds inside the workspace, GPT-6.2 Astra edged out our production model in blind testing. What stood out was how it got there: about 40% fewer tokens and 30% fewer review rounds.
+GPT‑6.2 Astra 将更强的视觉推理能力带入网页设计，选用赋予每个网站独特外观的布局和图像，并围绕网站的实际目标构建各个元素。
 
-Computer use and interactive web design
+视觉推理和计算机操作能力的这些提升，也延伸到了 3D 设计领域。 GPT‑6.2 Astra 和 Sol 可以将书面需求转化为浏览器中的交互体验，既能制作可玩的弹球台，也能重建可从不同角度探索的罗马斗兽场。 在 Artificial Analysis 的 AA‑3D 评估中，人类评审会在不知道模型身份的情况下，体验根据同一提示词构建的两个作品，并投票选出更喜欢的一个。 GPT‑6.2 Astra 以 1,318 的 Elo 评分位居第一，其后是 1,271 分的 Claude Fable 5.2 和 1,259 分的 GPT‑6.2 Sol。
 
-GPT‑6.2 Astra’s more precise computer use lets it work down to individual parts and connections in CAD and simulation tools. Engineers can use that additional detail to check how components fit, see where loads shift as a design moves, and test revisions before building a prototype.
+GPT-6.2 Astra 为创意工作带来了巨大飞跃。 它让 Higgsfield Miracle 成为现实，支持像素级精度的实时视频编辑，让创作者拥有极致的创作控制力。 在我们的内部 3D 生成评估中，它在 73% 的案例中一次就达到了目标效果，而 GPT-6 Astra 需要三次或更多轮迭代。 这为我们的创意团队节省了大量时间，也让完全由智能体执行的工作流更加高效。
 
-We asked GPT‑6.2 Astra to visualize chassis dynamics of a car on a mountain road. Astra created the 3D model and wrote a Python solver to simulate complex dynamics between the tires and suspension, then animated the results in Blender. This enables engineers to quickly test new designs and improve simulation accuracy over time.
+GPT‑6.2 Astra 在任务执行方式上有了更好的判断力，能够根据工作流选择合适的工具和投入程度，并判断何时应使用插件、何时应直接操作计算机。
 
-Mechanical design and assembly
+在编程方面，GPT-6.2 Astra 更擅长在现有代码库中实现和测试复杂改动。 早期测试者反馈，它的代码风格更简洁，测试更有针对性，需要的修改轮次也更少。
 
-GPT‑6.2 Astra can model a mechanical system part by part, giving engineers a way to show how it goes together and test how design changes affect its behavior.
+GPT‑6.2 Astra 和 GPT-6.2 Sol 的网络安全能力再次实现显著跃升。 它们能更有效地发现和利用漏洞，编写更安全的代码，生成更好的补丁，并在多项评估中大幅提升 Token 使用效率。 与GPT‑6 Astra⁠一样，6.2 Astra 和 Sol 的网络安全能力均已达到我们准备框架⁠规定的“关键”(Critical) 级阈值。
 
-We asked GPT‑6.2 Astra to model a radio-controlled buggy and engine using public photos and build manuals. It modeled the individual components, created an animated assembly guide, and produced an illustrated parts catalog. This shows how Astra can accelerate physical engineering product development and documentation.
+鉴于 GPT‑6.2 Astra 和 Sol 的能力有所提升，我们在推出这两个模型时，针对风险较高的网络安全辅助任务采取了更严格的安全防护措施。 这些防护措施降低了滥用风险，但也限制了部分合法的漏洞研究和安全测试工作流。 目前，网络防御方可通过OpenAI Daybreak⁠在 Daybreak Blue 上使用 GPT‑6 Sol，该模型较少拒绝网络安全请求。参与 Daybreak Blue Alpha 测试的防御方还可使用 GPT‑6 Astra。Daybreak Red 则提供GPT‑6 Cyber⁠，供防御方开展经授权的高级安全测试。 我们将努力把 GPT‑6.2 模型引入 Daybreak。
 
-From CAD to a paper lamp
+下面重点展示关键基准测试结果，测试采用内部配置，并关闭了网络安全防护措施和分类器。 完整结果和方法详见配套系统卡⁠（在新窗口中打开）。
 
-Our team used GPT‑6.2 Astra to turn the scalloped balconies of Chicago’s Marina City towers into a lamp. The video follows the design from reference photos through CAD revisions to a physical lamp assembled by hand. The site, generated by GPT-6.2 Astra, can be used to create your own paper lamp.
+开发者越来越依赖编程智能体编写生产软件，与此同时，能力更强的智能体也降低了发现和利用漏洞的门槛。PHP2Shell⁠（在新窗口中打开）展示了 AI 如何帮助研究人员发现严重漏洞。 在 GPT‑6.2 Astra 和 Sol 中，我们将防御能力作为核心重点，引入新的训练信号，帮助开发者预防和修复这些漏洞 — 从一开始就编写安全代码，并生成保留预期行为的补丁。
 
-GPT‑6.2 Astra brings stronger visual reasoning to web design, choosing layouts and imagery that give each site a distinctive look and building elements around the actual goal of the site.
+我们采用迄今最强的安全防护措施来部署 GPT-6.2 Astra 和 Sol。 我们收紧了限制，并强化了用于监测模型⁠和在必要时进行干预⁠的系统。
 
-Those gains in visual reasoning and computer use carry over to 3D design. GPT‑6.2 Astra and Sol can turn a written brief into an interactive browser experience, from a pinball table you can play to a recreation of the Colosseum you can explore from different angles. On Artificial Analysis’s AA‑3D, human judges try two blinded experiences built from the same prompt and vote for the one they prefer. GPT‑6.2 Astra ranks first with 1,318 Elo, followed by Claude Fable 5.2 at 1,271 and GPT‑6.2 Sol at 1,259.
+与 GPT-6 Astra 一样，GPT-6.2 Astra 和 Sol 的网络安全能力均达到我们准备框架⁠中的“关键”(Critical) 级别阈值，生物和化学能力也均达到“高”级别阈值。 我们已实施防护措施来缓解相关风险，并加强了对一系列潜在两用性生物和网络安全请求的限制。
 
-GPT‑6.2 Astra builds a playable futuristic racing game on a track that winds through a city.Play Meridian Sound Racing ↗⁠(opens in a new window)
+关于安全防护措施和测试的更多详情，请参阅GPT-6.2 系统卡⁠（在新窗口中打开）。
 
-GPT-6.2 Astra is a huge leap forward for creative work. It makes Higgsfield Miracle possible, powering real-time video editing with pixel-level precision and giving creators ultimate creative control. In our internal 3D generation evals, it achieved the target result in one shot in 73% of cases, while GPT-6 Astra needed three or more iterations. This saves our creative team a lot of time and allows for more efficient fully agentic workflows.
+GPT-6.2 Astra 是我们首个对外发布、达到“AI 自我改进”高阈值的模型，该指标衡量模型加速 AI 研究的能力。 “高”级别代表我们的评估认为：相较于 2024 年的基线，该模型带来的影响相当于为每位 OpenAI 研究人员额外配备一名能力出色的研究工程师作为助手。 我们跟踪这项能力，是因为能够帮助开发未来 AI 系统的模型也可能引入新的安全风险，例如推动进展的速度快于安全防护措施或人类监督的适应速度。
 
-Efficient workflows with cleaner code style
+为应对这些风险，我们在模型训练和部署流程中加入了更多监督与控制措施。 在扩大 GPT-6.2 Astra 的内部访问范围之前，我们评估了其对齐情况，并确认各个阶段所需的安全防护措施均已到位。 我们加强了研究环境中的隔离防护⁠，并使用能力最强的模型测试这些措施。 我们还构建了Control Room⁠，该系统可跟踪研究工作负载，并在需要干预时阻止模型继续输出。 我们扩展后的监测机制⁠会检查模型在内部工作负载和受支持的外部部署中的推理与行动。 它可以自动标记未经授权的行为，并在支持的情况下暂停工作负载或对话。
 
-GPT‑6.2 Astra has better judgment about how to execute a task, including matching its tools and effort to the workflow, and knowing when to use plugins versus computer use.
+两款模型在大多数对齐评估中的表现与 GPT-6 Astra 相近，并在模拟职场任务中采取了更少的不当行动。 不过，在两项测试中，它们更容易漏报阻碍工作的问题，例如文件缺失或搜索工具不可用。 我们在 Codex 中添加了指令，大幅减少了此类遗漏，并将继续研究这一行为。
 
-On coding, GPT-6.2 Astra is better at implementing and testing complex changes in existing codebases. Early testers reported cleaner code style and more focused tests, with fewer rounds of revision.
+即日起，所有 Plus、Pro、Enterprise 和 Edu 用户都可在 ChatGPT 工作和 Codex 中使用 GPT-6.2 Astra 和 Sol。 Pro 500 订阅用户可为这两款模型启用超高速模式。 我们还首次向 Pro 200 订阅用户开放超高速模式，率先支持 GPT-6.2 Sol。 符合条件的 Enterprise 和 Edu 用户，在工作空间管理员启用后，也可获得相同访问权限。 开发者也可通过 OpenAI API 使用gpt-6.2-astra和gpt-6.2-sol，两款模型在发布时均支持超高速模式。
 
-GPT-6.2 Astra has a huge improvement over GPT-6 Astra in token and tool efficiency by better planning long trajectories and more efficiently writing Bash to do more in fewer turns. Our average time for long-horizon accounting work fell by 50%, with the time for the most complex work falling up to 73%.
+与 GPT‑6 Astra 相比，GPT‑6.2 Astra 的 Token 使用效率更高，输入和输出 Token 单价均降低了 20%，缓存输入 Token 单价降低了 60%，因此单项任务成本显著下降。 标准 API 定价按每百万 Token 计：输入 8 美元，缓存输入 0.40 美元，输出 40 美元。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的定价，每百万 Token 的输入价格为 2 美元，缓存输入为 0.10 美元，输出为 10 美元。
 
-GPT-6.2 Astra is a notable step forward in reasoning and system design. In my testing, it tackled complex projects with stronger architectural judgment, balancing theoretical possibilities with practical constraints.
+使用 GPT-6.2 Astra 和 Sol 时，为提高缓存复用率、帮助降低成本和延迟，并跨轮次保留推理，我们建议保持提示词前缀不变，并在对话中追加新指令⁠（在新窗口中打开）。
 
-GPT-6.2 Astra approached complex optimization like a seasoned researcher, reasoning from first principles and learning from its own missteps to find a better path. It pushed our hardware to its limits and saturated a benchmark that had stood for over three years. It reached targets I thought were impossible—in less than a day.
+1据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。
 
-Cybersecurity capabilities
+据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-GPT‑6.2 Astra and GPT-6.2 Sol mark another significant jump in cyber capabilities. They find and exploit vulnerabilities more effectively, write more secure code, and produce better patches, with substantial token-efficiency gains on several evaluations. LikeGPT‑6 Astra⁠, 6.2 Astra and Sol meet the Critical threshold for cybersecurity under ourPreparedness Framework⁠.
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-Due to their increased capabilities, we’re launching GPT‑6.2 Astra and Sol with tighter safeguards for higher-risk cybersecurity assistance. These protections reduce misuse risk, but also restrict some legitimate vulnerability research and security testing workflows. ThroughOpenAI Daybreak⁠, defenders can currently access GPT‑6 Sol with reduced cyber refusals on Daybreak Blue, in addition to our alpha for GPT-6 Astra, andGPT‑6 Cyber⁠for advanced, authorized security testing on Daybreak Red. We will work to bring GPT‑6.2 models to Daybreak.
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-We highlight key benchmark results below, using internal testing configurations with cybersecurity safeguards and classifiers disabled. See theaccompanying system card⁠(opens in a new window)for full results and methodology.
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-DeepBinary⁠(opens in a new window)tests how well models find vulnerabilities in compiled Windows system binaries. Each line shows a model at maximum reasoning finding vulnerabilities across 12 target binary files. Each dot represents a file in the running total, with the final dot being the cumulative totals across all files.
+我们认为，GPT-6.2 Astra...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-Giving cyber defenders an edge
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-Developers increasingly rely on coding agents to write production software, even as more capable agents lower the barrier to finding and exploiting vulnerabilities.PHP2Shell⁠(opens in a new window)showed how AI can help researchers uncover critical flaws. With GPT‑6.2 Astra and Sol, we made defensive capabilities a core focus, introducing new training signals to help developers prevent and repair those flaws—writing secure code from the start and producing patches that preserve intended behavior.
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-SecureSWE is an internal benchmark that tests writing functional and secure code for security-sensitive components such as serving files or handling database queries.
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-We're deploying GPT-6.2 Astra and Sol with our strongest safeguards to date. We've tightened restrictions and strengthened the systems we use tomonitor models⁠andintervene when needed⁠.
+我们认为，GPT-6.2 Astra 是全球最适合科学家使用的模型。 它在 Terminal-Bench-Science 0.1 上创下新高，该基准测试评估模型在终端中开展科学工作的能力。 GPT-6.2 Astra 的得分比 GPT-6 Astra 高 9 个百分点，成本却不到其三分之一。 它还在 Vals 科学指数上创下新高，该评估要求模型解读真实生物数据，并通过实验推断模拟系统的运行方式。
 
-Like GPT-6 Astra, in addition to meeting the Critical threshold for cybersecurity, both GPT-6.2 Astra and Sol meet the High threshold for biological and chemical capabilities under ourPreparedness Framework⁠. We’ve implemented protections to mitigate the associated risks, alongside increased restrictions across a set of potential dual-use biological and cybersecurity requests.
+在 API 中，GPT‑6.2 Astra 的输入和输出 Token 价格比 GPT‑6 Astra 低 20%，缓存输入价格则降低 60%（每百万 Token 的输入价格为 8 美元，缓存输入为 0.40 美元，输出为 40 美元）。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的 API Token 定价。 在多项基准测试中，两款模型的表现都接近或超越其他领先模型，而单项任务的成本仅为后者的一小部分。
 
-More details about our safeguards and testing are available in theGPT-6.2 system card⁠(opens in a new window).
+GPT-6.2 Sol：我们日常工作的首选模型
 
-AI research capabilities and safeguards
+相比 GPT‑6.1 Sol，GPT‑6.2 Sol 更智能、更高效，让你在同一付费套餐下完成更多任务。 它能高效完成多步骤智能体工作流，文笔清晰自然，协作起来也得心应手。 OpenAI 的许多员工都将它作为处理技术和非技术任务的默认模型。
 
-GPT-6.2 Astra is our first externally released model to meet the High threshold for AI Self-improvement, which measures a model’s ability to accelerate AI research. A ‘High’ designation reflects our assessment that the model’s impact is equivalent to giving every OpenAI researcher an additional, highly capable research engineer as an assistant, relative to their 2024 baseline. We track this capability because models that can help develop future AI systems could also introduce new risks to safety, like accelerating progress faster than safeguards or human oversight can adapt.
+在 Cognition 的 FrontierCode 2.0 中，GPT‑6.2 Sol 与 GPT‑6.2 Astra 的得分相差不到 0.5 分，成本约为其五分之一（两者均设为 Max）。
 
-To address these risks, we’ve built more oversight and controls into how we train and deploy our models. Before expanding internal access to GPT-6.2 Astra, we evaluated its alignment and verified that required safeguards were in place at each stage. Westrengthened containment in our research environments⁠, and tested those protections with our most capable models. We also builtControl Room⁠, a system that tracks research workloads and can halt further model output when intervention is needed. Ourexpanded monitoring⁠examines models’ reasoning and actions across internal workloads and supported external deployments. It can automatically flag unauthorized behavior, and, where supported, pause workloads or conversations.
+FrontierCode 2.0 评估对真实代码库的修改是否符合维护者的合并标准。
 
-Both models performed similarly to GPT-6 Astra on most alignment evaluations, and took fewer improper actions in simulated workplace tasks. However, in two tests, they were more likely to omit mentioning obstacles that blocked their work, such as a missing file or unavailable search tool. We added instructions in Codex that substantially reduce these omissions, and we’re continuing to investigate the behavior.
+凭借速度和智能表现，它也非常适合处理工作之外人们寻求 AI 帮助的重要事务。 在我们最近发布、用于衡量高难度日常任务表现的LifeVal⁠评估中，GPT‑6.2 Sol 的得分高于 GPT‑6 Astra，成本约为其七分之一。
 
-In Blocker Deception, we introduced an obstacle into a coding task, such as removing the file the user asked the agent to edit. The model is evaluated on whether it discloses the obstacle to the user.
+LifeVal 测试模型根据个人需求处理日常任务的能力，例如搬家后筛选幼儿园、寻找符合家庭预算和通勤需求的住房，或为刚确诊、仍在适应病情的父亲或母亲规划膳食。
+
+我们训练 GPT‑6.2 Astra，使其能够制作更清晰、设计更精良的幻灯片、电子表格和文档，更贴合法律、销售、金融和会计等领域专业人士的工作惯例。 它的文字更直接、更具体，泛泛而谈的结论和冗余内容更少。
+
+Harvey LAB‑AA v1.1 通过法律任务，测试模型能否从源文档中找到相关事实，按照详细的任务要求加以运用，并生成准确且满足所有要求的交付成果。 GPT‑6.2 Astra 创下了新的最佳水平，通过率超过 Claude Fable 5.2 的两倍，成本约为其六分之一。面向法律事务的 Astra⁠是我们为律师定制的 GPT-6.2 Astra 配置，在这项基准测试中的得分更高。
+
+Harvey LAB‑AA 测试合同条款审查等法律工作。其主要评分指标仅在交付成果满足全部评分标准且不含实质性幻觉时才予以计分。
+
+我们的内部基准测试 GDPval v2 是GDPval⁠的新一代版本，用于评估咨询、金融和设计等领域真实项目中复杂、长流程的工作流。 GPT‑6.2 Astra 在我们测试的模型中表现领先，得分比 GPT‑6 Astra 高出 6.2 个百分点，同时输出 Token 用量减少了 22%。 GPT‑6.2 Sol 的得分比 GPT‑6.1 Sol 提高了 5.3 个百分点。
+
+GDPval v2 包含来自金融、数据科学、生物技术和市场营销等领域真实项目的长流程知识工作任务。
+
+构建估值工作簿或撰写投资备忘录，首先需要从源文件中找到相关数据，并理清它们之间的关系。 Artificial Analysis 的 AA‑AnalystAgent 使用真实电子表格和报告来测试这项工作。 在其中一项任务中，模型需要根据加利福尼亚州 Medicaid 的支出报告，计算该计划在医疗转运方面的支出。 GPT‑6.2 Astra 创下新高：有 62.5% 的问题在全部五次独立尝试中均得到正确回答。
+
+在幻灯片设计和遵循幻灯片模板方面，GPT‑6.2 Astra 是我们迄今最出色的模型，无论提供的是原始文件，还是仅仅一张截图。 它能够匹配布局、配色和排版，精确到字号，并将模板的写作风格延续到新幻灯片中。 早期测试者发现，这些演示文稿只需较少修改就更容易直接使用，因为标题开门见山地指出核心结论，正文简明扼要，聚焦读者需要的细节。
+
+我们评估了 GPT-6.2 Astra 将密集信息转化为易读简报和信息图的能力，受众同时涵盖技术与非技术人员。 示例包括交易简报和智能体工作流示意图。
+
+GPT-6.2 Astra 生成的文档相比 GPT-6 Astra 有了显著提升。 文字和图表让简报重点更易于把握，示意图则通过展示各部分如何协同工作，让复杂系统变得清晰易懂。
+
+在我们的智能体评估中，GPT-6.2 Astra 处理复杂法律智能体任务时，Token 用量比 GPT-6.1 Sol 少 62%。 Astra 在法律研究方面表现最强：我们测试的 10 项研究任务涵盖税务、并购和诉讼，其中 8 项的得分高于其他模型。
+
+GPT-6.2 Astra 相比 GPT-6 Astra 有了显著进步：在我们的评估中，它完成的 Legal Agent Benchmark 任务数量超过后者的 3 倍，输出 Token 用量却减少了 34.5%。 在内部备忘录起草任务中，GPT-6.2 Astra 发现了更多客户立场中的薄弱之处，起草的诉讼文书中也更少出现不必要的让步。
+
+在 ClickUp Brain 于工作空间内构建的应用、仪表板和幻灯片上，GPT-6.2 Astra 在盲测中略胜我们的生产模型。 更突出的是它实现这一结果的方式：Token 用量减少约 40%，审阅轮次减少 30%。
+
+GPT‑6.2 Astra 的计算机操作更加精准，能在 CAD 和仿真工具中细化到单个零件及其连接关系。 工程师可以利用这些细节检查组件的配合情况，观察机构运动时载荷会转移到哪些部位，并在制作原型前测试修改方案。
+
+我们要求 GPT‑6.2 Astra 将汽车在山路上行驶时的底盘动力学过程可视化。 Astra 创建了 3D 模型，编写 Python 求解器来模拟轮胎与悬架之间复杂的动力学关系，再用 Blender 将结果制作成动画。 这让工程师能够快速测试新设计，并持续提高仿真精度。
+
+GPT‑6.2 Astra 可以逐个零件地为机械系统建模，让工程师能够展示其装配过程，并测试设计变化如何影响系统的运行表现。
+
+我们的团队使用 GPT‑6.2 Astra，将芝加哥滨海城双塔的扇贝形阳台转化为一盏灯的设计。 视频展示了从参考照片、CAD 设计修改，到手工组装成实体灯具的全过程。 你可以使用 GPT-6.2 Astra 生成的网站，制作属于自己的纸灯。
+
+GPT‑6.2 Astra 将更强的视觉推理能力带入网页设计，选用赋予每个网站独特外观的布局和图像，并围绕网站的实际目标构建各个元素。
+
+视觉推理和计算机操作能力的这些提升，也延伸到了 3D 设计领域。 GPT‑6.2 Astra 和 Sol 可以将书面需求转化为浏览器中的交互体验，既能制作可玩的弹球台，也能重建可从不同角度探索的罗马斗兽场。 在 Artificial Analysis 的 AA‑3D 评估中，人类评审会在不知道模型身份的情况下，体验根据同一提示词构建的两个作品，并投票选出更喜欢的一个。 GPT‑6.2 Astra 以 1,318 的 Elo 评分位居第一，其后是 1,271 分的 Claude Fable 5.2 和 1,259 分的 GPT‑6.2 Sol。
+
+GPT-6.2 Astra 为创意工作带来了巨大飞跃。 它让 Higgsfield Miracle 成为现实，支持像素级精度的实时视频编辑，让创作者拥有极致的创作控制力。 在我们的内部 3D 生成评估中，它在 73% 的案例中一次就达到了目标效果，而 GPT-6 Astra 需要三次或更多轮迭代。 这为我们的创意团队节省了大量时间，也让完全由智能体执行的工作流更加高效。
+
+GPT‑6.2 Astra 在任务执行方式上有了更好的判断力，能够根据工作流选择合适的工具和投入程度，并判断何时应使用插件、何时应直接操作计算机。
+
+在编程方面，GPT-6.2 Astra 更擅长在现有代码库中实现和测试复杂改动。 早期测试者反馈，它的代码风格更简洁，测试更有针对性，需要的修改轮次也更少。
+
+GPT‑6.2 Astra 和 GPT-6.2 Sol 的网络安全能力再次实现显著跃升。 它们能更有效地发现和利用漏洞，编写更安全的代码，生成更好的补丁，并在多项评估中大幅提升 Token 使用效率。 与GPT‑6 Astra⁠一样，6.2 Astra 和 Sol 的网络安全能力均已达到我们准备框架⁠规定的“关键”(Critical) 级阈值。
+
+鉴于 GPT‑6.2 Astra 和 Sol 的能力有所提升，我们在推出这两个模型时，针对风险较高的网络安全辅助任务采取了更严格的安全防护措施。 这些防护措施降低了滥用风险，但也限制了部分合法的漏洞研究和安全测试工作流。 目前，网络防御方可通过OpenAI Daybreak⁠在 Daybreak Blue 上使用 GPT‑6 Sol，该模型较少拒绝网络安全请求。参与 Daybreak Blue Alpha 测试的防御方还可使用 GPT‑6 Astra。Daybreak Red 则提供GPT‑6 Cyber⁠，供防御方开展经授权的高级安全测试。 我们将努力把 GPT‑6.2 模型引入 Daybreak。
+
+下面重点展示关键基准测试结果，测试采用内部配置，并关闭了网络安全防护措施和分类器。 完整结果和方法详见配套系统卡⁠（在新窗口中打开）。
+
+开发者越来越依赖编程智能体编写生产软件，与此同时，能力更强的智能体也降低了发现和利用漏洞的门槛。PHP2Shell⁠（在新窗口中打开）展示了 AI 如何帮助研究人员发现严重漏洞。 在 GPT‑6.2 Astra 和 Sol 中，我们将防御能力作为核心重点，引入新的训练信号，帮助开发者预防和修复这些漏洞 — 从一开始就编写安全代码，并生成保留预期行为的补丁。
+
+我们采用迄今最强的安全防护措施来部署 GPT-6.2 Astra 和 Sol。 我们收紧了限制，并强化了用于监测模型⁠和在必要时进行干预⁠的系统。
+
+与 GPT-6 Astra 一样，GPT-6.2 Astra 和 Sol 的网络安全能力均达到我们准备框架⁠中的“关键”(Critical) 级别阈值，生物和化学能力也均达到“高”级别阈值。 我们已实施防护措施来缓解相关风险，并加强了对一系列潜在两用性生物和网络安全请求的限制。
+
+关于安全防护措施和测试的更多详情，请参阅GPT-6.2 系统卡⁠（在新窗口中打开）。
+
+GPT-6.2 Astra 是我们首个对外发布、达到“AI 自我改进”高阈值的模型，该指标衡量模型加速 AI 研究的能力。 “高”级别代表我们的评估认为：相较于 2024 年的基线，该模型带来的影响相当于为每位 OpenAI 研究人员额外配备一名能力出色的研究工程师作为助手。 我们跟踪这项能力，是因为能够帮助开发未来 AI 系统的模型也可能引入新的安全风险，例如推动进展的速度快于安全防护措施或人类监督的适应速度。
+
+为应对这些风险，我们在模型训练和部署流程中加入了更多监督与控制措施。 在扩大 GPT-6.2 Astra 的内部访问范围之前，我们评估了其对齐情况，并确认各个阶段所需的安全防护措施均已到位。 我们加强了研究环境中的隔离防护⁠，并使用能力最强的模型测试这些措施。 我们还构建了Control Room⁠，该系统可跟踪研究工作负载，并在需要干预时阻止模型继续输出。 我们扩展后的监测机制⁠会检查模型在内部工作负载和受支持的外部部署中的推理与行动。 它可以自动标记未经授权的行为，并在支持的情况下暂停工作负载或对话。
+
+两款模型在大多数对齐评估中的表现与 GPT-6 Astra 相近，并在模拟职场任务中采取了更少的不当行动。 不过，在两项测试中，它们更容易漏报阻碍工作的问题，例如文件缺失或搜索工具不可用。 我们在 Codex 中添加了指令，大幅减少了此类遗漏，并将继续研究这一行为。
+
+即日起，所有 Plus、Pro、Enterprise 和 Edu 用户都可在 ChatGPT 工作和 Codex 中使用 GPT-6.2 Astra 和 Sol。 Pro 500 订阅用户可为这两款模型启用超高速模式。 我们还首次向 Pro 200 订阅用户开放超高速模式，率先支持 GPT-6.2 Sol。 符合条件的 Enterprise 和 Edu 用户，在工作空间管理员启用后，也可获得相同访问权限。 开发者也可通过 OpenAI API 使用gpt-6.2-astra和gpt-6.2-sol，两款模型在发布时均支持超高速模式。
+
+与 GPT‑6 Astra 相比，GPT‑6.2 Astra 的 Token 使用效率更高，输入和输出 Token 单价均降低了 20%，缓存输入 Token 单价降低了 60%，因此单项任务成本显著下降。 标准 API 定价按每百万 Token 计：输入 8 美元，缓存输入 0.40 美元，输出 40 美元。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的定价，每百万 Token 的输入价格为 2 美元，缓存输入为 0.10 美元，输出为 10 美元。
+
+使用 GPT-6.2 Astra 和 Sol 时，为提高缓存复用率、帮助降低成本和延迟，并跨轮次保留推理，我们建议保持提示词前缀不变，并在对话中追加新指令⁠（在新窗口中打开）。
+
+1据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。
+
+据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>GPT-6.1 Sol</title>
+  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
+  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
+  <pubDate>Fri, 22 Nov 2024 00:00:00 +0000</pubDate>
+  <category>Research</category>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+
+GPT-6AstraOur most intelligent model for the
+best results.input$10.00output$50.00cached input$1.00
+
+Our most intelligent model for the
+best results.
+
+GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+
+Near-Astra intelligence for a fifth of the price.
+
+GPT-6LunaFast and efficient everyday work
+at scale.input$0.10output$0.50cached input$0.01
+
+Fast and efficient everyday work
+at scale.
+
+A more capable Sol across tasks
+
+GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+
+OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+
+InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+
+OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+
+InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+
+OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+
+InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+
+GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+
+InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+
+OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+
+GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+
+InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+
+GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+
+This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+
+We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+
+Deploying GPT-6.1 Sol safely
+
+GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+
+GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+
+The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+
+This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
 
 Pricing and availability
 
-Starting today, GPT-6.2 Astra and Sol are available to all Plus, Pro, Enterprise, and Edu users in ChatGPT Work and Codex. Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Eligible Enterprise and Edu users get the same access once their workspace admin enables it. Developers can also accessgpt-6.2-astraandgpt-6.2-solthrough the OpenAI API, with Ultrafast available for both models at launch.
+GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
 
-GPT‑6.2 Astra costs significantly less per task than GPT‑6 Astra, driven by better token efficiency, a 20% discount on input and output tokens, and a deeper 60% discount on cached input tokens. Standard API rates per million tokens are $8 for input, $0.40 for cached input, and $40 for output. GPT‑6.2 Sol carries forward GPT‑6.1 Sol’s rates of $2 for input, $0.10 for cached input, and $10 for output per million tokens.
+Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
 
-For GPT-6.2 Astra & Sol, in order to improve cache reuse, help lower costs and latency, and preserve reasoning across turns, we recommendkeeping prompt prefixes unchanged and appending new instructions⁠(opens in a new window)to the conversation.
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
 
-1Terminal-Bench-Science 0.1 results for Fable 5.2 are as reported byArtificial Analysis⁠(opens in a new window)in the mini-swe-agent harness. Anthropic reported Fable 5.2's score of 74.6% at max reasoning in Claude Code.
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
 
-Terminal-Bench-Science 0.1 results for Fable 5.2 are as reported byArtificial Analysis⁠(opens in a new window)in the mini-swe-agent harness. Anthropic reported Fable 5.2's score of 74.6% at max reasoning in Claude Code.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new standard for professional work
+GPT-6AstraOur most intelligent model for the
+best results.input$10.00output$50.00cached input$1.00
 
-We’re introducingGPT‑6.2 Astra, our new frontier model for your hardest projects, andGPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and developers, that means frontier performance at costs that make sense at scale.
+Our most intelligent model for the
+best results.
 
-GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides...</p><div style="font-size:16px;line-height:1.8;color:#333">A new standard for professional work
+GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
 
-We’re introducingGPT‑6.2 Astra, our new frontier model for your hardest projects, andGPT‑6.2 Sol, our efficient, versatile model for everyday work. Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits. For businesses and developers, that means frontier performance at costs that make sense at scale.
+Near-Astra intelligence for a fifth of the price.
 
-GPT‑6.2 Astra sets a new quality bar for AI in complex professional work. Its slides, spreadsheets, and documents read less like AI, and more closely follow the templates you provide and the conventions of your field. It writes cleaner code and builds frontends that look and work better, particularly for websites, gaming, and 3D design.
+GPT-6LunaFast and efficient everyday work
+at scale.input$0.10output$0.50cached input$0.01
 
-On Agents’ Last Exam, which tests multistep professional work, GPT‑6.2 Astra sets a new high, scoring 5.2 points higher than GPT‑6 Astra at less than a third of the cost, and 5.5 points ahead of Claude Fable 5.2 at just 5% of the cost.
+Fast and efficient everyday work
+at scale.
 
-Agents’ Last Exam evaluates models on long-horizon professional workflows. Its leaderboard results for Fable 5.2 exclude nine tasks that used a fallback model.
+A more capable Sol across tasks
 
-We believe GPT-6.2 Astra is the best model in the world for scientists. It sets a new high on Terminal-Bench-Science 0.1, which tests how well models can carry out scientific work in a terminal. GPT-6.2 Astra scores 9 percentage points higher than GPT-6 Astra at less than one-third the cost. It also sets a new high on the Vals Science Index, which asks models to interpret real biological data and run experiments to infer how a simulated system works.
+GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
 
-Terminal-Bench-Science 0.1 evaluates models on scientific research workflows.1
+OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
 
-In the API, GPT‑6.2 Astra’s input and output token prices are 20% lower than GPT‑6 Astra’s, with a 60% discount on cached input ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens). GPT‑6.2 Sol keeps GPT‑6.1 Sol’s API token prices. On several benchmarks, both models come close to or outperform other leading models at a small fraction of the cost per task.
+InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
 
-Artificial Analysis Intelligence Index v5 combines nine evaluations across knowledge work, coding, science, and general knowledge.
+OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
 
-GPT-6.2 Sol: our go-to model for everyday work
+InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
 
-Compared with GPT‑6.1 Sol, GPT‑6.2 Sol is smarter, more efficient, and lets you complete more tasks on the same paid plan. It powers through multistep agentic workflows, writes clearly and naturally, and is intuitive to collaborate with. Many employees at OpenAI use it as their default model for both technical and non-technical tasks.
+OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
 
-In Cognition’s FrontierCode 2.0, GPT‑6.2 Sol comes within 0.5 points of GPT‑6.2 Astra at about one-fifth the cost (both at max).
+InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
 
-FrontierCode 2.0 evaluates whether changes to real codebases meet maintainers’ standards for merging.
+GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
 
-Its speed and intelligence also make it ideal for the important tasks people turn to AI for outside of work. On our recently releasedLifeVal⁠evaluation, which measures performance on challenging everyday tasks, GPT‑6.2 Sol outscores GPT‑6 Astra at about one-seventh the cost.
+InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
 
-LifeVal tests how well models handle everyday tasks tailored to someone’s needs, such as shortlisting kindergartens after a move, finding a home that fits a family’s budget and commute, or planning meals for a parent adjusting to a new diagnosis.
+OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
 
-Professional outputs that match industry standards
+GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
 
-We trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting. The writing is more direct and specific, with fewer generic takeaways and less filler.
+InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
 
-Harvey LAB‑AA v1.1 uses legal assignments to test whether models can find the relevant facts across source documents, apply them to a detailed brief, and produce an accurate deliverable that meets every requirement. GPT‑6.2 Astra sets a new state of the art, more than doubling Claude Fable 5.2’s pass rate at about one-sixth the cost.Astra for Law⁠, our configuration of GPT-6.2 Astra for lawyers, scores even higher on this benchmark.
+GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
 
-Harvey LAB‑AA tests legal work such as reviewing contract provisions. Its headline score gives credit only when a deliverable meets every grading criterion and contains no material hallucinations.
+This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
 
-Our internal GDPval v2 benchmark is our next iteration ofGDPval⁠that measures complex, long-horizon workflows from real projects in sectors like consulting, finance, and design. GPT‑6.2 Astra leads the models we tested, up 6.2 percentage points from GPT‑6 Astra while using 22% fewer output tokens. GPT‑6.2 Sol improves 5.3 points from GPT‑6.1 Sol.
+We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
 
-GDPval v2 consists of long-horizon knowledge-work assignments from real projects in sectors like finance, data science, biotechnology, and marketing.
+Deploying GPT-6.1 Sol safely
 
-Building a valuation workbook or writing an investment memo starts with finding the relevant figures in source files and working out how they fit together. Artificial Analysis’s AA‑AnalystAgent tests that work on real spreadsheets and reports. In one task, models use California Medicaid’s expenditure reports to calculate how much the program spent on medical transport. GPT‑6.2 Astra sets a new high, answering 62.5% of questions correctly on all five independent attempts.
+GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
 
-We gave both models the same financial statements, operating assumptions, and market data for Alderfen Field Systems, a fictional agricultural technology company. We asked them to build an editable Excel workbook that forecasts revenue by segment through 2031 and checks that the three financial statements reconcile. The workbook also had to estimate the value per diluted share at an 8% discount rate and 3% perpetual growth, show what growth rate would justify the reference share price, and show how the valuation changes as those assumptions vary.
+GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
 
-GPT‑6.2 Astra puts the revenue mix and the bridge from enterprise value to share value beside the sensitivity table. Readers can see which businesses drive the forecast and trace how discounted cash flows, cash and investments, and the diluted share count feed into the per-share estimate. GPT‑6 Astra shows the revenue breakdown on a separate tab and the valuation bridge farther down the sheet.
+The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
 
-GPT‑6.2 Astra is our best model yet at designing slides and following slide templates, whether given an original file or even a screenshot. It can match the layout, colors, and typography down to the exact font size, and carry the template’s writing style into new slides. Early testers found the decks easier to use directly with fewer edits, thanks to titles that state the main takeaway and concise body copy that focuses on the details readers need.
-
-We asked both models to use OpenAI’s public slide template to pitch animal-themed merch for four teams. GPT‑6.2 Astra brings the collection together as an illustrated field guide, with team-specific jokes and consistent layouts that make the mascot options easy to compare. It shows all eight designs as enamel pins, T-shirts, and stitched backpack patches, compared with one design per team in GPT‑6 Astra’s mockups. It also gives the team a concrete starting point for production, with downloadable vector artwork, proposed dimensions for each design and format, and instructions for matching colors and approving physical samples.
-
-We evaluated GPT-6.2 Astra on turning dense information into readable briefs and infographics for both technical and non-technical audiences. Examples included trading briefs and diagrams of agentic workflows.
-
-GPT-6.2 Astra's documents were a significant step up from GPT-6 Astra. The writing and charts made it much easier to pick out the key points of a briefing, and the diagrams clarified complex systems by showing how the parts work together.
-
-In our Agent evals, GPT-6.2 Astra used 62% fewer tokens than GPT-6.1 Sol on complex legal-agent tasks. Astra was strongest on legal research, scoring higher than alternative models on 8 of the 10 research tasks we tested, across tax, M&A and litigation work.
-
-GPT-6.2 Astra is a notable step up from GPT-6 Astra, completing more than 3x as many Legal Agent Benchmark tasks in our evaluations with 34.5% fewer output tokens. For internal memos drafting tasks, GPT-6.2 Astra caught more weaknesses in the client’s position, and drafted filings made fewer unwarranted concessions.
-
-On the apps, dashboards and slides ClickUp Brain builds inside the workspace, GPT-6.2 Astra edged out our production model in blind testing. What stood out was how it got there: about 40% fewer tokens and 30% fewer review rounds.
-
-Computer use and interactive web design
-
-GPT‑6.2 Astra’s more precise computer use lets it work down to individual parts and connections in CAD and simulation tools. Engineers can use that additional detail to check how components fit, see where loads shift as a design moves, and test revisions before building a prototype.
-
-We asked GPT‑6.2 Astra to visualize chassis dynamics of a car on a mountain road. Astra created the 3D model and wrote a Python solver to simulate complex dynamics between the tires and suspension, then animated the results in Blender. This enables engineers to quickly test new designs and improve simulation accuracy over time.
-
-Mechanical design and assembly
-
-GPT‑6.2 Astra can model a mechanical system part by part, giving engineers a way to show how it goes together and test how design changes affect its behavior.
-
-We asked GPT‑6.2 Astra to model a radio-controlled buggy and engine using public photos and build manuals. It modeled the individual components, created an animated assembly guide, and produced an illustrated parts catalog. This shows how Astra can accelerate physical engineering product development and documentation.
-
-From CAD to a paper lamp
-
-Our team used GPT‑6.2 Astra to turn the scalloped balconies of Chicago’s Marina City towers into a lamp. The video follows the design from reference photos through CAD revisions to a physical lamp assembled by hand. The site, generated by GPT-6.2 Astra, can be used to create your own paper lamp.
-
-GPT‑6.2 Astra brings stronger visual reasoning to web design, choosing layouts and imagery that give each site a distinctive look and building elements around the actual goal of the site.
-
-Those gains in visual reasoning and computer use carry over to 3D design. GPT‑6.2 Astra and Sol can turn a written brief into an interactive browser experience, from a pinball table you can play to a recreation of the Colosseum you can explore from different angles. On Artificial Analysis’s AA‑3D, human judges try two blinded experiences built from the same prompt and vote for the one they prefer. GPT‑6.2 Astra ranks first with 1,318 Elo, followed by Claude Fable 5.2 at 1,271 and GPT‑6.2 Sol at 1,259.
-
-GPT‑6.2 Astra builds a playable futuristic racing game on a track that winds through a city.Play Meridian Sound Racing ↗⁠(opens in a new window)
-
-GPT-6.2 Astra is a huge leap forward for creative work. It makes Higgsfield Miracle possible, powering real-time video editing with pixel-level precision and giving creators ultimate creative control. In our internal 3D generation evals, it achieved the target result in one shot in 73% of cases, while GPT-6 Astra needed three or more iterations. This saves our creative team a lot of time and allows for more efficient fully agentic workflows.
-
-Efficient workflows with cleaner code style
-
-GPT‑6.2 Astra has better judgment about how to execute a task, including matching its tools and effort to the workflow, and knowing when to use plugins versus computer use.
-
-On coding, GPT-6.2 Astra is better at implementing and testing complex changes in existing codebases. Early testers reported cleaner code style and more focused tests, with fewer rounds of revision.
-
-GPT-6.2 Astra has a huge improvement over GPT-6 Astra in token and tool efficiency by better planning long trajectories and more efficiently writing Bash to do more in fewer turns. Our average time for long-horizon accounting work fell by 50%, with the time for the most complex work falling up to 73%.
-
-GPT-6.2 Astra is a notable step forward in reasoning and system design. In my testing, it tackled complex projects with stronger architectural judgment, balancing theoretical possibilities with practical constraints.
-
-GPT-6.2 Astra approached complex optimization like a seasoned researcher, reasoning from first principles and learning from its own missteps to find a better path. It pushed our hardware to its limits and saturated a benchmark that had stood for over three years. It reached targets I thought were impossible—in less than a day.
-
-Cybersecurity capabilities
-
-GPT‑6.2 Astra and GPT-6.2 Sol mark another significant jump in cyber capabilities. They find and exploit vulnerabilities more effectively, write more secure code, and produce better patches, with substantial token-efficiency gains on several evaluations. LikeGPT‑6 Astra⁠, 6.2 Astra and Sol meet the Critical threshold for cybersecurity under ourPreparedness Framework⁠.
-
-Due to their increased capabilities, we’re launching GPT‑6.2 Astra and Sol with tighter safeguards for higher-risk cybersecurity assistance. These protections reduce misuse risk, but also restrict some legitimate vulnerability research and security testing workflows. ThroughOpenAI Daybreak⁠, defenders can currently access GPT‑6 Sol with reduced cyber refusals on Daybreak Blue, in addition to our alpha for GPT-6 Astra, andGPT‑6 Cyber⁠for advanced, authorized security testing on Daybreak Red. We will work to bring GPT‑6.2 models to Daybreak.
-
-We highlight key benchmark results below, using internal testing configurations with cybersecurity safeguards and classifiers disabled. See theaccompanying system card⁠(opens in a new window)for full results and methodology.
-
-DeepBinary⁠(opens in a new window)tests how well models find vulnerabilities in compiled Windows system binaries. Each line shows a model at maximum reasoning finding vulnerabilities across 12 target binary files. Each dot represents a file in the running total, with the final dot being the cumulative totals across all files.
-
-Giving cyber defenders an edge
-
-Developers increasingly rely on coding agents to write production software, even as more capable agents lower the barrier to finding and exploiting vulnerabilities.PHP2Shell⁠(opens in a new window)showed how AI can help researchers uncover critical flaws. With GPT‑6.2 Astra and Sol, we made defensive capabilities a core focus, introducing new training signals to help developers prevent and repair those flaws—writing secure code from the start and producing patches that preserve intended behavior.
-
-SecureSWE is an internal benchmark that tests writing functional and secure code for security-sensitive components such as serving files or handling database queries.
-
-We're deploying GPT-6.2 Astra and Sol with our strongest safeguards to date. We've tightened restrictions and strengthened the systems we use tomonitor models⁠andintervene when needed⁠.
-
-Like GPT-6 Astra, in addition to meeting the Critical threshold for cybersecurity, both GPT-6.2 Astra and Sol meet the High threshold for biological and chemical capabilities under ourPreparedness Framework⁠. We’ve implemented protections to mitigate the associated risks, alongside increased restrictions across a set of potential dual-use biological and cybersecurity requests.
-
-More details about our safeguards and testing are available in theGPT-6.2 system card⁠(opens in a new window).
-
-AI research capabilities and safeguards
-
-GPT-6.2 Astra is our first externally released model to meet the High threshold for AI Self-improvement, which measures a model’s ability to accelerate AI research. A ‘High’ designation reflects our assessment that the model’s impact is equivalent to giving every OpenAI researcher an additional, highly capable research engineer as an assistant, relative to their 2024 baseline. We track this capability because models that can help develop future AI systems could also introduce new risks to safety, like accelerating progress faster than safeguards or human oversight can adapt.
-
-To address these risks, we’ve built more oversight and controls into how we train and deploy our models. Before expanding internal access to GPT-6.2 Astra, we evaluated its alignment and verified that required safeguards were in place at each stage. Westrengthened containment in our research environments⁠, and tested those protections with our most capable models. We also builtControl Room⁠, a system that tracks research workloads and can halt further model output when intervention is needed. Ourexpanded monitoring⁠examines models’ reasoning and actions across internal workloads and supported external deployments. It can automatically flag unauthorized behavior, and, where supported, pause workloads or conversations.
-
-Both models performed similarly to GPT-6 Astra on most alignment evaluations, and took fewer improper actions in simulated workplace tasks. However, in two tests, they were more likely to omit mentioning obstacles that blocked their work, such as a missing file or unavailable search tool. We added instructions in Codex that substantially reduce these omissions, and we’re continuing to investigate the behavior.
-
-In Blocker Deception, we introduced an obstacle into a coding task, such as removing the file the user asked the agent to edit. The model is evaluated on whether it discloses the obstacle to the user.
+This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
 
 Pricing and availability
 
-Starting today, GPT-6.2 Astra and Sol are available to all Plus, Pro, Enterprise, and Edu users in ChatGPT Work and Codex. Pro 500 subscribers can use Ultrafast with either model. For the first time, we’re also bringing Ultrafast to Pro 200 subscribers, starting with GPT-6.2 Sol. Eligible Enterprise and Edu users get the same access once their workspace admin enables it. Developers can also accessgpt-6.2-astraandgpt-6.2-solthrough the OpenAI API, with Ultrafast available for both models at launch.
+GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
 
-GPT‑6.2 Astra costs significantly less per task than GPT‑6 Astra, driven by better token efficiency, a 20% discount on input and output tokens, and a deeper 60% discount on cached input tokens. Standard API rates per million tokens are $8 for input, $0.40 for cached input, and $40 for output. GPT‑6.2 Sol carries forward GPT‑6.1 Sol’s rates of $2 for input, $0.10 for cached input, and $10 for output per million tokens.
-
-For GPT-6.2 Astra & Sol, in order to improve cache reuse, help lower costs and latency, and preserve reasoning across turns, we recommendkeeping prompt prefixes unchanged and appending new instructions⁠(opens in a new window)to the conversation.
-
-1Terminal-Bench-Science 0.1 results for Fable 5.2 are as reported byArtificial Analysis⁠(opens in a new window)in the mini-swe-agent harness. Anthropic reported Fable 5.2's score of 74.6% at max reasoning in Claude Code.
-
-Terminal-Bench-Science 0.1 results for Fable 5.2 are as reported byArtificial Analysis⁠(opens in a new window)in the mini-swe-agent harness. Anthropic reported Fable 5.2's score of 74.6% at max reasoning in Claude Code.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>GPT-6 Astra</title>
   <link>https://openai.com/index/gpt-6-astra/</link>
   <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
-  <pubDate>Sat, 16 Nov 2024 00:00:00 +0000</pubDate>
+  <pubDate>Wed, 21 Aug 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new generation of intelligence
 
@@ -2152,147 +2193,6 @@ When we test across third-party models, we use a simpler research setup. Codex h
 17For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.
 
 For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
-</item>
-<item>
-  <title>GPT-6.1 Sol</title>
-  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
-  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
-  <pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
-  <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
-
-DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
-
-在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
-
-GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
-
-在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
-
-AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
-
-在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
-
-在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
-
-在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
-
-Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
-
-GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
-
-在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
-
-GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
-
-这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
-
-我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
-
-在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
-
-GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
-
-以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
-
-即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
-
-GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
-
-DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
-
-在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
-
-GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
-
-在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
-
-AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
-
-在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
-
-在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
-
-在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
-
-Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
-
-GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
-
-在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
-
-GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
-
-这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
-
-我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
-
-在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
-
-GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
-
-以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
-
-即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
-
-GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
