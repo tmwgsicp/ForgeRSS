@@ -5,7 +5,7 @@
 <link>https://openai.com/news/research/?limit=100</link>
 <description>Latest research news and updates from OpenAI</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:38:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 20:58:06 +0000</lastBuildDate>
 <generator>ForgeRSS</generator>
 <atom:link href="https://openai.com/news/research/?limit=100" rel="self" type="application/rss+xml"/>
 <image>
@@ -1774,118 +1774,251 @@ On August 21st, OpenAI internally deployed a temporary harness efficiency improv
   <guid isPermaLink="false">https://openai.com/index/advancing-chip-design-with-our-models/</guid>
   <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">OpenAI’s models are quickly improving the chips that power AI.In August,⁠we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño. Here, we look more closely at the expert-level design improvements behind the Jalapeño gains and how we’re applying the same approach to deliver significant gains on third-party hardware with AMD.
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">OpenAI 的模型正在快速改进支撑 AI 运行的芯片。8 月，⁠我们分享了 OpenAI 工程师如何利用我们的前沿模型，加速首款定制推理芯片 Jalapeño 的开发。本文将深入介绍 Jalapeño 性能提升背后的专家级设计改进，以及我们如何与 AMD 合作，将同样的方法应用于第三方硬件，实现显著提升。
 
-To measure our model’s ability at end to end chip design tasks, we evaluated successive generatio...</p><div style="font-size:16px;line-height:1.8;color:#333">OpenAI’s models are quickly improving the chips that power AI.In August,⁠we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño. Here, we look more closely at the expert-level design improvements behind the Jalapeño gains and how we’re applying the same approach to deliver significant gains on third-party hardware with AMD.
+为衡量模型执行端到端芯片设计任务的能力，我们在两种开源处理器设计上评估了多代模型，得出了一些引人深思的结论。此外，为了以可靠的评估依据助力提升模型能力，我们正与 Synopsys 合作，将前沿智能融入工程师现有的电子设计自动化 (EDA) 工具，助其设计和验证芯片。
 
-To measure our model’s ability at end to end chip design tasks, we evaluated successive generations on two open-source processor designs with interesting findings. And to ground capability development in trusted evaluators, we’re working with Synopsys to integrate frontier intelligence with the electronic design automation (EDA) tools that engineers already use to design and verify chips.
+2025 年初，我们开始使用 GPT‑o3 mini 辅助设计 Jalapeño。即使是这款早期模型，也找到了显著改善功耗、性能和面积 (PPA) 的方法，例如：
 
-Improving Jalapeño’s compute blocks
+在矢量单元中，这个负责管理和执行并行计算任务的模块通过优化浮点加法器和乘法器、转换函数、归约逻辑及特殊函数单元，节约了资源。模型探索了不同的逻辑实现方式，以及如何将计算划分到各个流水线阶段，从而发掘了共享硬件和减少中间存储的机会。
 
-We started usingGPT‑o3 minito help design Jalapeño in early 2025. Even that early model found ways to make nontrivial PPA improvements, such as:
+在矩阵单元中，对浮...</p><div style="font-size:16px;line-height:1.8;color:#333">OpenAI 的模型正在快速改进支撑 AI 运行的芯片。8 月，⁠我们分享了 OpenAI 工程师如何利用我们的前沿模型，加速首款定制推理芯片 Jalapeño 的开发。本文将深入介绍 Jalapeño 性能提升背后的专家级设计改进，以及我们如何与 AMD 合作，将同样的方法应用于第三方硬件，实现显著提升。
 
-In the vector unit, which manages and executes parallel computing tasks, the savings came from floating-point adders and multipliers, conversion functions, reduction logic, and the special-function unit. The models explored both alternative logic implementations and how to divide computations across pipeline stages, finding opportunities to share hardware and reduce intermediate storage.
+为衡量模型执行端到端芯片设计任务的能力，我们在两种开源处理器设计上评估了多代模型，得出了一些引人深思的结论。此外，为了以可靠的评估依据助力提升模型能力，我们正与 Synopsys 合作，将前沿智能融入工程师现有的电子设计自动化 (EDA) 工具，助其设计和验证芯片。
 
-In the matrix unit, an arithmetic component, improvements accumulated across floating-point adders, multipliers, and low-precision dot-product circuits. One multiplier redesign used about 15% less cell area in synthesis while reducing latency from two clock cycles to one. A separate adder redesign reduced cell area by about 15% while retaining its two-cycle latency. Further improvements to dot-product logic and pipeline organization contributed additional savings across the block.
+2025 年初，我们开始使用 GPT‑o3 mini 辅助设计 Jalapeño。即使是这款早期模型，也找到了显著改善功耗、性能和面积 (PPA) 的方法，例如：
 
-Across the broader Jalapeño design effort, the team estimates that model proposed changes reduced standard-cell area by about 13% in the vector unit and 10% in the matrix unit. These optimizations were silicon proven duringJalapeño’s silicon bring-up⁠.
+在矢量单元中，这个负责管理和执行并行计算任务的模块通过优化浮点加法器和乘法器、转换函数、归约逻辑及特殊函数单元，节约了资源。模型探索了不同的逻辑实现方式，以及如何将计算划分到各个流水线阶段，从而发掘了共享硬件和减少中间存储的机会。
 
-Our collaboration with AMD
+在矩阵单元中，对浮点加法器、乘法器和低精度点积电路的改进，逐步提升了这一运算模块的整体表现。其中一项乘法器重设计方案，在综合后节省了约 15% 的单元面积，同时将延迟从两个时钟周期降至一个。另一项加法器重设计方案在保持两个时钟周期延迟的同时，将单元面积减少了约 15%。对点积逻辑和流水线管理方式的进一步改进，也帮助整个模块节省了更多资源。
 
-We have partnered with AMD on PPA improvements and seen up to 14% improvement relative to heavily optimized baselines on the flagship GPU IP. Our model identified further improvements by rewriting the code that describes the chip’s circuits (SystemVerilog RTL). This represents roughly a year of progress achieved in less than 5 months–unprecedented results at the frontier of chip design. AMD has already included some of these changes in a recent design it sent for manufacturing, and added others to its production design files for use in future versions.
+纵观 Jalapeño 的整体设计工作，团队估计：模型提出的改动使矢量单元的标准单元面积减少了约 13%，矩阵单元减少了约 10%。这些优化已在Jalapeño 的芯片初始调试⁠期间通过实硅验证。
 
-We’ve observed the model reason about RTL at the level of an expert microarchitect. The model can rewrite circuits that perform calculations, control operations, or move data. It used Synopsys tools to verify that each rewrite preserved the block’s behavior and to evaluate the trade-offs in power, performance, and area.
+我们与 AMD 合作改进 PPA，在其旗舰 GPU IP 上，相较于经过深度优化的基线，实现了最高 14% 的提升。我们的模型通过重写描述芯片电路的代码 (SystemVerilog RTL)，找到了进一步改进的空间。这相当于在不到 5 个月的时间里取得了约一年的进展，在芯片设计前沿领域实现了前所未有的突破。AMD 已将其中部分改动纳入最近送交制造的一项设计，并将其他改动加入量产设计文件，供后续版本使用。
 
-AMD also verified single-digit percentage gains in PPA across key blocks of its upcoming next-generation flagship CPU using designs written by our model. Looking ahead, we expect further PPA improvements on top of GPU and CPU relative to the most optimized baseline.
+我们观察到，模型对 RTL 的推理能力已达到专业的微架构设计水平。模型能够重写负责计算、控制操作或传输数据的电路。它利用 Synopsys 工具验证每次重写是否保持了模块原有的行为，并评估功耗、性能和面积之间的折衷方案。
 
-Optimizing RISC-V cores
+AMD 还验证，在其即将推出的下一代旗舰 CPU 的多个关键模块中，采用我们的模型编写的设计能够实现个位数百分比的 PPA 提升。展望未来，我们预计：即使以优化最充分的设计为基线，GPU 和 CPU 的 PPA 仍能进一步提升。
 
-Our results on Jalapeño and AMD’s chips show that models can make improvements in production designs. To measure the progression in chip design capabilities from one model generation to the next, we tested each model on two open-source 32-bit RISC-V cores. PicoRV32 is a compact core designed for reprogrammable chips called FPGAs. OpenTitan uses Ibex as the embedded processor in its security chip. Each is a complete processor core for embedded, microcontroller class workloads.
+我们在 Jalapeño 和 AMD 芯片上取得的成果表明，模型能够改进量产设计。为衡量芯片设计能力如何随模型代际演进而提升，我们在两种开源 32 位 RISC-V 内核上测试了各个模型。PicoRV32 是一种紧凑型内核，专为 FPGA 这类可重复编程芯片设计。OpenTitan 在其安全芯片中采用 Ibex 作为嵌入式处理器。两者都是完整的处理器内核，适用于嵌入式微控制器级工作负载。
 
-We gave each model the original hardware description for each core and asked it to increase throughput (the number of instructions the core can execute per second). For example, a change might let a core finish an instruction in fewer clock cycles but make each cycle take longer. Measuring throughput captures both effects.
+我们向每个模型提供了各内核的原始硬件描述，并要求其提高吞吐量，即内核每秒可执行的指令数。例如，某项改动可能让内核用更少的时钟周期完成一条指令，却会延长每个周期的耗时。衡量吞吐量可以同时反映这两种影响。
 
-We checked each design’s outputs in simulation. Designs scored zero if they failed a check or used more than 16 times the original core’s area. For designs that passed, we measured instructions per clock cycle on workloads hidden from the models. We took the geometric mean across those workloads and multiplied it by the maximum clock frequency estimated with Yosys. That gave us an estimate of instructions per second. For each core, we assigned the best throughput we observed under the same constraints a score of 1.0. The charts show the average score across runs, including those that scored zero.
+我们通过仿真检查了每项设计的输出。如果设计未通过某项检查，或使用的面积超过原始内核的 16 倍，则记为零分。对于通过检查的设计，我们使用未向模型公开的工作负载，测量其每个时钟周期执行的指令数。我们取这些工作负载测量结果的几何平均值，再乘以通过 Yosys 估算的最高时钟频率。由此得到每秒执行指令数的预估值。对于每种内核，我们将相同约束条件下观察到的最高吞吐量对应的分数设为 1.0。图表展示了各次运行的平均分，其中也包括得分为零的运行。
 
-With a comparable budget of about 112,000 tokens per run, GPT‑6.2 Astra had the highest average score on both cores. GPT‑6.1 Sol also outscored GPT‑5.6 Sol on both.
+在每次运行约 112,000 Token 的可比预算下，GPT‑6.2 Astra 在两种内核上均获得了最高平均分。GPT‑6.1 Sol 在两种内核上的得分也都高于 GPT‑5.6 Sol。
 
-On the existing PicoRV32 core, GPT‑6.2 Astra has the highest mean score at the larger comparable budgets. Around 112,000 tokens, its score is about twice GPT‑6 Astra’s.
+在现有的 PicoRV32 内核中，GPT‑6.2 Astra 在较高的可比预算下获得了最高平均分。在约 112,000 Token 的预算下，其得分约为 GPT‑6 Astra 的两倍。
 
-On the existing Ibex core, GPT‑6.2 Astra’s mean score continues to climb across the higher budgets it reaches. GPT‑6 Astra and GPT‑6.1 Sol are closer together.
+在优化现有 Ibex 内核时，随着预算进一步增加，GPT‑6.2 Astra 的平均分持续攀升。GPT‑6 Astra 与 GPT‑6.1 Sol 的得分则较为接近。
 
-Designing a RISC-V core from a specification
+在第二项任务中，我们向每个模型提供了书面需求，以及来自开源代码的模板，说明内核如何与系统的其余部分连接。模型自行决定数据在内核中的传输方式，以及如何将处理工作划分为多个阶段。对于每种内核，我们采用了与 RTL 优化任务相同的正确性检查、内存和缓存设置，以及吞吐量目标。
 
-For the second task, we gave each model written requirements and templates from the open-source code showing how the core connects to the rest of the system. The model chose how data would move through the core and how to divide the work into stages. For each core, we kept the correctness checks, memory and cache settings, and throughput objectives the same as in the RTL optimization task.
+在每次运行约 112,000 Token 时，全部五个模型根据书面需求设计内核时的得分，都高于尝试优化现有设计时的得分。这一结论在 PicoRV32 和 Ibex 上均成立。GPT‑6.2 Astra 在 Ibex 上的得分明显高于在 PicoRV32 上的得分。完整评估共包含 9,881 次计分运行，涵盖两项任务、两种内核和所有 Token 预算档位。
 
-At about 112,000 tokens per run, all five models scored higher when they designed a core from written requirements than when they tried to improve the existing design. That held for both PicoRV32 and Ibex. GPT‑6.2 Astra gained more on Ibex than on PicoRV32. The full evaluation included 9,881 scored runs across both tasks, both cores, and all token budgets.
+以 PicoRV32 规范为出发点时，GPT‑6.2 Astra 在接近 112,000 Token 时的平均分超过 0.7，在随后两个受测的预算档位上则取得了更高分数。
 
-Starting from a PicoRV32 specification, GPT‑6.2 Astra passes a mean score of 0.7 near 112,000 tokens and scores higher at the next two observed budgets.
+在 Ibex 上，以规范为设计出发点时，GPT‑6.2 Astra 在接近 112,000 Token 时的平均分约为 0.75。在各模型共同测试的更高预算下，其得分曲线仍高于其他模型。
 
-On Ibex, GPT‑6.2 Astra averages about 0.75 near 112,000 tokens when designing from a specification. Its curve stays above the others at larger shared budgets.
+从书面需求出发，让模型省略原始内核中的某些功能，例如性能计数器和附加指令。这些功能对测试工作负载的吞吐量可能贡献不大，这或许能解释部分得分的优势。如果要求保留这些功能、对电路面积施加更严格的限制，并在物理综合后检查时序，就能让测试更贴近量产芯片设计。
 
-Starting from written requirements gives the models room to omit features found in the original cores, such as performance counters and additional instructions. Those features may do little to improve throughput on the test workloads, which could explain part of the score advantage. Requiring those features, setting a tighter limit on circuit area, and checking timing after physical synthesis would make the test more representative of production chip design.
+我们已证明，我们的模型能够在 RISC-V 评估中探索新的处理器架构，也能在 Jalapeño 及 AMD 下一代旗舰 GPU 和 CPU 等成熟的量产设计基础上，做出新的实质性改进。为了以可靠的评估依据推动模型开发进程，并应对一系列设计挑战，我们正与 Synopsys 合作训练新模型GPT‑Synopsys⁠（在新窗口中打开），使其能够像专业芯片设计师一样使用 Synopsys 的电子设计自动化 (EDA) 工具。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/advancing-chip-design-with-our-models/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">OpenAI 的模型正在快速改进支撑 AI 运行的芯片。8 月，⁠我们分享了 OpenAI 工程师如何利用我们的前沿模型，加速首款定制推理芯片 Jalapeño 的开发。本文将深入介绍 Jalapeño 性能提升背后的专家级设计改进，以及我们如何与 AMD 合作，将同样的方法应用于第三方硬件，实现显著提升。
 
-We have demonstrated that our models can explore new processor architectures in RISC-V evals and contributed net new improvements on top of sophisticated production designs such as Jalapeño and AMD’s next generation flagship GPU and CPU. To ground model development in trusted evaluatorsand broaden the design challenges addressed, we’re partnering with Synopsys to trainGPT‑Synopsys⁠(opens in a new window), a new model,to use Synopsys electronic design automation (EDA) tools the way expert chip designers do.
+为衡量模型执行端到端芯片设计任务的能力，我们在两种开源处理器设计上评估了多代模型，得出了一些引人深思的结论。此外，为了以可靠的评估依据助力提升模型能力，我们正与 Synopsys 合作，将前沿智能融入工程师现有的电子设计自动化 (EDA) 工具，助其设计和验证芯片。
 
-Software & Engineering</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/advancing-chip-design-with-our-models/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">OpenAI’s models are quickly improving the chips that power AI.In August,⁠we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño. Here, we look more closely at the expert-level design improvements behind the Jalapeño gains and how we’re applying the same approach to deliver significant gains on third-party hardware with AMD.
+2025 年初，我们开始使用 GPT‑o3 mini 辅助设计 Jalapeño。即使是这款早期模型，也找到了显著改善功耗、性能和面积 (PPA) 的方法，例如：
 
-To measure our model’s ability at end to end chip design tasks, we evaluated successive generatio...</p><div style="font-size:16px;line-height:1.8;color:#333">OpenAI’s models are quickly improving the chips that power AI.In August,⁠we shared how OpenAI engineers used our frontier models to accelerate the development of our first custom inference chip, Jalapeño. Here, we look more closely at the expert-level design improvements behind the Jalapeño gains and how we’re applying the same approach to deliver significant gains on third-party hardware with AMD.
+在矢量单元中，这个负责管理和执行并行计算任务的模块通过优化浮点加法器和乘法器、转换函数、归约逻辑及特殊函数单元，节约了资源。模型探索了不同的逻辑实现方式，以及如何将计算划分到各个流水线阶段，从而发掘了共享硬件和减少中间存储的机会。
 
-To measure our model’s ability at end to end chip design tasks, we evaluated successive generations on two open-source processor designs with interesting findings. And to ground capability development in trusted evaluators, we’re working with Synopsys to integrate frontier intelligence with the electronic design automation (EDA) tools that engineers already use to design and verify chips.
+在矩阵单元中，对浮...</p><div style="font-size:16px;line-height:1.8;color:#333">OpenAI 的模型正在快速改进支撑 AI 运行的芯片。8 月，⁠我们分享了 OpenAI 工程师如何利用我们的前沿模型，加速首款定制推理芯片 Jalapeño 的开发。本文将深入介绍 Jalapeño 性能提升背后的专家级设计改进，以及我们如何与 AMD 合作，将同样的方法应用于第三方硬件，实现显著提升。
 
-Improving Jalapeño’s compute blocks
+为衡量模型执行端到端芯片设计任务的能力，我们在两种开源处理器设计上评估了多代模型，得出了一些引人深思的结论。此外，为了以可靠的评估依据助力提升模型能力，我们正与 Synopsys 合作，将前沿智能融入工程师现有的电子设计自动化 (EDA) 工具，助其设计和验证芯片。
 
-We started usingGPT‑o3 minito help design Jalapeño in early 2025. Even that early model found ways to make nontrivial PPA improvements, such as:
+2025 年初，我们开始使用 GPT‑o3 mini 辅助设计 Jalapeño。即使是这款早期模型，也找到了显著改善功耗、性能和面积 (PPA) 的方法，例如：
 
-In the vector unit, which manages and executes parallel computing tasks, the savings came from floating-point adders and multipliers, conversion functions, reduction logic, and the special-function unit. The models explored both alternative logic implementations and how to divide computations across pipeline stages, finding opportunities to share hardware and reduce intermediate storage.
+在矢量单元中，这个负责管理和执行并行计算任务的模块通过优化浮点加法器和乘法器、转换函数、归约逻辑及特殊函数单元，节约了资源。模型探索了不同的逻辑实现方式，以及如何将计算划分到各个流水线阶段，从而发掘了共享硬件和减少中间存储的机会。
 
-In the matrix unit, an arithmetic component, improvements accumulated across floating-point adders, multipliers, and low-precision dot-product circuits. One multiplier redesign used about 15% less cell area in synthesis while reducing latency from two clock cycles to one. A separate adder redesign reduced cell area by about 15% while retaining its two-cycle latency. Further improvements to dot-product logic and pipeline organization contributed additional savings across the block.
+在矩阵单元中，对浮点加法器、乘法器和低精度点积电路的改进，逐步提升了这一运算模块的整体表现。其中一项乘法器重设计方案，在综合后节省了约 15% 的单元面积，同时将延迟从两个时钟周期降至一个。另一项加法器重设计方案在保持两个时钟周期延迟的同时，将单元面积减少了约 15%。对点积逻辑和流水线管理方式的进一步改进，也帮助整个模块节省了更多资源。
 
-Across the broader Jalapeño design effort, the team estimates that model proposed changes reduced standard-cell area by about 13% in the vector unit and 10% in the matrix unit. These optimizations were silicon proven duringJalapeño’s silicon bring-up⁠.
+纵观 Jalapeño 的整体设计工作，团队估计：模型提出的改动使矢量单元的标准单元面积减少了约 13%，矩阵单元减少了约 10%。这些优化已在Jalapeño 的芯片初始调试⁠期间通过实硅验证。
 
-Our collaboration with AMD
+我们与 AMD 合作改进 PPA，在其旗舰 GPU IP 上，相较于经过深度优化的基线，实现了最高 14% 的提升。我们的模型通过重写描述芯片电路的代码 (SystemVerilog RTL)，找到了进一步改进的空间。这相当于在不到 5 个月的时间里取得了约一年的进展，在芯片设计前沿领域实现了前所未有的突破。AMD 已将其中部分改动纳入最近送交制造的一项设计，并将其他改动加入量产设计文件，供后续版本使用。
 
-We have partnered with AMD on PPA improvements and seen up to 14% improvement relative to heavily optimized baselines on the flagship GPU IP. Our model identified further improvements by rewriting the code that describes the chip’s circuits (SystemVerilog RTL). This represents roughly a year of progress achieved in less than 5 months–unprecedented results at the frontier of chip design. AMD has already included some of these changes in a recent design it sent for manufacturing, and added others to its production design files for use in future versions.
+我们观察到，模型对 RTL 的推理能力已达到专业的微架构设计水平。模型能够重写负责计算、控制操作或传输数据的电路。它利用 Synopsys 工具验证每次重写是否保持了模块原有的行为，并评估功耗、性能和面积之间的折衷方案。
 
-We’ve observed the model reason about RTL at the level of an expert microarchitect. The model can rewrite circuits that perform calculations, control operations, or move data. It used Synopsys tools to verify that each rewrite preserved the block’s behavior and to evaluate the trade-offs in power, performance, and area.
+AMD 还验证，在其即将推出的下一代旗舰 CPU 的多个关键模块中，采用我们的模型编写的设计能够实现个位数百分比的 PPA 提升。展望未来，我们预计：即使以优化最充分的设计为基线，GPU 和 CPU 的 PPA 仍能进一步提升。
 
-AMD also verified single-digit percentage gains in PPA across key blocks of its upcoming next-generation flagship CPU using designs written by our model. Looking ahead, we expect further PPA improvements on top of GPU and CPU relative to the most optimized baseline.
+我们在 Jalapeño 和 AMD 芯片上取得的成果表明，模型能够改进量产设计。为衡量芯片设计能力如何随模型代际演进而提升，我们在两种开源 32 位 RISC-V 内核上测试了各个模型。PicoRV32 是一种紧凑型内核，专为 FPGA 这类可重复编程芯片设计。OpenTitan 在其安全芯片中采用 Ibex 作为嵌入式处理器。两者都是完整的处理器内核，适用于嵌入式微控制器级工作负载。
 
-Optimizing RISC-V cores
+我们向每个模型提供了各内核的原始硬件描述，并要求其提高吞吐量，即内核每秒可执行的指令数。例如，某项改动可能让内核用更少的时钟周期完成一条指令，却会延长每个周期的耗时。衡量吞吐量可以同时反映这两种影响。
 
-Our results on Jalapeño and AMD’s chips show that models can make improvements in production designs. To measure the progression in chip design capabilities from one model generation to the next, we tested each model on two open-source 32-bit RISC-V cores. PicoRV32 is a compact core designed for reprogrammable chips called FPGAs. OpenTitan uses Ibex as the embedded processor in its security chip. Each is a complete processor core for embedded, microcontroller class workloads.
+我们通过仿真检查了每项设计的输出。如果设计未通过某项检查，或使用的面积超过原始内核的 16 倍，则记为零分。对于通过检查的设计，我们使用未向模型公开的工作负载，测量其每个时钟周期执行的指令数。我们取这些工作负载测量结果的几何平均值，再乘以通过 Yosys 估算的最高时钟频率。由此得到每秒执行指令数的预估值。对于每种内核，我们将相同约束条件下观察到的最高吞吐量对应的分数设为 1.0。图表展示了各次运行的平均分，其中也包括得分为零的运行。
 
-We gave each model the original hardware description for each core and asked it to increase throughput (the number of instructions the core can execute per second). For example, a change might let a core finish an instruction in fewer clock cycles but make each cycle take longer. Measuring throughput captures both effects.
+在每次运行约 112,000 Token 的可比预算下，GPT‑6.2 Astra 在两种内核上均获得了最高平均分。GPT‑6.1 Sol 在两种内核上的得分也都高于 GPT‑5.6 Sol。
 
-We checked each design’s outputs in simulation. Designs scored zero if they failed a check or used more than 16 times the original core’s area. For designs that passed, we measured instructions per clock cycle on workloads hidden from the models. We took the geometric mean across those workloads and multiplied it by the maximum clock frequency estimated with Yosys. That gave us an estimate of instructions per second. For each core, we assigned the best throughput we observed under the same constraints a score of 1.0. The charts show the average score across runs, including those that scored zero.
+在现有的 PicoRV32 内核中，GPT‑6.2 Astra 在较高的可比预算下获得了最高平均分。在约 112,000 Token 的预算下，其得分约为 GPT‑6 Astra 的两倍。
 
-With a comparable budget of about 112,000 tokens per run, GPT‑6.2 Astra had the highest average score on both cores. GPT‑6.1 Sol also outscored GPT‑5.6 Sol on both.
+在优化现有 Ibex 内核时，随着预算进一步增加，GPT‑6.2 Astra 的平均分持续攀升。GPT‑6 Astra 与 GPT‑6.1 Sol 的得分则较为接近。
 
-On the existing PicoRV32 core, GPT‑6.2 Astra has the highest mean score at the larger comparable budgets. Around 112,000 tokens, its score is about twice GPT‑6 Astra’s.
+在第二项任务中，我们向每个模型提供了书面需求，以及来自开源代码的模板，说明内核如何与系统的其余部分连接。模型自行决定数据在内核中的传输方式，以及如何将处理工作划分为多个阶段。对于每种内核，我们采用了与 RTL 优化任务相同的正确性检查、内存和缓存设置，以及吞吐量目标。
 
-On the existing Ibex core, GPT‑6.2 Astra’s mean score continues to climb across the higher budgets it reaches. GPT‑6 Astra and GPT‑6.1 Sol are closer together.
+在每次运行约 112,000 Token 时，全部五个模型根据书面需求设计内核时的得分，都高于尝试优化现有设计时的得分。这一结论在 PicoRV32 和 Ibex 上均成立。GPT‑6.2 Astra 在 Ibex 上的得分明显高于在 PicoRV32 上的得分。完整评估共包含 9,881 次计分运行，涵盖两项任务、两种内核和所有 Token 预算档位。
 
-Designing a RISC-V core from a specification
+以 PicoRV32 规范为出发点时，GPT‑6.2 Astra 在接近 112,000 Token 时的平均分超过 0.7，在随后两个受测的预算档位上则取得了更高分数。
 
-For the second task, we gave each model written requirements and templates from the open-source code showing how the core connects to the rest of the system. The model chose how data would move through the core and how to divide the work into stages. For each core, we kept the correctness checks, memory and cache settings, and throughput objectives the same as in the RTL optimization task.
+在 Ibex 上，以规范为设计出发点时，GPT‑6.2 Astra 在接近 112,000 Token 时的平均分约为 0.75。在各模型共同测试的更高预算下，其得分曲线仍高于其他模型。
 
-At about 112,000 tokens per run, all five models scored higher when they designed a core from written requirements than when they tried to improve the existing design. That held for both PicoRV32 and Ibex. GPT‑6.2 Astra gained more on Ibex than on PicoRV32. The full evaluation included 9,881 scored runs across both tasks, both cores, and all token budgets.
+从书面需求出发，让模型省略原始内核中的某些功能，例如性能计数器和附加指令。这些功能对测试工作负载的吞吐量可能贡献不大，这或许能解释部分得分的优势。如果要求保留这些功能、对电路面积施加更严格的限制，并在物理综合后检查时序，就能让测试更贴近量产芯片设计。
 
-Starting from a PicoRV32 specification, GPT‑6.2 Astra passes a mean score of 0.7 near 112,000 tokens and scores higher at the next two observed budgets.
+我们已证明，我们的模型能够在 RISC-V 评估中探索新的处理器架构，也能在 Jalapeño 及 AMD 下一代旗舰 GPU 和 CPU 等成熟的量产设计基础上，做出新的实质性改进。为了以可靠的评估依据推动模型开发进程，并应对一系列设计挑战，我们正与 Synopsys 合作训练新模型GPT‑Synopsys⁠（在新窗口中打开），使其能够像专业芯片设计师一样使用 Synopsys 的电子设计自动化 (EDA) 工具。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/advancing-chip-design-with-our-models/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>GPT-6.1 Sol</title>
+  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
+  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
+  <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+  <category>Research</category>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
 
-On Ibex, GPT‑6.2 Astra averages about 0.75 near 112,000 tokens when designing from a specification. Its curve stays above the others at larger shared budgets.
+我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
 
-Starting from written requirements gives the models room to omit features found in the original cores, such as performance counters and additional instructions. Those features may do little to improve throughput on the test workloads, which could explain part of the score advantage. Requiring those features, setting a tighter limit on circuit area, and checking timing after physical synthesis would make the test more representative of production chip design.
+GPT-6Astra我们最智能的模型，
+带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
 
-We have demonstrated that our models can explore new processor architectures in RISC-V evals and contributed net new improvements on top of sophisticated production designs such as Jalapeño and AMD’s next generation flagship GPU and CPU. To ground model development in trusted evaluatorsand broaden the design challenges addressed, we’re partnering with Synopsys to trainGPT‑Synopsys⁠(opens in a new window), a new model,to use Synopsys electronic design automation (EDA) tools the way expert chip designers do.
+GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
 
-Software & Engineering</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/advancing-chip-design-with-our-models/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+接近 Astra 的智能水平，价格仅为其五分之一。
+
+GPT-6Luna快速高效地处理
+大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+
+GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
+
+我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+
+GPT-6Astra我们最智能的模型，
+带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+
+GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+
+接近 Astra 的智能水平，价格仅为其五分之一。
+
+GPT-6Luna快速高效地处理
+大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+
+GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
+
+DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
+
+在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
+
+GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
+
+在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
+
+AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
+
+在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
+
+在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
+
+在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
+
+Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
+
+GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
+
+在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
+
+GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
+
+这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
+
+我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
+
+在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
+
+GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
+
+以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
+
+即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
+
+GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
+
+我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+
+GPT-6Astra我们最智能的模型，
+带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+
+GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+
+接近 Astra 的智能水平，价格仅为其五分之一。
+
+GPT-6Luna快速高效地处理
+大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+
+GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
+
+我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+
+GPT-6Astra我们最智能的模型，
+带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+
+GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+
+接近 Astra 的智能水平，价格仅为其五分之一。
+
+GPT-6Luna快速高效地处理
+大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+
+GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
+
+DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
+
+在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
+
+GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
+
+在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
+
+AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
+
+在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
+
+在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
+
+在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
+
+Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
+
+GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
+
+在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
+
+GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
+
+这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
+
+我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
+
+在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
+
+GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
+
+以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
+
+即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
+
+GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>GPT-6 Astra</title>
   <link>https://openai.com/index/gpt-6-astra/</link>
   <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
-  <pubDate>Mon, 02 Sep 2024 00:00:00 +0000</pubDate>
+  <pubDate>Tue, 23 Apr 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new generation of intelligence
 
@@ -2359,151 +2492,10 @@ When we test across third-party models, we use a simpler research setup. Codex h
 For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
-  <title>GPT-6.1 Sol</title>
-  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
-  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
-  <pubDate>Sun, 28 Jul 2024 00:00:00 +0000</pubDate>
-  <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
-
-DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
-
-在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
-
-GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
-
-在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
-
-AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
-
-在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
-
-在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
-
-在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
-
-Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
-
-GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
-
-在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
-
-GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
-
-这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
-
-我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
-
-在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
-
-GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
-
-以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
-
-即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
-
-GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
-
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
-
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
-
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
-
-接近 Astra 的智能水平，价格仅为其五分之一。
-
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
-
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
-
-DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
-
-在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
-
-GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
-
-在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
-
-AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
-
-在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
-
-在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
-
-在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
-
-Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
-
-GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
-
-在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
-
-GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
-
-这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
-
-我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
-
-在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
-
-GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
-
-以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
-
-即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
-
-GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
-</item>
-<item>
   <title>GPT-6.2</title>
   <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/</guid>
-  <pubDate>Sat, 17 Feb 2024 00:00:00 +0000</pubDate>
+  <pubDate>Sat, 02 Mar 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new standard for professional work
 
