@@ -5,7 +5,7 @@
 <link>https://www.anthropic.com/engineering</link>
 <description>Engineering blog from Anthropic - MCP, Claude Code, and more</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:55:09 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 21:10:44 +0000</lastBuildDate>
 <generator>ForgeRSS</generator>
 <atom:link href="https://www.anthropic.com/engineering" rel="self" type="application/rss+xml"/>
 <image>
@@ -9956,13 +9956,15 @@ This work reflects the collective efforts of several teams across Anthropic who 
 
 To let commands run without you approving each one, new terminal and VS Code sessions start inauto mode.
 
-To keep your main conversation focused while independent work happens in parallel, Claude delegates to subagents and checks in only when it has to.
+To keep your main conversation focused while independent work happens in parallel, Claude can delegate tosubagents.
 
-To keep a long session going without you managing it, your conversation is compacted automatically before the ...</p><div style="font-size:16px;line-height:1.8;color:#333">Get more out of Claude Code: tell Claude what it can’t see, give it a check to run, and enforce the rules that can’t have exceptions.
+To keep a long session going without you managing it, your conversation is compacted automatically before the context window fills.
+
+A deploy ...</p><div style="font-size:16px;line-height:1.8;color:#333">Get more out of Claude Code: tell Claude what it can’t see, give it a check to run, and enforce the rules that can’t have exceptions.
 
 To let commands run without you approving each one, new terminal and VS Code sessions start inauto mode.
 
-To keep your main conversation focused while independent work happens in parallel, Claude delegates to subagents and checks in only when it has to.
+To keep your main conversation focused while independent work happens in parallel, Claude can delegate tosubagents.
 
 To keep a long session going without you managing it, your conversation is compacted automatically before the context window fills.
 
@@ -10037,8 +10039,6 @@ Anything you’ve had to correct twice already
 # Commands-Install: pnpm install-Run one test file: pnpm vitest run path/to/file.test.ts-Typecheck: pnpm tsc --noEmit# Conventions-Use the error helpers in src/lib/errors.ts, never throw raw strings-src/legacy/ is still live but don't copy its patterns into new code# Gotchas-Integration tests need DATABASE_URL set, see .env.example
 
 # Commands-Install: pnpm install-Run one test file: pnpm vitest run path/to/file.test.ts-Typecheck: pnpm tsc --noEmit# Conventions-Use the error helpers in src/lib/errors.ts, never throw raw strings-src/legacy/ is still live but don't copy its patterns into new code# Gotchas-Integration tests need DATABASE_URL set, see .env.example
-
-Always typecheck before you finish
 
 /initgenerates a starting version from your codebase. From there the work is mostly removing lines. Thememory guiderecommends staying under 200.
 
@@ -10152,7 +10152,7 @@ Choose who a rule applies to
 
 .claude/settings.json
 
-Managed settingsbelong to the organization. They come from the admin console, MDM, or amanaged-settings.jsonfile, and no personal settings file can override them, which makes them the only place for a security team’s policy. If you are the person who sets them, seeSet up Claude Code for your organization.
+Managed settingsbelong to the organization. They come from the admin console, MDM, or amanaged-settings.jsonfile, and they’re the place for a security team’s policy. For their limits, seeWhat a developer can change. If you are the person who sets them, seeSet up Claude Code for your organization.
 
 managed-settings.json
 
@@ -10160,7 +10160,7 @@ Interactive terminal and VS Code sessions start in auto mode.
 
 It runsClaude Opus 5.5 at medium efforton most plans and providers.
 
-It delegates work to subagents when it sees a reason to.
+It decides whether to delegate work to subagents.
 
 It compacts the conversation as it grows.
 
@@ -10204,9 +10204,9 @@ When only the next message needs it, like one tricky question in the middle of o
 
 Know what subagents cost
 
-Broad codebase searches go to the built-in Explore agent.
+It can send broad codebase searches to the built-in Explore agent.
 
-Side tasks getforkedwhile fork mode is on (the default).
+It canforkside tasks while fork mode is on (the default).
 
 The subagents it starts run in the background by default, so your main conversation keeps moving.
 
@@ -10222,8 +10222,6 @@ Setmodel: haikuin a subagent’s definition if its work is simple, like collecti
 
 Ask for short summaries back, so twenty results don’t fill your context anyway.
 
-Check/usageto see what share of your usage each subagent type takes, so you can tell which ones are earning their cost.
-
 Give a custom subagent in.claude/agents/onlytools: Read, Grep, Glob. Now it’s a reviewer that can’t edit anything, and that limit is enforced by Claude Code rather than requested in a prompt.
 
 tools: Read, Grep, Glob
@@ -10238,7 +10236,7 @@ have the reviewer compare the rate limiter against SPEC.md
 
 Keep cost and context down
 
-/clearbetween unrelated tasks. It costs nothing, and it means the next task doesn’t keep paying for the previous one’s history./clear oauth-migrationnames the session you’re leaving, so you can come back to it later.
+/clearbetween unrelated tasks, so the next task doesn’t keep paying for the previous one’s history. In the terminal,/clear oauth-migrationnames the session you’re leaving, so you can find it in/resumelater.
 
 /clear oauth-migration
 
@@ -10248,9 +10246,9 @@ Keep cost and context down
 
 Keep an eye on background work: a/loop, a goal’s check after every turn, and Claude’s own subagents all keep sending requests while you aren’t typing.
 
-Escstops Claude mid-action and keeps everything up to that point, so you can redirect without losing work.
+Escstops Claude’s current turn and keeps everything up to that point, so you can redirect. To stop background subagents in the terminal, use theirstop shortcut.
 
-/rewind, orEsctwice on an empty prompt, opens therewind menu, where you roll the code, the conversation, or both back to an earlier prompt. That makes it low-risk to try the bolder approach first and rewind if it doesn’t work out. The same menu can also summarize part of the conversation when it has gone stale.
+In a local terminal session,/rewind, orEsctwice on an empty prompt, opens therewind menu. There you roll the code, the conversation, or both back to an earlier prompt. That makes it low-risk to try the bolder approach first and rewind if it doesn’t work out. The same menu can also summarize part of the conversation when it has gone stale.
 
 /clearstarts over. If you’ve corrected the same thing twice and it’s still wrong, a third correction mostly adds to a conversation that already contains two failed attempts for Claude to keep re-reading./clearplus one new prompt that folds in what you learned works better almost every time.
 
@@ -10303,8 +10301,6 @@ claude -w feature-auth
 .env.env.localconfig/dev-credentials.json
 
 .env.env.localconfig/dev-credentials.json
-
-worktree.symlinkDirectories
 
 When you exit an unnamed worktree session, Claude Codecan remove a worktree it created with gitifgit statusis clean and there are no new commits. Otherwise, or if you named the session with-nor/rename, Claude Code asks first.
 
@@ -10337,13 +10333,15 @@ For team leads and admins:Set up Claude Code for your organization</div><hr styl
 
 To let commands run without you approving each one, new terminal and VS Code sessions start inauto mode.
 
-To keep your main conversation focused while independent work happens in parallel, Claude delegates to subagents and checks in only when it has to.
+To keep your main conversation focused while independent work happens in parallel, Claude can delegate tosubagents.
 
-To keep a long session going without you managing it, your conversation is compacted automatically before the ...</p><div style="font-size:16px;line-height:1.8;color:#333">Get more out of Claude Code: tell Claude what it can’t see, give it a check to run, and enforce the rules that can’t have exceptions.
+To keep a long session going without you managing it, your conversation is compacted automatically before the context window fills.
+
+A deploy ...</p><div style="font-size:16px;line-height:1.8;color:#333">Get more out of Claude Code: tell Claude what it can’t see, give it a check to run, and enforce the rules that can’t have exceptions.
 
 To let commands run without you approving each one, new terminal and VS Code sessions start inauto mode.
 
-To keep your main conversation focused while independent work happens in parallel, Claude delegates to subagents and checks in only when it has to.
+To keep your main conversation focused while independent work happens in parallel, Claude can delegate tosubagents.
 
 To keep a long session going without you managing it, your conversation is compacted automatically before the context window fills.
 
@@ -10418,8 +10416,6 @@ Anything you’ve had to correct twice already
 # Commands-Install: pnpm install-Run one test file: pnpm vitest run path/to/file.test.ts-Typecheck: pnpm tsc --noEmit# Conventions-Use the error helpers in src/lib/errors.ts, never throw raw strings-src/legacy/ is still live but don't copy its patterns into new code# Gotchas-Integration tests need DATABASE_URL set, see .env.example
 
 # Commands-Install: pnpm install-Run one test file: pnpm vitest run path/to/file.test.ts-Typecheck: pnpm tsc --noEmit# Conventions-Use the error helpers in src/lib/errors.ts, never throw raw strings-src/legacy/ is still live but don't copy its patterns into new code# Gotchas-Integration tests need DATABASE_URL set, see .env.example
-
-Always typecheck before you finish
 
 /initgenerates a starting version from your codebase. From there the work is mostly removing lines. Thememory guiderecommends staying under 200.
 
@@ -10533,7 +10529,7 @@ Choose who a rule applies to
 
 .claude/settings.json
 
-Managed settingsbelong to the organization. They come from the admin console, MDM, or amanaged-settings.jsonfile, and no personal settings file can override them, which makes them the only place for a security team’s policy. If you are the person who sets them, seeSet up Claude Code for your organization.
+Managed settingsbelong to the organization. They come from the admin console, MDM, or amanaged-settings.jsonfile, and they’re the place for a security team’s policy. For their limits, seeWhat a developer can change. If you are the person who sets them, seeSet up Claude Code for your organization.
 
 managed-settings.json
 
@@ -10541,7 +10537,7 @@ Interactive terminal and VS Code sessions start in auto mode.
 
 It runsClaude Opus 5.5 at medium efforton most plans and providers.
 
-It delegates work to subagents when it sees a reason to.
+It decides whether to delegate work to subagents.
 
 It compacts the conversation as it grows.
 
@@ -10585,9 +10581,9 @@ When only the next message needs it, like one tricky question in the middle of o
 
 Know what subagents cost
 
-Broad codebase searches go to the built-in Explore agent.
+It can send broad codebase searches to the built-in Explore agent.
 
-Side tasks getforkedwhile fork mode is on (the default).
+It canforkside tasks while fork mode is on (the default).
 
 The subagents it starts run in the background by default, so your main conversation keeps moving.
 
@@ -10603,8 +10599,6 @@ Setmodel: haikuin a subagent’s definition if its work is simple, like collecti
 
 Ask for short summaries back, so twenty results don’t fill your context anyway.
 
-Check/usageto see what share of your usage each subagent type takes, so you can tell which ones are earning their cost.
-
 Give a custom subagent in.claude/agents/onlytools: Read, Grep, Glob. Now it’s a reviewer that can’t edit anything, and that limit is enforced by Claude Code rather than requested in a prompt.
 
 tools: Read, Grep, Glob
@@ -10619,7 +10613,7 @@ have the reviewer compare the rate limiter against SPEC.md
 
 Keep cost and context down
 
-/clearbetween unrelated tasks. It costs nothing, and it means the next task doesn’t keep paying for the previous one’s history./clear oauth-migrationnames the session you’re leaving, so you can come back to it later.
+/clearbetween unrelated tasks, so the next task doesn’t keep paying for the previous one’s history. In the terminal,/clear oauth-migrationnames the session you’re leaving, so you can find it in/resumelater.
 
 /clear oauth-migration
 
@@ -10629,9 +10623,9 @@ Keep cost and context down
 
 Keep an eye on background work: a/loop, a goal’s check after every turn, and Claude’s own subagents all keep sending requests while you aren’t typing.
 
-Escstops Claude mid-action and keeps everything up to that point, so you can redirect without losing work.
+Escstops Claude’s current turn and keeps everything up to that point, so you can redirect. To stop background subagents in the terminal, use theirstop shortcut.
 
-/rewind, orEsctwice on an empty prompt, opens therewind menu, where you roll the code, the conversation, or both back to an earlier prompt. That makes it low-risk to try the bolder approach first and rewind if it doesn’t work out. The same menu can also summarize part of the conversation when it has gone stale.
+In a local terminal session,/rewind, orEsctwice on an empty prompt, opens therewind menu. There you roll the code, the conversation, or both back to an earlier prompt. That makes it low-risk to try the bolder approach first and rewind if it doesn’t work out. The same menu can also summarize part of the conversation when it has gone stale.
 
 /clearstarts over. If you’ve corrected the same thing twice and it’s still wrong, a third correction mostly adds to a conversation that already contains two failed attempts for Claude to keep re-reading./clearplus one new prompt that folds in what you learned works better almost every time.
 
@@ -10684,8 +10678,6 @@ claude -w feature-auth
 .env.env.localconfig/dev-credentials.json
 
 .env.env.localconfig/dev-credentials.json
-
-worktree.symlinkDirectories
 
 When you exit an unnamed worktree session, Claude Codecan remove a worktree it created with gitifgit statusis clean and there are no new commits. Otherwise, or if you named the session with-nor/rename, Claude Code asks first.
 
