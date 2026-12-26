@@ -5,7 +5,7 @@
 <link>https://openai.com/news/research/?limit=100</link>
 <description>Latest research news and updates from OpenAI</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 04:48:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:33:38 +0000</lastBuildDate>
 <generator>ForgeRSS</generator>
 <atom:link href="https://openai.com/news/research/?limit=100" rel="self" type="application/rss+xml"/>
 <image>
@@ -775,216 +775,208 @@ What will you discover?</div><hr style="margin:24px 0;border:none;border-top:1px
   <guid isPermaLink="false">https://openai.com/index/next-generation-game-development/</guid>
   <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
 
-ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can c...</p><div style="font-size:16px;line-height:1.8;color:#333">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
+通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
 
-ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.
+为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
 
-To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.
+我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
 
-Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
+我们与Native Foreign⁠（在新窗口中打开）和Amer...</p><div style="font-size:16px;line-height:1.8;color:#333">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
 
-Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
+通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
 
-At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
+为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
 
-At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
+我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
 
-For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.
+我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
 
-Here’s what we learned while building two games in two weeks.
+在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
 
-Bringing an animation to life as a game
+在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
 
-Download CRITTERZ for Mac(opens in a new window)
+对于游戏工作室而言，更快地制作原型，让开发者有更大的创作自由，可以同时探索多种创意。对于电影制作人而言，这有望让电影和游戏的同步制作变得切实可行，让两者随着故事的发展相互启发。
 
-Download CRITTERZ for Windows(opens in a new window)
+以下是我们在两周内制作两款游戏的过程中收获的经验。
 
-Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.
+下载《CRITTERZ》Mac 版（在新窗口中打开）
 
-Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.
+下载《CRITTERZ》Windows 版（在新窗口中打开）
 
-Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.
+注意：《CRITTERZ》游戏为研究预览版。实际运行表现可能有所不同，部分设备可能无法运行。文件大小约为 1.8 GB。
 
-We wanted players to recognize Skye, the film’s main character, from her first few steps.
+制作动画短片《CRITTERZ》的工作室 Native Foreign 目前正与 Amersia 合作制作一部动画长片。OpenAI 的一个小团队与电影制作人合作，利用电影制作过程中的影像素材和概念图，借助 GPT‑Ada 在虚幻引擎中还原了片中的小岛。
 
-Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves.
+要把动画电影改编成游戏，需要构建一个玩家可以从任意角度探索的世界，还要让角色能够应对电影制作人从未为之制作过动画的情境。GPT‑Ada 在视频理解、3D 建模和动画制作方面的进步，帮助我们实现了这一点，同时保留了原片的视觉风格和独特韵味。
 
-GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen.
+我们希望电影主角 Skye 只要走上几步，玩家就能认出她来。
 
-To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression.
+GPT‑Ada 根据电影片段和 2D 概念图，捕捉到了 Skye 的动作节奏和举手投足间的细微特征。在此基础上，它创建了一个玩家可以操控的 3D 角色，生成了决定她外观和动作的几何体、纹理、材质和动画。
 
-GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it.
+随后，GPT‑Ada 就能参考这些动作，为 Skye 制作电影中从未出现过的情境下的动画。比如，Skye 从池塘里爬出来时，抖掉身上水珠的动作与她在银幕上的动作风格如出一辙。
 
-It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds.
+为了让美术师能更精细地控制 Skye 的表情，我们用 Codex 开发了一款名为 Character Studio 的定制工具。美术师可以分别调整 Skye 的眉毛、眼睑和嘴巴，尝试同一种表情的不同版本。
 
-GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her.
+GPT‑Ada 还构建了岛上的地貌，以及控制玩家如何与岛上环境互动的系统。
 
-Turning the island into a game
+它雕琢出一道道山脊，塑造出蜿蜒盘曲的树根，还在小径沿途点缀了蕨类植物。它创建了地形网格和纹理，编写了让草叶在 Skye 经过时弯下去的着色器，还制作了随湖面波纹荡漾的倒影。它还为 Skye 的滑翔翼实现了物理模拟，考虑了在不同速度下风力和重力对她飞行的影响。
 
-Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.
+GPT‑Ada 能够同时处理这些不同领域的工作，让团队在小岛尚未完全成形时就能尝试各种玩法。在细化地形的同时，我们还能测试 Skye 如何在其中移动，以及周围环境如何对她的动作做出反应。
 
-We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest.
+有了角色和游戏世界，我们便开始构思故事。在主线任务中，Skye 需要越过瀑布后方残破的平台，穿过蜘蛛洞穴，爬上一堵树根交织而成的墙。
 
-A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve.
+我们借助 Codex 中的 GPT‑Ada 开发了另一款定制工具，用它在 3D 地图上规划 Skye 的冒险历程、放置角色、编写对话，并画出从一个挑战地点通往下一个挑战地点的路线。模型将这些指令转化成了可以实际游玩的任务。把地图和相关细节交给模型后，只过了一个小时，我们就已经在试玩这个任务了。
 
-Building an original game in Unreal Engine
+OpenAI 的一个小团队与电影制作人合作，用大约两周时间完成了这款游戏的原型。对于电影工作室来说，这意味着一种新的可能：在制作电影的同时开发游戏，而不必等到电影完成后才着手改编。随着角色、故事和世界观不断发展，两个项目可以彼此启发。
 
-For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.
+Download for Mac（在新窗口中打开）
 
-To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development.
+Download for Windows（在新窗口中打开）
 
-When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6.
+预计可在 Windows 11 和 macOS 14 或更高版本上运行
 
-Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon.
+在第二个项目中，我们想看看，一个小团队在 Epic Games 开发的实时 3D 软件虚幻引擎 5.9 中从零开始制作游戏，借助 GPT‑Ada 能做到什么程度。
 
-After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws.
+为了更深入地了解开发 3A 游戏在技术和创意上面临的挑战，我们向 Epic 团队请教。美术、技术设计、玩法、光照、物理模拟和渲染等领域的专家分享了他们应对这些挑战的方法，以及目前已在哪些工作环节使用 AI。这些经验帮助我们提升了模型的游戏开发能力。
 
-Download for Mac(opens in a new window)
+刚开始时，我们还没有构思故事或角色，甚至连游戏类型都没想好。第一周，我们仿照游戏创作马拉松的形式，用 ChatGPT 图像 2.6 勾勒创意、绘制早期概念图。
 
-Download for Windows(opens in a new window)
+过去，如果头脑风暴时冒出两个有潜力的点子，我们可能得花上几周时间把其中一个做成原型，才能知道它好不好玩。有了 Codex 中的 GPT‑Ada，我们一个下午就能玩到这两个点子的早期版本。
 
-Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.
+测试了数十个原型后，我们最终选定了一款名为《Bite Size Town》的游戏。游戏开始时，你是一台小小的订书机，一口只能从木苹果上咬下一小块。随着你不断长大，最后连你一直在探索的那栋房子都能一口咬住。
 
-Asset creation, scaling, and physics
+开发《Bite Size Town》的核心挑战在于，随着玩家的体型不断变大，如何让每一口咬下去都感觉真实可信。这意味着我们需要制作数百个能以不同尺度破碎的物体，小到从一块木头上咬下一小口，大到把整栋房子一分为二。
 
-The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two.
+以下面的木制头盔为例。通常，美术师可能要花好几天才能制作出细节如此丰富的物体。我们在 Codex 中与 GPT‑Ada 协作，只用了 4 个小时就完成了制作，还为它添加了动画。
 
-Take the helmet and wooden duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.
+为了模拟木制物体的破碎过程，GPT‑Ada 需要推断出它的内部结构。每块碎片的形状、纹理和材质属性都要准确，就连物体破碎后才会露出的表面也不例外。
 
-To simulate how a wooden object breaks apart, GPT‑Ada had to reason about its internal structure. Each fragment needs to have the right shape, texture, and material properties, including on surfaces that are invisible until the object breaks apart.
+GPT‑Ada 根据设计参考资料创建了鸭子的 3D 模型，以及 16 个较大的碎块和 37 个较小的碎片。它为每个碎块生成了网格和纹理，确定了如何将它们应用到底层几何体上，并检查生成结果，修正不一致之处。
 
-Given design references, GPT‑Ada created a 3D model of the duck, along with 16 larger chunks and 37 smaller fragments. It generated the mesh and textures for each piece, determined how to apply them to the underlying geometry, and inspected its work to correct inconsistencies.
+GPT‑Ada 将木纹映射到数十个单独建模的碎块上，让相邻碎块的纹路自然衔接。它还考虑到了同一碎片的两个表面对光线的反射有何不同。当碎块散开时，可以看出它们仿佛都来自同一块木头。
 
-GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next. It also accounted for how light would reflect differently off two surfaces of the same fragment. As the pieces separate, you can see how the fragments appear to have come from the same block of wood.
+GPT‑Ada 将这些碎块组装成一个几何体集合，把小碎片组合成较大的碎块，以便虚幻引擎的 Chaos 物理系统模拟物体的破碎过程。它还为碎块创建了计算开销小的碰撞形状，让它们能与其他物体产生逼真的互动，并为鸭子制作了大口咬合的动画。
 
-GPT‑Ada assembled the pieces into a Geometry Collection, grouping smaller fragments into larger chunks so Unreal Engine’s Chaos Physics system could simulate how the object breaks apart. It also created efficient collision shapes for the pieces so they could interact realistically with other objects, and animated the duck’s chomping motion.
+通常，美术师制作一个细节如此丰富的资产可能要花上整整一周。我们在 Codex 中向 GPT‑Ada 提供了设计参考资料，并与它一起细化破碎纹路。只用 4 个小时，它就创建了几何体和纹理，为 Chaos 物理系统设置好嵌套的几何体集合，还为鸭子制作了动画。随后，我们又以同样的精细程度制作了游戏中约 600 个不同的物体，每个物体都有独特的破碎纹路。
 
-Creating a single asset with this level of detail might ordinarily take an artist a full week. We gave GPT‑Ada in Codex design references and worked with it to refine the fracture pattern. In four hours, it had created the geometry and textures, set up the nested geometry collection for Chaos Physics, and animated the duck. We then brought this level of detail to approximately 600 more distinct objects in the game, each with their own fracture patterns.
+破坏机制是许多游戏的核心玩法，但以往要为游戏世界中的每个物体设计精细的破碎纹路，都需要投入大量时间和精力。有了 GPT‑Ada，开发者更容易打造出这样的游戏环境：玩家能与周围世界中的更多事物互动，甚至改变它们的样貌。
 
-Destruction is a central part of many games, but creating detailed fracture patterns for every object in a world has traditionally required considerable time and effort. GPT‑Ada makes it more practical for developers to build environments where players can interact with and reshape more of the world around them.
+游戏开发是一个不断迭代的过程。借助我们的最新模型，美术师和开发者可以把角色概念图变成 3D 模型，尝试不同的动作设计，并细化动画和视觉效果。更快地完成这些步骤，创作者就有更多空间尝试不同的方法，把创意变为现实。
 
-From concept art to animated characters
+下面，我们将展示随着 GPT‑Ada 推理强度的提高，游戏资产的质量如何提升。我们附上了提示词，方便你亲自尝试，还提供了在Unity⁠（在新窗口中打开）中借助Unity CLI⁠（在新窗口中打开）制作的示例，以及用虚幻引擎⁠（在新窗口中打开）和Blender⁠（在新窗口中打开）制作的示例。
 
-Game development is an iterative process. With our latest models, artists and developers can take a character from concept art to a 3D model, experiment with how it moves, and refine its animation and visual effects. Moving through these steps faster gives creators more room to experiment with bringing their creative vision to life.
+在 3D 角色制作任务中，我们向最新模型提供一张 2D 参考图，并要求模型将其转换为 3D 模型。
 
-Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort. We’ve included the prompts so you can try it yourself and include examples built inUnity⁠(opens in a new window)with theUnity CLI⁠(opens in a new window),Unreal Engine⁠(opens in a new window), andBlender⁠(opens in a new window).
+在动画制作任务中，我们提供以持续模式运行 12 小时后生成的 GLB 文件，并简要说明需要制作的动画。
 
-To create 3D characters, the latest models receive a reference and instructions to turn the 2D reference into a 3D model.
+在视觉效果制作任务中，我们提供带有动画的 GLB 文件，并简要说明需要制作的效果。
 
-For animations, we provide the GLB from the 12-hour Persistent run and a simple explanation of the requested animation.
+我们的最新模型可以帮助游戏开发者和电影制作人挑战更具雄心的项目，而这些项目过去可能因为成本过高或耗时过长而难以实现。
 
-Visual Effect tasks are given the animated GLBs and a simple explanation of the effect to create.
+如果你的工作室希望在 Codex 中试用这些模型，请登记参与 OpenAI Voyager 的意向⁠。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
 
-Our latest models can help game developers and filmmakers take on more ambitious projects that would previously have been too expensive or time-consuming to pursue.
+通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
 
-If your studio would like to try these models in Codex,register your interest in OpenAI Voyager⁠.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
+为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
 
-ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can c...</p><div style="font-size:16px;line-height:1.8;color:#333">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
+我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
 
-ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.
+我们与Native Foreign⁠（在新窗口中打开）和Amer...</p><div style="font-size:16px;line-height:1.8;color:#333">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
 
-To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.
+通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
 
-Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
+为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
 
-Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
+我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
 
-At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
+我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
 
-At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
+在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
 
-For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.
+在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
 
-Here’s what we learned while building two games in two weeks.
+对于游戏工作室而言，更快地制作原型，让开发者有更大的创作自由，可以同时探索多种创意。对于电影制作人而言，这有望让电影和游戏的同步制作变得切实可行，让两者随着故事的发展相互启发。
 
-Bringing an animation to life as a game
+以下是我们在两周内制作两款游戏的过程中收获的经验。
 
-Download CRITTERZ for Mac(opens in a new window)
+下载《CRITTERZ》Mac 版（在新窗口中打开）
 
-Download CRITTERZ for Windows(opens in a new window)
+下载《CRITTERZ》Windows 版（在新窗口中打开）
 
-Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.
+注意：《CRITTERZ》游戏为研究预览版。实际运行表现可能有所不同，部分设备可能无法运行。文件大小约为 1.8 GB。
 
-Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.
+制作动画短片《CRITTERZ》的工作室 Native Foreign 目前正与 Amersia 合作制作一部动画长片。OpenAI 的一个小团队与电影制作人合作，利用电影制作过程中的影像素材和概念图，借助 GPT‑Ada 在虚幻引擎中还原了片中的小岛。
 
-Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.
+要把动画电影改编成游戏，需要构建一个玩家可以从任意角度探索的世界，还要让角色能够应对电影制作人从未为之制作过动画的情境。GPT‑Ada 在视频理解、3D 建模和动画制作方面的进步，帮助我们实现了这一点，同时保留了原片的视觉风格和独特韵味。
 
-We wanted players to recognize Skye, the film’s main character, from her first few steps.
+我们希望电影主角 Skye 只要走上几步，玩家就能认出她来。
 
-Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves.
+GPT‑Ada 根据电影片段和 2D 概念图，捕捉到了 Skye 的动作节奏和举手投足间的细微特征。在此基础上，它创建了一个玩家可以操控的 3D 角色，生成了决定她外观和动作的几何体、纹理、材质和动画。
 
-GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen.
+随后，GPT‑Ada 就能参考这些动作，为 Skye 制作电影中从未出现过的情境下的动画。比如，Skye 从池塘里爬出来时，抖掉身上水珠的动作与她在银幕上的动作风格如出一辙。
 
-To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression.
+为了让美术师能更精细地控制 Skye 的表情，我们用 Codex 开发了一款名为 Character Studio 的定制工具。美术师可以分别调整 Skye 的眉毛、眼睑和嘴巴，尝试同一种表情的不同版本。
 
-GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it.
+GPT‑Ada 还构建了岛上的地貌，以及控制玩家如何与岛上环境互动的系统。
 
-It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds.
+它雕琢出一道道山脊，塑造出蜿蜒盘曲的树根，还在小径沿途点缀了蕨类植物。它创建了地形网格和纹理，编写了让草叶在 Skye 经过时弯下去的着色器，还制作了随湖面波纹荡漾的倒影。它还为 Skye 的滑翔翼实现了物理模拟，考虑了在不同速度下风力和重力对她飞行的影响。
 
-GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her.
+GPT‑Ada 能够同时处理这些不同领域的工作，让团队在小岛尚未完全成形时就能尝试各种玩法。在细化地形的同时，我们还能测试 Skye 如何在其中移动，以及周围环境如何对她的动作做出反应。
 
-Turning the island into a game
+有了角色和游戏世界，我们便开始构思故事。在主线任务中，Skye 需要越过瀑布后方残破的平台，穿过蜘蛛洞穴，爬上一堵树根交织而成的墙。
 
-Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.
+我们借助 Codex 中的 GPT‑Ada 开发了另一款定制工具，用它在 3D 地图上规划 Skye 的冒险历程、放置角色、编写对话，并画出从一个挑战地点通往下一个挑战地点的路线。模型将这些指令转化成了可以实际游玩的任务。把地图和相关细节交给模型后，只过了一个小时，我们就已经在试玩这个任务了。
 
-We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest.
+OpenAI 的一个小团队与电影制作人合作，用大约两周时间完成了这款游戏的原型。对于电影工作室来说，这意味着一种新的可能：在制作电影的同时开发游戏，而不必等到电影完成后才着手改编。随着角色、故事和世界观不断发展，两个项目可以彼此启发。
 
-A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve.
+Download for Mac（在新窗口中打开）
 
-Building an original game in Unreal Engine
+Download for Windows（在新窗口中打开）
 
-For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.
+预计可在 Windows 11 和 macOS 14 或更高版本上运行
 
-To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development.
+在第二个项目中，我们想看看，一个小团队在 Epic Games 开发的实时 3D 软件虚幻引擎 5.9 中从零开始制作游戏，借助 GPT‑Ada 能做到什么程度。
 
-When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6.
+为了更深入地了解开发 3A 游戏在技术和创意上面临的挑战，我们向 Epic 团队请教。美术、技术设计、玩法、光照、物理模拟和渲染等领域的专家分享了他们应对这些挑战的方法，以及目前已在哪些工作环节使用 AI。这些经验帮助我们提升了模型的游戏开发能力。
 
-Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon.
+刚开始时，我们还没有构思故事或角色，甚至连游戏类型都没想好。第一周，我们仿照游戏创作马拉松的形式，用 ChatGPT 图像 2.6 勾勒创意、绘制早期概念图。
 
-After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws.
+过去，如果头脑风暴时冒出两个有潜力的点子，我们可能得花上几周时间把其中一个做成原型，才能知道它好不好玩。有了 Codex 中的 GPT‑Ada，我们一个下午就能玩到这两个点子的早期版本。
 
-Download for Mac(opens in a new window)
+测试了数十个原型后，我们最终选定了一款名为《Bite Size Town》的游戏。游戏开始时，你是一台小小的订书机，一口只能从木苹果上咬下一小块。随着你不断长大，最后连你一直在探索的那栋房子都能一口咬住。
 
-Download for Windows(opens in a new window)
+开发《Bite Size Town》的核心挑战在于，随着玩家的体型不断变大，如何让每一口咬下去都感觉真实可信。这意味着我们需要制作数百个能以不同尺度破碎的物体，小到从一块木头上咬下一小口，大到把整栋房子一分为二。
 
-Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.
+以下面的木制头盔为例。通常，美术师可能要花好几天才能制作出细节如此丰富的物体。我们在 Codex 中与 GPT‑Ada 协作，只用了 4 个小时就完成了制作，还为它添加了动画。
 
-Asset creation, scaling, and physics
+为了模拟木制物体的破碎过程，GPT‑Ada 需要推断出它的内部结构。每块碎片的形状、纹理和材质属性都要准确，就连物体破碎后才会露出的表面也不例外。
 
-The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two.
+GPT‑Ada 根据设计参考资料创建了鸭子的 3D 模型，以及 16 个较大的碎块和 37 个较小的碎片。它为每个碎块生成了网格和纹理，确定了如何将它们应用到底层几何体上，并检查生成结果，修正不一致之处。
 
-Take the helmet and wooden duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.
+GPT‑Ada 将木纹映射到数十个单独建模的碎块上，让相邻碎块的纹路自然衔接。它还考虑到了同一碎片的两个表面对光线的反射有何不同。当碎块散开时，可以看出它们仿佛都来自同一块木头。
 
-To simulate how a wooden object breaks apart, GPT‑Ada had to reason about its internal structure. Each fragment needs to have the right shape, texture, and material properties, including on surfaces that are invisible until the object breaks apart.
+GPT‑Ada 将这些碎块组装成一个几何体集合，把小碎片组合成较大的碎块，以便虚幻引擎的 Chaos 物理系统模拟物体的破碎过程。它还为碎块创建了计算开销小的碰撞形状，让它们能与其他物体产生逼真的互动，并为鸭子制作了大口咬合的动画。
 
-Given design references, GPT‑Ada created a 3D model of the duck, along with 16 larger chunks and 37 smaller fragments. It generated the mesh and textures for each piece, determined how to apply them to the underlying geometry, and inspected its work to correct inconsistencies.
+通常，美术师制作一个细节如此丰富的资产可能要花上整整一周。我们在 Codex 中向 GPT‑Ada 提供了设计参考资料，并与它一起细化破碎纹路。只用 4 个小时，它就创建了几何体和纹理，为 Chaos 物理系统设置好嵌套的几何体集合，还为鸭子制作了动画。随后，我们又以同样的精细程度制作了游戏中约 600 个不同的物体，每个物体都有独特的破碎纹路。
 
-GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next. It also accounted for how light would reflect differently off two surfaces of the same fragment. As the pieces separate, you can see how the fragments appear to have come from the same block of wood.
+破坏机制是许多游戏的核心玩法，但以往要为游戏世界中的每个物体设计精细的破碎纹路，都需要投入大量时间和精力。有了 GPT‑Ada，开发者更容易打造出这样的游戏环境：玩家能与周围世界中的更多事物互动，甚至改变它们的样貌。
 
-GPT‑Ada assembled the pieces into a Geometry Collection, grouping smaller fragments into larger chunks so Unreal Engine’s Chaos Physics system could simulate how the object breaks apart. It also created efficient collision shapes for the pieces so they could interact realistically with other objects, and animated the duck’s chomping motion.
+游戏开发是一个不断迭代的过程。借助我们的最新模型，美术师和开发者可以把角色概念图变成 3D 模型，尝试不同的动作设计，并细化动画和视觉效果。更快地完成这些步骤，创作者就有更多空间尝试不同的方法，把创意变为现实。
 
-Creating a single asset with this level of detail might ordinarily take an artist a full week. We gave GPT‑Ada in Codex design references and worked with it to refine the fracture pattern. In four hours, it had created the geometry and textures, set up the nested geometry collection for Chaos Physics, and animated the duck. We then brought this level of detail to approximately 600 more distinct objects in the game, each with their own fracture patterns.
+下面，我们将展示随着 GPT‑Ada 推理强度的提高，游戏资产的质量如何提升。我们附上了提示词，方便你亲自尝试，还提供了在Unity⁠（在新窗口中打开）中借助Unity CLI⁠（在新窗口中打开）制作的示例，以及用虚幻引擎⁠（在新窗口中打开）和Blender⁠（在新窗口中打开）制作的示例。
 
-Destruction is a central part of many games, but creating detailed fracture patterns for every object in a world has traditionally required considerable time and effort. GPT‑Ada makes it more practical for developers to build environments where players can interact with and reshape more of the world around them.
+在 3D 角色制作任务中，我们向最新模型提供一张 2D 参考图，并要求模型将其转换为 3D 模型。
 
-From concept art to animated characters
+在动画制作任务中，我们提供以持续模式运行 12 小时后生成的 GLB 文件，并简要说明需要制作的动画。
 
-Game development is an iterative process. With our latest models, artists and developers can take a character from concept art to a 3D model, experiment with how it moves, and refine its animation and visual effects. Moving through these steps faster gives creators more room to experiment with bringing their creative vision to life.
+在视觉效果制作任务中，我们提供带有动画的 GLB 文件，并简要说明需要制作的效果。
 
-Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort. We’ve included the prompts so you can try it yourself and include examples built inUnity⁠(opens in a new window)with theUnity CLI⁠(opens in a new window),Unreal Engine⁠(opens in a new window), andBlender⁠(opens in a new window).
+我们的最新模型可以帮助游戏开发者和电影制作人挑战更具雄心的项目，而这些项目过去可能因为成本过高或耗时过长而难以实现。
 
-To create 3D characters, the latest models receive a reference and instructions to turn the 2D reference into a 3D model.
-
-For animations, we provide the GLB from the 12-hour Persistent run and a simple explanation of the requested animation.
-
-Visual Effect tasks are given the animated GLBs and a simple explanation of the effect to create.
-
-Our latest models can help game developers and filmmakers take on more ambitious projects that would previously have been too expensive or time-consuming to pursue.
-
-If your studio would like to try these models in Codex,register your interest in OpenAI Voyager⁠.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+如果你的工作室希望在 Codex 中试用这些模型，请登记参与 OpenAI Voyager 的意向⁠。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
@@ -1759,155 +1751,154 @@ You can enable persistent mode in your Codex settings.</div><hr style="margin:24
   <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai/</guid>
   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Reconstructing molecular structures with AI</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Reconstructing molecular structures with AI</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
-</item>
-<item>
-  <title>GPT-6.1 Sol</title>
-  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
-  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
-  <pubDate>Thu, 11 Apr 2024 00:00:00 +0000</pubDate>
-  <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
 
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
 
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+Benchmarks are critical to understanding where AI can contribute and where further improvements are ...</p><div style="font-size:16px;line-height:1.8;color:#333">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
 
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
 
-接近 Astra 的智能水平，价格仅为其五分之一。
+Benchmarks are critical to understanding where AI can contribute and where further improvements are needed.
 
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility.
 
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
+Introducing CryoAnalysisBench
 
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding.
 
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data.
 
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours.
 
-接近 Astra 的智能水平，价格仅为其五分之一。
+To assess these capabilities systematically, we builtCryoAnalysisBenchwith Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes.
 
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+Agentic cryo-EM analysis with GPT‑6.2 Astra
 
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
+GPT‑6.2 Astra’s density maps (cyan) beside the deposited maps (violet). The 4.16 Å value for MAVS CARD filament is measured against the deposited map at FSC 0.5.
 
-DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
-在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
+One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step.
 
-GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
+We asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their ability to develop the processing software themselves.
 
-在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
+Astra used intermediate results to direct its analysis, making decisions about particle selection, symmetry and refinement. In runs without specialized cryo-EM packages such as RELION, it wrote the software it needed for motion correction, classification and reconstruction. On some datasets, it produced maps that matched the experts’ reported resolution, including the examples shown above. Given density maps and protein sequences, Astra also built atomic models, placing protein chains into the density and checking their geometry.
 
-AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
+These results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results.
 
-在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
+Inside CryoAnalysisBench
 
-在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
+CryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context.
 
-在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
+For each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure.
 
-Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
+The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement.
 
-GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
+The difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex.
 
-在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
+We used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase.
 
-GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
+On atomic model building, Astra is consistently strong at tracing the backbone and placing residues, from 60 kDa transport proteins to large assemblies such as the 360 kDa catalytic head of ATP synthase, even without access to model-building tools such as Coot. In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85). In some cases, Astra’s model geometry also matched that of an expert-built structure, such as the huntingtin–HAP40 and SPT–ORM1 models which had fewer steric clashes and better overall MolProbity scores than the deposited structures.
 
-这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
+Astra did not rely on specialized tools such as RELION or Coot to succeed on CryoAnalysisBench. All the examples above were produced in the standard Codex harness, with no internet access and no specialized tools. On map reconstruction, Astra took about half as long on average when it had no access to specialized tools. It wrote its own GPU-native analysis software, such as GPU-accelerated motion correction, classification and refinement, which often allowed it to reach expert resolution in just a few hours.
 
-我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
+In some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable.
 
-在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
+Six of GPT‑6.2 Astra’s maps (blue) and the deposited maps (violet), drawn to one scale; each pair is shown from the same view, as in Figure 1. Each panel shows the reward, Astra’s corrected half-map resolution at FSC 0.143, and the deposited resolution.
 
-GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
+Astra’s reward and time on 30 map-reconstruction tasks in Codex, with and without RELION installed.
 
-以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
+The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task.
 
-即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
+Continuing the exponential growth in cryo-EM
 
-GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">以五分之一的价格，提供接近 Astra 级别的智能
+Our results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention.
 
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+As AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes. This could help researchers understand how these complexes function, how those functions are disrupted in disease and how treatments might restore them.
 
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+Total entries released through each year, 2000–2025. Source: RCSB PDB.
 
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+The number of structures determined by cryo-EM has grown rapidly following advances in electron microscopes, sample preparation, data collection and processing, which expanded what the method can resolve. AI agents could help sustain and accelerate this growth by reducing the time and effort required to analyze each new dataset.
 
-接近 Astra 的智能水平，价格仅为其五分之一。
+Astra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
 
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
 
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比...</p><div style="font-size:16px;line-height:1.8;color:#333">以五分之一的价格，提供接近 Astra 级别的智能
+Benchmarks are critical to understanding where AI can contribute and where further improvements are ...</p><div style="font-size:16px;line-height:1.8;color:#333">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
 
-我们推出了GPT-6.1 Sol，这是 GPT-6 Sol 的升级版。它在智能体编程、计算机使用和专业工作方面的智能水平接近 GPT-6 Astra，而输入与输出 Token 的标准价格仅为 Astra 的五分之一。缓存输入价格仅为每百万 Token 0.10 美元— 比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50% — 让开发者能够以更低的成本，构建和运行可在不同请求间复用上下文的强大智能体。
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
 
-GPT-6Astra我们最智能的模型，
-带来最佳效果。输入US$10.00输出US$50.00缓存输入US$1.00
+Benchmarks are critical to understanding where AI can contribute and where further improvements are needed.
 
-GPT-6.1Sol接近 Astra 的智能水平，价格仅为其五分之一。输入US$2.00输出US$10.00缓存输入US$0.10
+We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility.
 
-接近 Astra 的智能水平，价格仅为其五分之一。
+Introducing CryoAnalysisBench
 
-GPT-6Luna快速高效地处理
-大规模日常任务。输入US$0.10输出US$0.50缓存输入US$0.01
+Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding.
 
-GPT-6.1 Sol 为重要的日常工作带来了能力与成本之间的新平衡。与 GPT-6 Sol 相比，它在复杂专业任务中的表现显著提升，涵盖代码编写与调试、文档理解以及多步骤业务工作流的执行。在其中多项评估中，它以显著更低的成本取得了接近 GPT-6 Astra 的表现。
+In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data.
 
-DeepSWE v1.1评估模型在真实代码库中完成复杂软件工程任务的能力。在这项评估中，GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时以更低的推理强度和成本，比 GPT-6 Sol 的最高得分高出 6.4 个百分点。
+Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours.
 
-在DeepSWE 1.1⁠⁠（在新窗口中打开）测试中，AI 智能体需要完成原创的长程软件工程任务。
+To assess these capabilities systematically, we builtCryoAnalysisBenchwith Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes.
 
-GDP.pdf衡量模型利用复杂 PDF 文档（包括表格、图表、示意图和小字细节）回答专业问题的准确程度。在所测试的各档推理设置下，GPT-6.1 Sol 的得分均高于带回退机制的 Opus 5.5，而单任务成本不到其一半。它还以约五分之一的单任务成本，接近 GPT-6 Astra 的业界领先性能。
+Agentic cryo-EM analysis with GPT‑6.2 Astra
 
-在GDP.pdf⁠（在新窗口中打开）测试中，模型需要根据来自金融、医疗、法律等 10 个专业领域实际工作流的复杂 PDF 文档，回答真实场景下的问题。
+GPT‑6.2 Astra’s density maps (cyan) beside the deposited maps (violet). The 4.16 Å value for MAVS CARD filament is measured against the deposited map at FSC 0.5.
 
-AutomationBench衡量智能体能否正确完成多步骤业务工作流。在这项评估中，GPT-6.1 Sol 在中等推理强度下的得分比 Opus 5.5 高 2.2 个百分点，成本则约为其三分之一。这一得分也比相同设置下的 GPT-6 Sol 高出 4.8 个百分点。
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
-在AutomationBench 1.0.6⁠⁠（在新窗口中打开）测试中，AI 智能体使用 47 款工具完成端到端工作流，涵盖销售、营销、运营、支持、财务和人力资源等领域。图中 Claude Fable 5.1 的成本数据低于其实际成本，因为未计入回退处理的开销，而约 40% 的任务触发了回退处理。
+One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step.
 
-在需要与计算机应用交互的任务上，GPT-6.1 Sol 也取得了显著进步。OSWorld 2.0的离线集评估智能体处理高难度计算机使用工作流的能力。在最高推理强度下，GPT-6.1 Sol 的得分比 GPT-6 Sol 高 7 个百分点，成本却不到其一半。在最高推理强度下，它与 Astra 的得分差距缩小至 2.1 个百分点以内，单任务成本约为其七分之一。
+We asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their ability to develop the processing software themselves.
 
-在OSWorld 2.0⁠⁠（在新窗口中打开）测试中，AI 智能体尝试执行涵盖日常与专业任务的长程计算机使用工作流。我们报告的是 v2026.08.08 版本离线测试集上的部分奖励分数。
+Astra used intermediate results to direct its analysis, making decisions about particle selection, symmetry and refinement. In runs without specialized cryo-EM packages such as RELION, it wrote the software it needed for motion correction, classification and reconstruction. On some datasets, it produced maps that matched the experts’ reported resolution, including the examples shown above. Given density maps and protein sequences, Astra also built atomic models, placing protein chains into the density and checking their geometry.
 
-Terminal-Bench Science 0.1评估包括数据分析、模拟和定理证明在内的科学工作流。在最高推理强度下，GPT-6.1 Sol 的得分超过 GPT-6 Sol 的两倍，单任务成本却不到其一半。在最高推理强度下，GPT-6.1 Sol 的平均单任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元。它提供了强大的科研能力，同时成本比这两款模型均降低超过 75%。
+These results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results.
 
-GPT-6 Astra 仍以 68.1% 的得分在受测模型中排名第一，最具挑战性的科学研究任务应使用该模型。
+Inside CryoAnalysisBench
 
-在Terminal-Bench Science 0.1⁠（在新窗口中打开）测试中，智能体使用代码和终端工具完成科学研究工作流，包括分析数据、运行模拟和拟合模型。
+CryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context.
 
-GPT-6.1 Sol 在处理高难度提示词时，事实准确性也有所提升。相比 GPT-6 Sol，它在低推理强度 (low reasoning effort) 下的提升最为明显：包含事实错误的回复比例从 11.4% 降至 7.7%，降幅约为 32%。在测试涵盖的各档推理强度下，其错误率与 GPT-6 Astra 的差距均不超过 1.9 个百分点，而每项任务的成本不到后者的五分之一。
+For each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure.
 
-这项评估使用去标识化的对话，衡量回答中包含至少一处事实错误的比例；用户曾在这些对话中指出早期模型的错误。这些刻意挑选的高难度提示并不代表典型使用情况。
+The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement.
 
-我们使用去标识化的 ChatGPT 对话来评估事实准确性，用户曾在这些对话中指出早期模型的事实错误。这些容易引发错误的对话并不代表典型使用情况；在典型使用中，事实错误更为少见。
+The difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex.
 
-在我们的对齐评估中，GPT-6.1 Sol 相较 GPT-6 Sol 有了显著提升，更接近 GPT-6 Astra 的水平。
+We used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase.
 
-GPT-6.1 Sol 能更坦诚地说明自身局限，也更可靠地遵循用户意图和安全约束。在具有挑战性的评估中，它在如实说明搜索工具故障、遵守明确限制，以及避免在智能体任务中产生未经授权的结果等方面，失败率均低于 GPT-6 Sol。我们未观察到它尝试绕过自动安全审查机制的行为，这与 GPT-6 Astra 和 GPT-6 Sol 的表现一致。完整详情请参阅GPT-6.1 Sol 系统卡片附录⁠（在新窗口中打开）。
+On atomic model building, Astra is consistently strong at tracing the backbone and placing residues, from 60 kDa transport proteins to large assemblies such as the 360 kDa catalytic head of ATP synthase, even without access to model-building tools such as Coot. In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85). In some cases, Astra’s model geometry also matched that of an expert-built structure, such as the huntingtin–HAP40 and SPT–ORM1 models which had fewer steric clashes and better overall MolProbity scores than the deposited structures.
 
-以下评估专门测试高难度情境，并不衡量典型使用中的失误率。
+Astra did not rely on specialized tools such as RELION or Coot to succeed on CryoAnalysisBench. All the examples above were produced in the standard Codex harness, with no internet access and no specialized tools. On map reconstruction, Astra took about half as long on average when it had no access to specialized tools. It wrote its own GPU-native analysis software, such as GPU-accelerated motion correction, classification and refinement, which often allowed it to reach expert resolution in just a few hours.
 
-即日起，所有 Plus、Pro、Business、Enterprise 和 Edu 用户均可在“ChatGPT 工作”和 Codex 中使用 GPT-6.1 Sol。GPT-6.1 Sol 暂未在“聊天”中提供。开发者也可以通过 OpenAI API 访问该模型，模型标识为 gpt-6.1-sol。其 API 标准价格为：每百万输入 Token 2 美元，每百万缓存输入 Token 0.10 美元，每百万输出 Token 10 美元。未来几天，我们还将提供 GPT-6.1 SolUltrafast⁠，在 Codex 中的 Token 生成速度最高可达该模型标准速度的 8 倍。
+In some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable.
 
-GPT 评估在我们的研究环境中或通过我们的 API 进行。由于系统提示、可用工具、推理强度等方面存在差异，其输出可能与正式版 ChatGPT 略有不同。竞争对手模型的评估结果取自公开报告。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+Six of GPT‑6.2 Astra’s maps (blue) and the deposited maps (violet), drawn to one scale; each pair is shown from the same view, as in Figure 1. Each panel shows the reward, Astra’s corrected half-map resolution at FSC 0.143, and the deposited resolution.
+
+Astra’s reward and time on 30 map-reconstruction tasks in Codex, with and without RELION installed.
+
+The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task.
+
+Continuing the exponential growth in cryo-EM
+
+Our results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention.
+
+As AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes. This could help researchers understand how these complexes function, how those functions are disrupted in disease and how treatments might restore them.
+
+Total entries released through each year, 2000–2025. Source: RCSB PDB.
+
+The number of structures determined by cryo-EM has grown rapidly following advances in electron microscopes, sample preparation, data collection and processing, which expanded what the method can resolve. AI agents could help sustain and accelerate this growth by reducing the time and effort required to analyze each new dataset.
+
+Astra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>GPT-6 Astra</title>
   <link>https://openai.com/index/gpt-6-astra/</link>
   <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
-  <pubDate>Sat, 16 Mar 2024 00:00:00 +0000</pubDate>
+  <pubDate>Fri, 27 Dec 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new generation of intelligence
 
@@ -2381,10 +2372,155 @@ When we test across third-party models, we use a simpler research setup. Codex h
 For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
+  <title>GPT-6.1 Sol</title>
+  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
+  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
+  <pubDate>Thu, 19 Dec 2024 00:00:00 +0000</pubDate>
+  <category>Research</category>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+
+GPT-6AstraOur most intelligent model for the
+best results.input$10.00output$50.00cached input$1.00
+
+Our most intelligent model for the
+best results.
+
+GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+
+Near-Astra intelligence for a fifth of the price.
+
+GPT-6LunaFast and efficient everyday work
+at scale.input$0.10output$0.50cached input$0.01
+
+Fast and efficient everyday work
+at scale.
+
+A more capable Sol across tasks
+
+GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+
+OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+
+InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+
+OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+
+InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+
+OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+
+InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+
+GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+
+InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+
+OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+
+GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+
+InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+
+GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+
+This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+
+We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+
+Deploying GPT-6.1 Sol safely
+
+GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+
+GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+
+The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+
+This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
+
+Pricing and availability
+
+GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
+
+Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+
+GPT-6AstraOur most intelligent model for the
+best results.input$10.00output$50.00cached input$1.00
+
+Our most intelligent model for the
+best results.
+
+GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+
+Near-Astra intelligence for a fifth of the price.
+
+GPT-6LunaFast and efficient everyday work
+at scale.input$0.10output$0.50cached input$0.01
+
+Fast and efficient everyday work
+at scale.
+
+A more capable Sol across tasks
+
+GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+
+OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+
+InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+
+OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+
+InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+
+OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+
+InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+
+GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+
+InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+
+OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+
+GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+
+InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+
+GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+
+This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+
+We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+
+Deploying GPT-6.1 Sol safely
+
+GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+
+GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+
+The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+
+This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
+
+Pricing and availability
+
+GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
+
+Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+</item>
+<item>
   <title>GPT-6.2</title>
   <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/</guid>
-  <pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate>
+  <pubDate>Fri, 20 Sep 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
