@@ -5,7 +5,7 @@
 <link>https://openai.com/news/research/?limit=100</link>
 <description>Latest research news and updates from OpenAI</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 12:33:38 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:29:07 +0000</lastBuildDate>
 <generator>ForgeRSS</generator>
 <atom:link href="https://openai.com/news/research/?limit=100" rel="self" type="application/rss+xml"/>
 <image>
@@ -328,446 +328,8 @@ We’re continuing that work with partners interested in exploring and shaping t
   <guid isPermaLink="false">https://openai.com/index/voyager/</guid>
   <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
-
-Resize the artwork. Use the arrow keys to move a square. Press Enter to select
-the next square.
-
-Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that...</p><div style="font-size:16px;line-height:1.8;color:#333">A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
-
-Resize the artwork. Use the arrow keys to move a square. Press Enter to select
-the next square.
-
-Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
-
-“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
-
-“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
-
-“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
-
-“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
-
-If your organization is interested in being part of OpenAI Voyager, pleaseget in touch⁠(opens in a new window).
-
-We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
-
-The first model we’re making available through Voyager isGPT-Ada. Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.
-
-To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, pleaseget in touch⁠(opens in a new window).
-
-What can Voyager models do?
-
-02Kernel optimization
-
-03Animation and game development
-
-Animation and game development
-
-05Physical engineering
-
-07Software engineering
-
-Generating groundbreaking designs from scratch
-
-Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’vepreviously shown⁠how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch.
-
-Designing an out-of-order RISC-V CPU core from scratch
-
-In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it.
-
-We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.
-
-In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test.
-
-To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×.
-
-We averaged estimated throughput across passing designs and weighted token counts across all attempts with available usage data.
-
-We also evaluated our model on the chip design portion ofGDPx⁠(opens in a new window), a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout.
-
-GPT-Ada scores37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6. These results suggest that AI can take on increasingly complex tasks across the chip development process, from designing circuits to verifying that they work as intended.
-
-GPT-Ada and GPT-6.3 Astra used Persistent mode. Claude Fable 5.2 and GPT-6.2 Astra used Max reasoning.
-
-Unlocking next-generation GPU performance through software
-
-Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented howGPT‑5.6 Sol⁠helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency.
-
-To test how much GPT-Ada can accelerate an already strong baseline, we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server). We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro.
-
-For each platform, one of our engineers gave Codex access to GPUs, along with a simple prompt to speed up the existing code while preserving model quality. The model then coordinated a team of agents to run experiments in parallel, rewriting GPU kernels and changing how they were scheduled across GPUs.
-
-Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.
-
-On AMD GPUs, MI355x code written by our model outperforms (on a per-dollar basis) the best external public GB300 NVL72 implementation of KK3.1Pro. We saw similar generational gains on Nvidia GPUs, where GB300 NVL72 code written by our model outperforms (on a per-dollar basis) the best external public Vera Rubin NVL72 implementation of KK3.1Pro at inference speeds greater than 300 tok/s/user.
-
-We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform.
-
-Bringing imagined worlds to life
-
-Models in the Voyager program can create increasingly realistic, fully editable 3D worlds.
-
-They can take on much of the work involved in building these worlds while also giving artists precise control over how they look, move, and sound. With these models, we’re seeing a step change in the level of realism possible.
-
-Starting with a written description, a candidate model for Voyager built a 3D scene of a rally car on a wet forest road using Blender. To get the camera shake right, it wrote a physics simulation that checks the road beneath each tire 480 times a second. Each bump compresses the suspension, rocks the driver in their seat, and sends vibrations through the camera mount.
-
-The model even captured the sky reflected in puddles on the road and the way reflections of passing trees shift across the driver’s visor with each turn of their head. It generated all 12 audio tracks entirely in code. The sound of rain hitting the windshield comes from the very same droplets you see the wipers sweep aside.
-
-And because the underlying scene is fully editable, an animator could change the weather outside while leaving the rest of the scene intact.
-
-The 3D wireframe and finished animation of a rally car on a wet forest road.
-
-We’re also seeing what these capabilities could mean for the scale of creative work a small team can take on and the iteration speed of larger teams.
-
-Over the course of a short sprint, a small team at OpenAI, working alongside theCRITTERZ⁠(opens in a new window)team behind the animated film, used GPT-Ada to turn CRITTERZ Island into a playable game in Unreal Engine (download it forMac⁠(opens in a new window)andWindows⁠(opens in a new window)).
-
-Game developers are often limited on what ideas they can try due to development cost and time tradeoffs. For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas and focus on the creative tasks of bringing CRITTERZ Island to life. Everything in the demo below, excluding the music, was generated by the model.
-
-For film and production studios, this makes it practical to turn more of the worlds and characters audiences love into games. For game developers, faster prototyping leads to more creative freedom to explore different ideas in parallel and ultimately better experiences in their games. Read more about the model’s game development capabilitieshere⁠.
-
-GPT-Ada sets a new high on Higgsfield’s newcode-to-video benchmark⁠(opens in a new window):
-
-Intelligence in the physical world
-
-For decades, one of the hardest challenges in robotics has been the trade-off between performance and generality. With GPT-Ada, we’re seeing a step change in our ability to overcome it.
-
-As our models have become more intelligent, more efficient, and better at understanding their surroundings, they’ve also become remarkably good at operating robots. Our internal robotics evaluations measure how well a single model can perform a wide range of tasks common in homes and factories. We’ve been particularly surprised by how well the model handles tasks and objects it’s never encountered during training. As the range of tasks it can perform has grown, it’s also gotten faster and more proficient at individual tasks.
-
-The video below shows a few of the tasks we tested. On the left, the model controls a virtual robot in a 3D physics simulation. An AI model built each scene to closely match the real-world setting, and the simulator calculates how objects respond to the robot’s movements. On the right, GPT-Ada performs those tasks with a real robot in our lab.
-
-The multiplier indicates how much the video is sped up in that moment.
-
-Our internal benchmarks test how well models can control a robot across the same 50 tasks, from opening a padlock with a key to sorting blocks on a moving conveyor belt. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation.
-
-BEHAVIOR-1K evaluates robots on 100 everyday household tasks in simulated environments.
-
-In one experiment, we asked GPT-Ada to operate a robot to open a 3D printer, remove a freshly printed vase, and close the door. As the robot lifted the vase out, the model noticed it was tilted. It raised the robot’s free hand to get a side view through the camera on its wrist, then used that view to guide the other hand as it straightened the vase and set it down beside the printer.
-
-The video condenses approximately 73 minutes across four sessions into 58 seconds. The total time includes interruptions due to connectivity issues.
-
-We’ve also been surprised by how well GPT-Ada responds to feedback. In the video below, one of our researchers helped a robot practice Tchaikovsky’s Dance of the Sugar Plum Fairy, giving it feedback much like a piano teacher might give a student.
-
-Between takes, the model tested different hand movements in simulation before trying them on the piano. In one passage, the robot went from missing 12 of 59 notes to playing all 59 correctly in less than 20 minutes.
-
-We’re particularly excited about what this ability to learn from feedback and experiment in the physical world could mean for science and engineering. So much of what we learn comes from building things, taking them apart, or trying them out. Just as Voyager models help our engineers develop and test ideas in software, it’s also helping them iterate on physical products, including our own robots. Soon, Voyager models will help scientists design and carry out experiments from start to finish. By bringing general intelligence into the physical world, we hope to fundamentally change the bottlenecks that limit what humanity can build, produce, and provide.
-
-Through the Voyager program, we’re looking to partner with organizations that build or use robots. Whether you want to automate a task more reliably, get complex systems up and running faster, or use our real-time robotics API to control your robots as they encounter unfamiliar objects or situations, we’d like to work with you.
-
-We’re still in the early days of understanding how the model’s capabilities will translate to robotics. This work will demand considerably higher standards of safety and reliability. Ensuring these systems act safely, in accordance with human intent, and within their defined limits will continue to be a core part of our efforts.
-
-Expanding what engineers can build
-
-We believe accelerating R&D is one of the biggest commercial opportunities in AI. Designing and shipping physical products has historically required immense energy, coordination, and technical expertise from hundreds to thousands of engineers.
-
-Recent gains in quantitative reasoning, 2D/3D understanding, coding ability, and now engineering knowledge are creating a new opportunity for firms that make physical products to compress every aspect of their operations, from ideation to design to manufacturing.
-
-Voyager program models set a new standard for performance in high-complexity engineering workflows. As we highlightedin our work with Mazda⁠, our models are now able to combine engineering design, simulation, and agent orchestration to explore dozens of iterations in parallel while keeping changes grounded in real-world physics. With Mazda, a candidate model for Voyager identified a design that reduced CX-5 simulated drag by 9.3%.
-
-On the hardest problems in Diode’sPCB Gym benchmark⁠(opens in a new window), which tests circuit board placement and routing, GPT-Ada achieved the highest score to date, more than double that of competitor frontier models.
-
-Placement and routing scores on a scale of 0 to 100.
-
-We also tested the model across a range of engineering tasks. In automotive design studies, the model independently explored material choices, optimized the geometry of load-bearing components, and adjusted the chassis to balance downforce, drag, and speed.
-
-In the example below, GPT-Ada designed a laptop from scratch, bringing together the motherboard, battery, cooling system, and case in a single 3D design. In separate tests, it also performed the detailed engineering checks needed to ensure products work reliably when manufactured at scale.
-
-Improving forecasts and uncovering new signals
-
-Voyager models are OpenAI’s best at estimating how likely an event is to happen and at identifying the signals that help predict it.
-
-Accurate probability estimates are critical across industries. The difference between a 55% and a 95% chance of an event can change how much risk a trader hedges, whether an airline reroutes flights, or how much inventory a manufacturer keeps on hand. Even small improvements in these estimates can create significant economic value when compounded across thousands of decisions at a firm.
-
-In a backtest using 824 questions from ForecastBench, a candidate model for Voyager reduced forecast error by 14.5% compared to the consensus of prediction markets and forecasting communities, where both humans and automated systems participate. The questions came from nine ForecastBench rounds held after all five models’ knowledge cutoffs, eliminating memorization risk.
-
-During the backtest, we limited web searches to pages archived before each forecast was due. For each question, we compared the models’ estimates with the probability implied by the market price or community forecast at that deadline.
-
-Early industry adopters highlighted GPT-Ada’s strength in independently generating and pursuing novel, impactful ideas on open-ended research problems.
-
-We measure forecast error using the Brier score, which compares predicted probabilities with actual outcomes and penalizes confident mistakes more heavily.
-
-Orchestrating agents to build ambitious architectures to spec
-
-We’ve observed a step change in GPT-Ada’s ability to autonomously build complex software. The model excels at working on ambitious multistep, multi-agent software projects like low-level infrastructure and migrations. In an internal example, an engineer on the Codex team used it to build a JavaScript engine tailored to OpenAI’s security and infrastructure needs in two days.
-
-Instead of staffing a team of experts to supervise incremental output of carefully prompted agents, this model produced a deeply complex project’s first version to spec with minimal steering. The model’s architectural judgment let us provide a set of constraints and a goal, so agents could do the work. This project demonstrates GPT-Ada’s unprecedented ability to orchestrate fleets of agents with software design taste to build complex systems.
-
-In our products, models can write JavaScript to call tools. This is commonly calledProgrammatic Tool Calling⁠(opens in a new window)or Code Mode. We’ve offered this since March, and it has been the default for our models since GPT-5.6. While beneficial for users, our implementation has limitations around long-running programs and has also required significant investment in securing related infrastructure.
-
-The engine we currently use doesn’t support saving and restoring at arbitrary times. It is common for the model to use JS to wait for some operation and in our infrastructure today there are roughly 100 waiting programs at any given time for each actively executing program. Because our engine does not support arbitrary save/restore, our products rely on individual JS instances being easy for a model to reconstruct if it was waiting on something when we discard JS instances during maintenance.
-
-Wecontinue to find meaningful vulnerabilities in the V8 JS engine⁠(opens in a new window)when applying our frontier models for red teaming despite having disabled its just-in-time (JIT) compiler. To some extent this is to be expected given the massive complexity of JS specifications and the memory-unsafe implementation of the JS engine we use. We mitigate this concern by investing heavily in proactive and continual scanning, along with many layers of sandboxing, from in-process memory isolation to full hypervisor and network isolation.
-
-One of our engineers had two primary goals existing options don’t support: first, secure in-process execution (to reduce the cost of protection against malicious JS) and second, granularly versioned snapshots of runtime state at arbitrary pause points (to prevent needing to regenerate code).
-
-Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies. Using GPT-Ada, agents divided up the work, built the engine, and ran the tests, with only sporadic guidance from the engineer. Our engineer used only 2,130 words across 88 messages to get the engine to a >98% conformance pass rate, contributing to a total of 4,157 words across 178 messages for all the outputs described here. In total, agents wrote over 375,000 non-empty lines of code and tests, about 90 lines of thoroughly tested code per word of the input prompts. GPT-Ada took all of the engineer’s conversations with agents on the project and madethis interactive tour⁠(opens in a new window):
-
-Click through to see a log of the engineer-written prompts and what the current Voyager model built at each turn. We share this to give a sense of how little steering was needed to get to a working engine.
-
-In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to buildjillclimb⁠(opens in a new window), using an average of ~270 CPUs and over 1TiB of RAM at a time. Workers cumulatively used over 12,000 vCPU-hours and nearly 50,000 RAM-GiB-hours. At the end of two days, the project passed nearly all the JS tests the engineer selected.
-
-JavaScript engine pass rate
-
-Each dot tracks one of 99,162 tests during the build.
-
-Matching capitals like A and ⁦Ω⁩
-
-One of the 2% still missing
-
-The final result includes work with several models. Earlier scores are estimates.
-
-In two days, the jillclimb engine dramatically improved its pass rate.
-
-For the engineer, the surprise was the agents’ ability to create sustainable architecture decisions as the software changed, a property we hadn’t observed to this degree with previous models. Without causing architectural erosion or brittle software layers, agents autonomously built the system from scratch.How we built jillclimb
-
-GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. Alongside our own safety and alignment evaluations, we’ve worked with independent evaluators to assess GPT-Ada’s capabilities and test its safeguards. Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under ourPreparedness Framework⁠. Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn.
-
-As AI capabilities advance, our ability to understand, align, and secure these systems must stay ahead. As we’vepreviously shared⁠, we’ve strengthened the safeguards and alignment requirements for how we train, test, and deploy our models.
-
-GPT-Ada advances the frontier in several areas where new capabilities can have a meaningful impact, and also warrant particular care in how we deploy them. Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world. We will grant access to partners on specific use cases based on the problems they want to solve. What we learn together will inform how we think about expanding access to these capabilities in the future.
-
-Read more about our evaluations and safeguards in oursystem card⁠(opens in a new window).
-
-Many of the people best positioned to put our most advanced AI to work are outside OpenAI. We’re starting OpenAI Voyager with a small group of these companies and research organizations. How we work with each partner will depend on the problem they’re trying to solve and the capabilities required to solve it.
-
-In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI. What we learn together will help shape the research we pursue next.
-
-GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager. Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms.
-
-We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.
-
-As our research advances, we’ll continue to bring new models and capabilities to Voyager partners. We also plan to bring many of these capabilities to our broadly available models.
-
-If there’s a problem your organization has spent years trying to solve, an idea that’s always been too time-consuming to pursue, or a challenge that would transform your industry, we’d like to hear from you.Register your interest⁠
-
-Ada Lovelace, painted by Margaret Sarah Carpenter, 1836. UK Government Art
-Collection, via Wikimedia Commons.
-
-What will you discover?</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/voyager/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
-
-Resize the artwork. Use the arrow keys to move a square. Press Enter to select
-the next square.
-
-Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that...</p><div style="font-size:16px;line-height:1.8;color:#333">A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
-
-Resize the artwork. Use the arrow keys to move a square. Press Enter to select
-the next square.
-
-Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
-
-“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
-
-“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
-
-“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
-
-“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
-
-If your organization is interested in being part of OpenAI Voyager, pleaseget in touch⁠(opens in a new window).
-
-We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
-
-The first model we’re making available through Voyager isGPT-Ada. Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.
-
-To get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, pleaseget in touch⁠(opens in a new window).
-
-What can Voyager models do?
-
-02Kernel optimization
-
-03Animation and game development
-
-Animation and game development
-
-05Physical engineering
-
-07Software engineering
-
-Generating groundbreaking designs from scratch
-
-Chip design capability is one of the biggest levers for making AI systems faster and more efficient. We’vepreviously shown⁠how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch.
-
-Designing an out-of-order RISC-V CPU core from scratch
-
-In our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it.
-
-We used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.
-
-In simulation, the RISC‑V core designed by GPT-Ada boots Linux and passes a memory test.
-
-To estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×.
-
-We averaged estimated throughput across passing designs and weighted token counts across all attempts with available usage data.
-
-We also evaluated our model on the chip design portion ofGDPx⁠(opens in a new window), a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout.
-
-GPT-Ada scores37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6. These results suggest that AI can take on increasingly complex tasks across the chip development process, from designing circuits to verifying that they work as intended.
-
-GPT-Ada and GPT-6.3 Astra used Persistent mode. Claude Fable 5.2 and GPT-6.2 Astra used Max reasoning.
-
-Unlocking next-generation GPU performance through software
-
-Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented howGPT‑5.6 Sol⁠helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency.
-
-To test how much GPT-Ada can accelerate an already strong baseline, we applied our workflow to Moonshot AI’s Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server). We used the AgentX 1.0 benchmark to compare the model’s code to the most efficient public implementations of Kimi K3.1-Pro.
-
-For each platform, one of our engineers gave Codex access to GPUs, along with a simple prompt to speed up the existing code while preserving model quality. The model then coordinated a team of agents to run experiments in parallel, rewriting GPU kernels and changing how they were scheduled across GPUs.
-
-Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.
-
-On AMD GPUs, MI355x code written by our model outperforms (on a per-dollar basis) the best external public GB300 NVL72 implementation of KK3.1Pro. We saw similar generational gains on Nvidia GPUs, where GB300 NVL72 code written by our model outperforms (on a per-dollar basis) the best external public Vera Rubin NVL72 implementation of KK3.1Pro at inference speeds greater than 300 tok/s/user.
-
-We’re now training our next-generation models to write kernels for AMD’s MI455X and Nvidia’s Vera Rubin platform.
-
-Bringing imagined worlds to life
-
-Models in the Voyager program can create increasingly realistic, fully editable 3D worlds.
-
-They can take on much of the work involved in building these worlds while also giving artists precise control over how they look, move, and sound. With these models, we’re seeing a step change in the level of realism possible.
-
-Starting with a written description, a candidate model for Voyager built a 3D scene of a rally car on a wet forest road using Blender. To get the camera shake right, it wrote a physics simulation that checks the road beneath each tire 480 times a second. Each bump compresses the suspension, rocks the driver in their seat, and sends vibrations through the camera mount.
-
-The model even captured the sky reflected in puddles on the road and the way reflections of passing trees shift across the driver’s visor with each turn of their head. It generated all 12 audio tracks entirely in code. The sound of rain hitting the windshield comes from the very same droplets you see the wipers sweep aside.
-
-And because the underlying scene is fully editable, an animator could change the weather outside while leaving the rest of the scene intact.
-
-The 3D wireframe and finished animation of a rally car on a wet forest road.
-
-We’re also seeing what these capabilities could mean for the scale of creative work a small team can take on and the iteration speed of larger teams.
-
-Over the course of a short sprint, a small team at OpenAI, working alongside theCRITTERZ⁠(opens in a new window)team behind the animated film, used GPT-Ada to turn CRITTERZ Island into a playable game in Unreal Engine (download it forMac⁠(opens in a new window)andWindows⁠(opens in a new window)).
-
-Game developers are often limited on what ideas they can try due to development cost and time tradeoffs. For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas and focus on the creative tasks of bringing CRITTERZ Island to life. Everything in the demo below, excluding the music, was generated by the model.
-
-For film and production studios, this makes it practical to turn more of the worlds and characters audiences love into games. For game developers, faster prototyping leads to more creative freedom to explore different ideas in parallel and ultimately better experiences in their games. Read more about the model’s game development capabilitieshere⁠.
-
-GPT-Ada sets a new high on Higgsfield’s newcode-to-video benchmark⁠(opens in a new window):
-
-Intelligence in the physical world
-
-For decades, one of the hardest challenges in robotics has been the trade-off between performance and generality. With GPT-Ada, we’re seeing a step change in our ability to overcome it.
-
-As our models have become more intelligent, more efficient, and better at understanding their surroundings, they’ve also become remarkably good at operating robots. Our internal robotics evaluations measure how well a single model can perform a wide range of tasks common in homes and factories. We’ve been particularly surprised by how well the model handles tasks and objects it’s never encountered during training. As the range of tasks it can perform has grown, it’s also gotten faster and more proficient at individual tasks.
-
-The video below shows a few of the tasks we tested. On the left, the model controls a virtual robot in a 3D physics simulation. An AI model built each scene to closely match the real-world setting, and the simulator calculates how objects respond to the robot’s movements. On the right, GPT-Ada performs those tasks with a real robot in our lab.
-
-The multiplier indicates how much the video is sped up in that moment.
-
-Our internal benchmarks test how well models can control a robot across the same 50 tasks, from opening a padlock with a key to sorting blocks on a moving conveyor belt. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation.
-
-BEHAVIOR-1K evaluates robots on 100 everyday household tasks in simulated environments.
-
-In one experiment, we asked GPT-Ada to operate a robot to open a 3D printer, remove a freshly printed vase, and close the door. As the robot lifted the vase out, the model noticed it was tilted. It raised the robot’s free hand to get a side view through the camera on its wrist, then used that view to guide the other hand as it straightened the vase and set it down beside the printer.
-
-The video condenses approximately 73 minutes across four sessions into 58 seconds. The total time includes interruptions due to connectivity issues.
-
-We’ve also been surprised by how well GPT-Ada responds to feedback. In the video below, one of our researchers helped a robot practice Tchaikovsky’s Dance of the Sugar Plum Fairy, giving it feedback much like a piano teacher might give a student.
-
-Between takes, the model tested different hand movements in simulation before trying them on the piano. In one passage, the robot went from missing 12 of 59 notes to playing all 59 correctly in less than 20 minutes.
-
-We’re particularly excited about what this ability to learn from feedback and experiment in the physical world could mean for science and engineering. So much of what we learn comes from building things, taking them apart, or trying them out. Just as Voyager models help our engineers develop and test ideas in software, it’s also helping them iterate on physical products, including our own robots. Soon, Voyager models will help scientists design and carry out experiments from start to finish. By bringing general intelligence into the physical world, we hope to fundamentally change the bottlenecks that limit what humanity can build, produce, and provide.
-
-Through the Voyager program, we’re looking to partner with organizations that build or use robots. Whether you want to automate a task more reliably, get complex systems up and running faster, or use our real-time robotics API to control your robots as they encounter unfamiliar objects or situations, we’d like to work with you.
-
-We’re still in the early days of understanding how the model’s capabilities will translate to robotics. This work will demand considerably higher standards of safety and reliability. Ensuring these systems act safely, in accordance with human intent, and within their defined limits will continue to be a core part of our efforts.
-
-Expanding what engineers can build
-
-We believe accelerating R&D is one of the biggest commercial opportunities in AI. Designing and shipping physical products has historically required immense energy, coordination, and technical expertise from hundreds to thousands of engineers.
-
-Recent gains in quantitative reasoning, 2D/3D understanding, coding ability, and now engineering knowledge are creating a new opportunity for firms that make physical products to compress every aspect of their operations, from ideation to design to manufacturing.
-
-Voyager program models set a new standard for performance in high-complexity engineering workflows. As we highlightedin our work with Mazda⁠, our models are now able to combine engineering design, simulation, and agent orchestration to explore dozens of iterations in parallel while keeping changes grounded in real-world physics. With Mazda, a candidate model for Voyager identified a design that reduced CX-5 simulated drag by 9.3%.
-
-On the hardest problems in Diode’sPCB Gym benchmark⁠(opens in a new window), which tests circuit board placement and routing, GPT-Ada achieved the highest score to date, more than double that of competitor frontier models.
-
-Placement and routing scores on a scale of 0 to 100.
-
-We also tested the model across a range of engineering tasks. In automotive design studies, the model independently explored material choices, optimized the geometry of load-bearing components, and adjusted the chassis to balance downforce, drag, and speed.
-
-In the example below, GPT-Ada designed a laptop from scratch, bringing together the motherboard, battery, cooling system, and case in a single 3D design. In separate tests, it also performed the detailed engineering checks needed to ensure products work reliably when manufactured at scale.
-
-Improving forecasts and uncovering new signals
-
-Voyager models are OpenAI’s best at estimating how likely an event is to happen and at identifying the signals that help predict it.
-
-Accurate probability estimates are critical across industries. The difference between a 55% and a 95% chance of an event can change how much risk a trader hedges, whether an airline reroutes flights, or how much inventory a manufacturer keeps on hand. Even small improvements in these estimates can create significant economic value when compounded across thousands of decisions at a firm.
-
-In a backtest using 824 questions from ForecastBench, a candidate model for Voyager reduced forecast error by 14.5% compared to the consensus of prediction markets and forecasting communities, where both humans and automated systems participate. The questions came from nine ForecastBench rounds held after all five models’ knowledge cutoffs, eliminating memorization risk.
-
-During the backtest, we limited web searches to pages archived before each forecast was due. For each question, we compared the models’ estimates with the probability implied by the market price or community forecast at that deadline.
-
-Early industry adopters highlighted GPT-Ada’s strength in independently generating and pursuing novel, impactful ideas on open-ended research problems.
-
-We measure forecast error using the Brier score, which compares predicted probabilities with actual outcomes and penalizes confident mistakes more heavily.
-
-Orchestrating agents to build ambitious architectures to spec
-
-We’ve observed a step change in GPT-Ada’s ability to autonomously build complex software. The model excels at working on ambitious multistep, multi-agent software projects like low-level infrastructure and migrations. In an internal example, an engineer on the Codex team used it to build a JavaScript engine tailored to OpenAI’s security and infrastructure needs in two days.
-
-Instead of staffing a team of experts to supervise incremental output of carefully prompted agents, this model produced a deeply complex project’s first version to spec with minimal steering. The model’s architectural judgment let us provide a set of constraints and a goal, so agents could do the work. This project demonstrates GPT-Ada’s unprecedented ability to orchestrate fleets of agents with software design taste to build complex systems.
-
-In our products, models can write JavaScript to call tools. This is commonly calledProgrammatic Tool Calling⁠(opens in a new window)or Code Mode. We’ve offered this since March, and it has been the default for our models since GPT-5.6. While beneficial for users, our implementation has limitations around long-running programs and has also required significant investment in securing related infrastructure.
-
-The engine we currently use doesn’t support saving and restoring at arbitrary times. It is common for the model to use JS to wait for some operation and in our infrastructure today there are roughly 100 waiting programs at any given time for each actively executing program. Because our engine does not support arbitrary save/restore, our products rely on individual JS instances being easy for a model to reconstruct if it was waiting on something when we discard JS instances during maintenance.
-
-Wecontinue to find meaningful vulnerabilities in the V8 JS engine⁠(opens in a new window)when applying our frontier models for red teaming despite having disabled its just-in-time (JIT) compiler. To some extent this is to be expected given the massive complexity of JS specifications and the memory-unsafe implementation of the JS engine we use. We mitigate this concern by investing heavily in proactive and continual scanning, along with many layers of sandboxing, from in-process memory isolation to full hypervisor and network isolation.
-
-One of our engineers had two primary goals existing options don’t support: first, secure in-process execution (to reduce the cost of protection against malicious JS) and second, granularly versioned snapshots of runtime state at arbitrary pause points (to prevent needing to regenerate code).
-
-Our engineer set the initial design, chose the tests, and required the engine to use only safe Rust without the standard library or external dependencies. Using GPT-Ada, agents divided up the work, built the engine, and ran the tests, with only sporadic guidance from the engineer. Our engineer used only 2,130 words across 88 messages to get the engine to a >98% conformance pass rate, contributing to a total of 4,157 words across 178 messages for all the outputs described here. In total, agents wrote over 375,000 non-empty lines of code and tests, about 90 lines of thoroughly tested code per word of the input prompts. GPT-Ada took all of the engineer’s conversations with agents on the project and madethis interactive tour⁠(opens in a new window):
-
-Click through to see a log of the engineer-written prompts and what the current Voyager model built at each turn. We share this to give a sense of how little steering was needed to get to a working engine.
-
-In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cumulative agent-hours to buildjillclimb⁠(opens in a new window), using an average of ~270 CPUs and over 1TiB of RAM at a time. Workers cumulatively used over 12,000 vCPU-hours and nearly 50,000 RAM-GiB-hours. At the end of two days, the project passed nearly all the JS tests the engineer selected.
-
-JavaScript engine pass rate
-
-Each dot tracks one of 99,162 tests during the build.
-
-Matching capitals like A and ⁦Ω⁩
-
-One of the 2% still missing
-
-The final result includes work with several models. Earlier scores are estimates.
-
-In two days, the jillclimb engine dramatically improved its pass rate.
-
-For the engineer, the surprise was the agents’ ability to create sustainable architecture decisions as the software changed, a property we hadn’t observed to this degree with previous models. Without causing architectural erosion or brittle software layers, agents autonomously built the system from scratch.How we built jillclimb
-
-GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models. Alongside our own safety and alignment evaluations, we’ve worked with independent evaluators to assess GPT-Ada’s capabilities and test its safeguards. Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under ourPreparedness Framework⁠. Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn.
-
-As AI capabilities advance, our ability to understand, align, and secure these systems must stay ahead. As we’vepreviously shared⁠, we’ve strengthened the safeguards and alignment requirements for how we train, test, and deploy our models.
-
-GPT-Ada advances the frontier in several areas where new capabilities can have a meaningful impact, and also warrant particular care in how we deploy them. Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems, while advances in robotics and physical engineering will require increasingly high standards of safety and reliability as AI takes on more complex tasks in the physical world. We will grant access to partners on specific use cases based on the problems they want to solve. What we learn together will inform how we think about expanding access to these capabilities in the future.
-
-Read more about our evaluations and safeguards in oursystem card⁠(opens in a new window).
-
-Many of the people best positioned to put our most advanced AI to work are outside OpenAI. We’re starting OpenAI Voyager with a small group of these companies and research organizations. How we work with each partner will depend on the problem they’re trying to solve and the capabilities required to solve it.
-
-In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI. What we learn together will help shape the research we pursue next.
-
-GPT-Ada, one of the models behind the results we’ve shared here, is the first we’re making available through Voyager. Customers will be able to use it in Codex, through the OpenAI API, and through partner platforms.
-
-We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.
-
-As our research advances, we’ll continue to bring new models and capabilities to Voyager partners. We also plan to bring many of these capabilities to our broadly available models.
-
-If there’s a problem your organization has spent years trying to solve, an idea that’s always been too time-consuming to pursue, or a challenge that would transform your industry, we’d like to hear from you.Register your interest⁠
-
-Ada Lovelace, painted by Margaret Sarah Carpenter, 1836. UK Government Art
-Collection, via Wikimedia Commons.
-
-What will you discover?</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/voyager/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Introducing OpenAI VoyagerRelease</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/voyager/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Introducing OpenAI VoyagerRelease</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/voyager/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>The next generation of game development</title>
@@ -775,208 +337,216 @@ What will you discover?</div><hr style="margin:24px 0;border:none;border-top:1px
   <guid isPermaLink="false">https://openai.com/index/next-generation-game-development/</guid>
   <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
 
-通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
+ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can c...</p><div style="font-size:16px;line-height:1.8;color:#333">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
 
-为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
+ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
+To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amer...</p><div style="font-size:16px;line-height:1.8;color:#333">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
+Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
 
-通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
+Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
 
-为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
+At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
+At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
+For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.
 
-在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
+Here’s what we learned while building two games in two weeks.
 
-在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
+Bringing an animation to life as a game
 
-对于游戏工作室而言，更快地制作原型，让开发者有更大的创作自由，可以同时探索多种创意。对于电影制作人而言，这有望让电影和游戏的同步制作变得切实可行，让两者随着故事的发展相互启发。
+Download CRITTERZ for Mac(opens in a new window)
 
-以下是我们在两周内制作两款游戏的过程中收获的经验。
+Download CRITTERZ for Windows(opens in a new window)
 
-下载《CRITTERZ》Mac 版（在新窗口中打开）
+Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.
 
-下载《CRITTERZ》Windows 版（在新窗口中打开）
+Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.
 
-注意：《CRITTERZ》游戏为研究预览版。实际运行表现可能有所不同，部分设备可能无法运行。文件大小约为 1.8 GB。
+Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.
 
-制作动画短片《CRITTERZ》的工作室 Native Foreign 目前正与 Amersia 合作制作一部动画长片。OpenAI 的一个小团队与电影制作人合作，利用电影制作过程中的影像素材和概念图，借助 GPT‑Ada 在虚幻引擎中还原了片中的小岛。
+We wanted players to recognize Skye, the film’s main character, from her first few steps.
 
-要把动画电影改编成游戏，需要构建一个玩家可以从任意角度探索的世界，还要让角色能够应对电影制作人从未为之制作过动画的情境。GPT‑Ada 在视频理解、3D 建模和动画制作方面的进步，帮助我们实现了这一点，同时保留了原片的视觉风格和独特韵味。
+Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves.
 
-我们希望电影主角 Skye 只要走上几步，玩家就能认出她来。
+GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen.
 
-GPT‑Ada 根据电影片段和 2D 概念图，捕捉到了 Skye 的动作节奏和举手投足间的细微特征。在此基础上，它创建了一个玩家可以操控的 3D 角色，生成了决定她外观和动作的几何体、纹理、材质和动画。
+To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression.
 
-随后，GPT‑Ada 就能参考这些动作，为 Skye 制作电影中从未出现过的情境下的动画。比如，Skye 从池塘里爬出来时，抖掉身上水珠的动作与她在银幕上的动作风格如出一辙。
+GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it.
 
-为了让美术师能更精细地控制 Skye 的表情，我们用 Codex 开发了一款名为 Character Studio 的定制工具。美术师可以分别调整 Skye 的眉毛、眼睑和嘴巴，尝试同一种表情的不同版本。
+It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds.
 
-GPT‑Ada 还构建了岛上的地貌，以及控制玩家如何与岛上环境互动的系统。
+GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her.
 
-它雕琢出一道道山脊，塑造出蜿蜒盘曲的树根，还在小径沿途点缀了蕨类植物。它创建了地形网格和纹理，编写了让草叶在 Skye 经过时弯下去的着色器，还制作了随湖面波纹荡漾的倒影。它还为 Skye 的滑翔翼实现了物理模拟，考虑了在不同速度下风力和重力对她飞行的影响。
+Turning the island into a game
 
-GPT‑Ada 能够同时处理这些不同领域的工作，让团队在小岛尚未完全成形时就能尝试各种玩法。在细化地形的同时，我们还能测试 Skye 如何在其中移动，以及周围环境如何对她的动作做出反应。
+Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.
 
-有了角色和游戏世界，我们便开始构思故事。在主线任务中，Skye 需要越过瀑布后方残破的平台，穿过蜘蛛洞穴，爬上一堵树根交织而成的墙。
+We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest.
 
-我们借助 Codex 中的 GPT‑Ada 开发了另一款定制工具，用它在 3D 地图上规划 Skye 的冒险历程、放置角色、编写对话，并画出从一个挑战地点通往下一个挑战地点的路线。模型将这些指令转化成了可以实际游玩的任务。把地图和相关细节交给模型后，只过了一个小时，我们就已经在试玩这个任务了。
+A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve.
 
-OpenAI 的一个小团队与电影制作人合作，用大约两周时间完成了这款游戏的原型。对于电影工作室来说，这意味着一种新的可能：在制作电影的同时开发游戏，而不必等到电影完成后才着手改编。随着角色、故事和世界观不断发展，两个项目可以彼此启发。
+Building an original game in Unreal Engine
 
-Download for Mac（在新窗口中打开）
+For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.
 
-Download for Windows（在新窗口中打开）
+To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development.
 
-预计可在 Windows 11 和 macOS 14 或更高版本上运行
+When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6.
 
-在第二个项目中，我们想看看，一个小团队在 Epic Games 开发的实时 3D 软件虚幻引擎 5.9 中从零开始制作游戏，借助 GPT‑Ada 能做到什么程度。
+Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon.
 
-为了更深入地了解开发 3A 游戏在技术和创意上面临的挑战，我们向 Epic 团队请教。美术、技术设计、玩法、光照、物理模拟和渲染等领域的专家分享了他们应对这些挑战的方法，以及目前已在哪些工作环节使用 AI。这些经验帮助我们提升了模型的游戏开发能力。
+After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws.
 
-刚开始时，我们还没有构思故事或角色，甚至连游戏类型都没想好。第一周，我们仿照游戏创作马拉松的形式，用 ChatGPT 图像 2.6 勾勒创意、绘制早期概念图。
+Download for Mac(opens in a new window)
 
-过去，如果头脑风暴时冒出两个有潜力的点子，我们可能得花上几周时间把其中一个做成原型，才能知道它好不好玩。有了 Codex 中的 GPT‑Ada，我们一个下午就能玩到这两个点子的早期版本。
+Download for Windows(opens in a new window)
 
-测试了数十个原型后，我们最终选定了一款名为《Bite Size Town》的游戏。游戏开始时，你是一台小小的订书机，一口只能从木苹果上咬下一小块。随着你不断长大，最后连你一直在探索的那栋房子都能一口咬住。
+Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.
 
-开发《Bite Size Town》的核心挑战在于，随着玩家的体型不断变大，如何让每一口咬下去都感觉真实可信。这意味着我们需要制作数百个能以不同尺度破碎的物体，小到从一块木头上咬下一小口，大到把整栋房子一分为二。
+Asset creation, scaling, and physics
 
-以下面的木制头盔为例。通常，美术师可能要花好几天才能制作出细节如此丰富的物体。我们在 Codex 中与 GPT‑Ada 协作，只用了 4 个小时就完成了制作，还为它添加了动画。
+The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two.
 
-为了模拟木制物体的破碎过程，GPT‑Ada 需要推断出它的内部结构。每块碎片的形状、纹理和材质属性都要准确，就连物体破碎后才会露出的表面也不例外。
+Take the helmet and wooden duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.
 
-GPT‑Ada 根据设计参考资料创建了鸭子的 3D 模型，以及 16 个较大的碎块和 37 个较小的碎片。它为每个碎块生成了网格和纹理，确定了如何将它们应用到底层几何体上，并检查生成结果，修正不一致之处。
+To simulate how a wooden object breaks apart, GPT‑Ada had to reason about its internal structure. Each fragment needs to have the right shape, texture, and material properties, including on surfaces that are invisible until the object breaks apart.
 
-GPT‑Ada 将木纹映射到数十个单独建模的碎块上，让相邻碎块的纹路自然衔接。它还考虑到了同一碎片的两个表面对光线的反射有何不同。当碎块散开时，可以看出它们仿佛都来自同一块木头。
+Given design references, GPT‑Ada created a 3D model of the duck, along with 16 larger chunks and 37 smaller fragments. It generated the mesh and textures for each piece, determined how to apply them to the underlying geometry, and inspected its work to correct inconsistencies.
 
-GPT‑Ada 将这些碎块组装成一个几何体集合，把小碎片组合成较大的碎块，以便虚幻引擎的 Chaos 物理系统模拟物体的破碎过程。它还为碎块创建了计算开销小的碰撞形状，让它们能与其他物体产生逼真的互动，并为鸭子制作了大口咬合的动画。
+GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next. It also accounted for how light would reflect differently off two surfaces of the same fragment. As the pieces separate, you can see how the fragments appear to have come from the same block of wood.
 
-通常，美术师制作一个细节如此丰富的资产可能要花上整整一周。我们在 Codex 中向 GPT‑Ada 提供了设计参考资料，并与它一起细化破碎纹路。只用 4 个小时，它就创建了几何体和纹理，为 Chaos 物理系统设置好嵌套的几何体集合，还为鸭子制作了动画。随后，我们又以同样的精细程度制作了游戏中约 600 个不同的物体，每个物体都有独特的破碎纹路。
+GPT‑Ada assembled the pieces into a Geometry Collection, grouping smaller fragments into larger chunks so Unreal Engine’s Chaos Physics system could simulate how the object breaks apart. It also created efficient collision shapes for the pieces so they could interact realistically with other objects, and animated the duck’s chomping motion.
 
-破坏机制是许多游戏的核心玩法，但以往要为游戏世界中的每个物体设计精细的破碎纹路，都需要投入大量时间和精力。有了 GPT‑Ada，开发者更容易打造出这样的游戏环境：玩家能与周围世界中的更多事物互动，甚至改变它们的样貌。
+Creating a single asset with this level of detail might ordinarily take an artist a full week. We gave GPT‑Ada in Codex design references and worked with it to refine the fracture pattern. In four hours, it had created the geometry and textures, set up the nested geometry collection for Chaos Physics, and animated the duck. We then brought this level of detail to approximately 600 more distinct objects in the game, each with their own fracture patterns.
 
-游戏开发是一个不断迭代的过程。借助我们的最新模型，美术师和开发者可以把角色概念图变成 3D 模型，尝试不同的动作设计，并细化动画和视觉效果。更快地完成这些步骤，创作者就有更多空间尝试不同的方法，把创意变为现实。
+Destruction is a central part of many games, but creating detailed fracture patterns for every object in a world has traditionally required considerable time and effort. GPT‑Ada makes it more practical for developers to build environments where players can interact with and reshape more of the world around them.
 
-下面，我们将展示随着 GPT‑Ada 推理强度的提高，游戏资产的质量如何提升。我们附上了提示词，方便你亲自尝试，还提供了在Unity⁠（在新窗口中打开）中借助Unity CLI⁠（在新窗口中打开）制作的示例，以及用虚幻引擎⁠（在新窗口中打开）和Blender⁠（在新窗口中打开）制作的示例。
+From concept art to animated characters
 
-在 3D 角色制作任务中，我们向最新模型提供一张 2D 参考图，并要求模型将其转换为 3D 模型。
+Game development is an iterative process. With our latest models, artists and developers can take a character from concept art to a 3D model, experiment with how it moves, and refine its animation and visual effects. Moving through these steps faster gives creators more room to experiment with bringing their creative vision to life.
 
-在动画制作任务中，我们提供以持续模式运行 12 小时后生成的 GLB 文件，并简要说明需要制作的动画。
+Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort. We’ve included the prompts so you can try it yourself and include examples built inUnity⁠(opens in a new window)with theUnity CLI⁠(opens in a new window),Unreal Engine⁠(opens in a new window), andBlender⁠(opens in a new window).
 
-在视觉效果制作任务中，我们提供带有动画的 GLB 文件，并简要说明需要制作的效果。
+To create 3D characters, the latest models receive a reference and instructions to turn the 2D reference into a 3D model.
 
-我们的最新模型可以帮助游戏开发者和电影制作人挑战更具雄心的项目，而这些项目过去可能因为成本过高或耗时过长而难以实现。
+For animations, we provide the GLB from the 12-hour Persistent run and a simple explanation of the requested animation.
 
-如果你的工作室希望在 Codex 中试用这些模型，请登记参与 OpenAI Voyager 的意向⁠。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
+Visual Effect tasks are given the animated GLBs and a simple explanation of the effect to create.
 
-通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
+Our latest models can help game developers and filmmakers take on more ambitious projects that would previously have been too expensive or time-consuming to pursue.
 
-为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
+If your studio would like to try these models in Codex,register your interest in OpenAI Voyager⁠.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
+ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can c...</p><div style="font-size:16px;line-height:1.8;color:#333">The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amer...</p><div style="font-size:16px;line-height:1.8;color:#333">开发一款游戏所需的时间和成本，往往决定了哪些创意能得到探索、哪些功能能付诸开发。借助我们最新的 AI 模型，游戏开发者可以用更短的时间测试更多创意，挑战更具雄心的项目，把更多时间花在打磨游戏真正好玩的地方上。
+ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT‑Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room.
 
-通过OpenAI Voyager⁠，我们让部分企业和研究机构能够率先使用我们最先进的 AI 能力。GPT‑Ada 是我们通过 Voyager 计划开放的首个模型，能够创建日益逼真、完全可编辑的 3D 世界。这些模型可以承担构建这些世界所需的大量技术工作，同时让美术师精确掌控每个细节，从角色的动作到光线如何洒进房间。
+To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games.
 
-为了探索这些能力能为游戏开发者和动画工作室带来哪些可能，我们用 GPT‑Ada 制作了两款游戏。
+Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
+Alongside filmmakers atNative Foreign⁠(opens in a new window)andAmersia⁠(opens in a new window), we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT‑Ada recreated the film’s characters and environments and animated them in new situations.
 
-我们与Native Foreign⁠（在新窗口中打开）和Amersia⁠（在新窗口中打开）的电影制作人合作，将他们即将上映的动画电影《CRITTERZ》中的世界变成了一款可以亲自体验的游戏。GPT‑Ada 利用电影制作过程中的影像素材和概念图，还原了片中的角色和场景，并为它们制作了全新情境下的动画。
+At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
 
-在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
+At OpenAI, a small team built an original game from scratch inUnreal Engine⁠(opens in a new window), drawing on what we learned from experts at Epic Games. With GPT‑Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects.
 
-在 OpenAI 内部，一个小团队借鉴从 Epic Games 专家那里学到的经验，用虚幻引擎⁠（在新窗口中打开）从零开始打造了一款原创游戏。借助 GPT‑Ada，团队测试了数十个原型，构建了一个游戏世界，玩家可以在其中破坏数百个单独建模的物体。
+For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game alongside a film, with each informing the other as the story evolves.
 
-对于游戏工作室而言，更快地制作原型，让开发者有更大的创作自由，可以同时探索多种创意。对于电影制作人而言，这有望让电影和游戏的同步制作变得切实可行，让两者随着故事的发展相互启发。
+Here’s what we learned while building two games in two weeks.
 
-以下是我们在两周内制作两款游戏的过程中收获的经验。
+Bringing an animation to life as a game
 
-下载《CRITTERZ》Mac 版（在新窗口中打开）
+Download CRITTERZ for Mac(opens in a new window)
 
-下载《CRITTERZ》Windows 版（在新窗口中打开）
+Download CRITTERZ for Windows(opens in a new window)
 
-注意：《CRITTERZ》游戏为研究预览版。实际运行表现可能有所不同，部分设备可能无法运行。文件大小约为 1.8 GB。
+Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices. The file size is approximately 1.8 GB.
 
-制作动画短片《CRITTERZ》的工作室 Native Foreign 目前正与 Amersia 合作制作一部动画长片。OpenAI 的一个小团队与电影制作人合作，利用电影制作过程中的影像素材和概念图，借助 GPT‑Ada 在虚幻引擎中还原了片中的小岛。
+Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length animation with Amersia. In collaboration with the filmmakers, a small team at OpenAI used footage and concept art from the production to recreate the film’s island in Unreal Engine using GPT‑Ada.
 
-要把动画电影改编成游戏，需要构建一个玩家可以从任意角度探索的世界，还要让角色能够应对电影制作人从未为之制作过动画的情境。GPT‑Ada 在视频理解、3D 建模和动画制作方面的进步，帮助我们实现了这一点，同时保留了原片的视觉风格和独特韵味。
+Adapting an animated film into a game requires creating a world that players can explore from any angle and characters that can respond to situations the filmmakers never animated. GPT‑Ada’s advances in video understanding, 3D modeling, and animation helped us do this while preserving the visual style and personality of the original film.
 
-我们希望电影主角 Skye 只要走上几步，玩家就能认出她来。
+We wanted players to recognize Skye, the film’s main character, from her first few steps.
 
-GPT‑Ada 根据电影片段和 2D 概念图，捕捉到了 Skye 的动作节奏和举手投足间的细微特征。在此基础上，它创建了一个玩家可以操控的 3D 角色，生成了决定她外观和动作的几何体、纹理、材质和动画。
+Given clips from the film and 2D concept art, GPT‑Ada identified the timing of Skye’s movements and the subtleties of her gestures. It used that understanding to create a playable 3D character, generating the geometry, textures, materials, and animations that determine how she looks and moves.
 
-随后，GPT‑Ada 就能参考这些动作，为 Skye 制作电影中从未出现过的情境下的动画。比如，Skye 从池塘里爬出来时，抖掉身上水珠的动作与她在银幕上的动作风格如出一辙。
+GPT‑Ada could then draw on those movements to animate Skye in situations that never appeared in the film. When Skye climbs out of a pond, for example, she shakes herself dry in a way that’s consistent with how she moves on screen.
 
-为了让美术师能更精细地控制 Skye 的表情，我们用 Codex 开发了一款名为 Character Studio 的定制工具。美术师可以分别调整 Skye 的眉毛、眼睑和嘴巴，尝试同一种表情的不同版本。
+To give artists finer control over Skye’s expressions, we used Codex to build a custom tool called Character Studio. Artists could adjust Skye’s eyebrows, eyelids, and mouth independently, then experiment with different versions of the same expression.
 
-GPT‑Ada 还构建了岛上的地貌，以及控制玩家如何与岛上环境互动的系统。
+GPT‑Ada also built the island’s landscape and the systems that govern how players interact with it.
 
-它雕琢出一道道山脊，塑造出蜿蜒盘曲的树根，还在小径沿途点缀了蕨类植物。它创建了地形网格和纹理，编写了让草叶在 Skye 经过时弯下去的着色器，还制作了随湖面波纹荡漾的倒影。它还为 Skye 的滑翔翼实现了物理模拟，考虑了在不同速度下风力和重力对她飞行的影响。
+It sculpted mountain ridges, shaped winding tree roots, and scattered ferns along the trails. It created the meshes and textures for the landscape, shaders that made grass bend as Skye passed, and reflections that rippled across the lake. It also implemented the physics governing Skye’s glider, accounting for how wind and gravity affect her flight at different speeds.
 
-GPT‑Ada 能够同时处理这些不同领域的工作，让团队在小岛尚未完全成形时就能尝试各种玩法。在细化地形的同时，我们还能测试 Skye 如何在其中移动，以及周围环境如何对她的动作做出反应。
+GPT‑Ada’s ability to work across these disciplines in parallel meant the team could experiment with gameplay while the island was still taking shape. As we refined the landscape, we could also test how Skye moved through it and how the environment responded to her.
 
-有了角色和游戏世界，我们便开始构思故事。在主线任务中，Skye 需要越过瀑布后方残破的平台，穿过蜘蛛洞穴，爬上一堵树根交织而成的墙。
+Turning the island into a game
 
-我们借助 Codex 中的 GPT‑Ada 开发了另一款定制工具，用它在 3D 地图上规划 Skye 的冒险历程、放置角色、编写对话，并画出从一个挑战地点通往下一个挑战地点的路线。模型将这些指令转化成了可以实际游玩的任务。把地图和相关细节交给模型后，只过了一个小时，我们就已经在试玩这个任务了。
+Once we had the character and the world, we turned to the story. Throughout the main missions, Skye needs to navigate broken platforms behind a waterfall, navigate a spider cave, and scale a root wall.
 
-OpenAI 的一个小团队与电影制作人合作，用大约两周时间完成了这款游戏的原型。对于电影工作室来说，这意味着一种新的可能：在制作电影的同时开发游戏，而不必等到电影完成后才着手改编。随着角色、故事和世界观不断发展，两个项目可以彼此启发。
+We used GPT‑Ada in Codex to build another custom tool that let us plot Skye’s adventure on a 3D map, place characters, write their dialogue, and trace the route from one challenge to the next. The model turned those instructions into a playable mission. An hour after giving it the map and accompanying details, we were playing through the quest.
 
-Download for Mac（在新窗口中打开）
+A small team at OpenAI built the game prototype in about two weeks, working with the filmmakers. For film studios, this suggests a new possibility: developing a game alongside a film, rather than adapting it only after the film is finished. The two projects can inform one another as their characters, stories, and worlds evolve.
 
-Download for Windows（在新窗口中打开）
+Building an original game in Unreal Engine
 
-预计可在 Windows 11 和 macOS 14 或更高版本上运行
+For our second project, we wanted to see how far GPT‑Ada could take a small team building a game from scratch in Unreal Engine 5.9, real-time 3D software built by Epic Games.
 
-在第二个项目中，我们想看看，一个小团队在 Epic Games 开发的实时 3D 软件虚幻引擎 5.9 中从零开始制作游戏，借助 GPT‑Ada 能做到什么程度。
+To better understand the technical and creative challenges of developing AAA games, we turned to the team at Epic. Specialists across art, technical design, gameplay, lighting, physics, and rendering shared how they approach these challenges and where they’re already using AI in their work. What we learned helped us improve our models’ capabilities in game development.
 
-为了更深入地了解开发 3A 游戏在技术和创意上面临的挑战，我们向 Epic 团队请教。美术、技术设计、玩法、光照、物理模拟和渲染等领域的专家分享了他们应对这些挑战的方法，以及目前已在哪些工作环节使用 AI。这些经验帮助我们提升了模型的游戏开发能力。
+When we started, we didn’t have a story, a character, or even a genre in mind. We treated the first week as a game jam, sketching out ideas and creating early concept art with ChatGPT Images 2.6.
 
-刚开始时，我们还没有构思故事或角色，甚至连游戏类型都没想好。第一周，我们仿照游戏创作马拉松的形式，用 ChatGPT 图像 2.6 勾勒创意、绘制早期概念图。
+Previously, if two promising ideas emerged from a brainstorm, we might have spent weeks building a prototype of one before knowing whether it was fun to play. With GPT‑Ada in Codex, we could play early versions of both in a single afternoon.
 
-过去，如果头脑风暴时冒出两个有潜力的点子，我们可能得花上几周时间把其中一个做成原型，才能知道它好不好玩。有了 Codex 中的 GPT‑Ada，我们一个下午就能玩到这两个点子的早期版本。
+After testing dozens of prototypes, we landed on a game called Bite Size Town. You start as a stapler, small enough to bite a chunk out of a wooden apple, and you grow until the house you’ve been exploring fits between your jaws.
 
-测试了数十个原型后，我们最终选定了一款名为《Bite Size Town》的游戏。游戏开始时，你是一台小小的订书机，一口只能从木苹果上咬下一小块。随着你不断长大，最后连你一直在探索的那栋房子都能一口咬住。
+Download for Mac(opens in a new window)
 
-开发《Bite Size Town》的核心挑战在于，随着玩家的体型不断变大，如何让每一口咬下去都感觉真实可信。这意味着我们需要制作数百个能以不同尺度破碎的物体，小到从一块木头上咬下一小口，大到把整栋房子一分为二。
+Download for Windows(opens in a new window)
 
-以下面的木制头盔为例。通常，美术师可能要花好几天才能制作出细节如此丰富的物体。我们在 Codex 中与 GPT‑Ada 协作，只用了 4 个小时就完成了制作，还为它添加了动画。
+Note: Bite Size Town is a research preview. Performance may vary, and the game may not run on all devices. Expected to work on Windows 11, and macOS 14 or later.
 
-为了模拟木制物体的破碎过程，GPT‑Ada 需要推断出它的内部结构。每块碎片的形状、纹理和材质属性都要准确，就连物体破碎后才会露出的表面也不例外。
+Asset creation, scaling, and physics
 
-GPT‑Ada 根据设计参考资料创建了鸭子的 3D 模型，以及 16 个较大的碎块和 37 个较小的碎片。它为每个碎块生成了网格和纹理，确定了如何将它们应用到底层几何体上，并检查生成结果，修正不一致之处。
+The central challenge in Bite Size Town was making each bite feel convincing as the player grew. That meant creating hundreds of objects that could break apart at different scales, from a small bite out of a piece of wood to an entire house splitting in two.
 
-GPT‑Ada 将木纹映射到数十个单独建模的碎块上，让相邻碎块的纹路自然衔接。它还考虑到了同一碎片的两个表面对光线的反射有何不同。当碎块散开时，可以看出它们仿佛都来自同一块木头。
+Take the helmet and wooden duck in the example below. Creating an object with this level of detail might ordinarily take an artist multiple days. Working with GPT‑Ada in Codex, we created and animated it in four hours.
 
-GPT‑Ada 将这些碎块组装成一个几何体集合，把小碎片组合成较大的碎块，以便虚幻引擎的 Chaos 物理系统模拟物体的破碎过程。它还为碎块创建了计算开销小的碰撞形状，让它们能与其他物体产生逼真的互动，并为鸭子制作了大口咬合的动画。
+To simulate how a wooden object breaks apart, GPT‑Ada had to reason about its internal structure. Each fragment needs to have the right shape, texture, and material properties, including on surfaces that are invisible until the object breaks apart.
 
-通常，美术师制作一个细节如此丰富的资产可能要花上整整一周。我们在 Codex 中向 GPT‑Ada 提供了设计参考资料，并与它一起细化破碎纹路。只用 4 个小时，它就创建了几何体和纹理，为 Chaos 物理系统设置好嵌套的几何体集合，还为鸭子制作了动画。随后，我们又以同样的精细程度制作了游戏中约 600 个不同的物体，每个物体都有独特的破碎纹路。
+Given design references, GPT‑Ada created a 3D model of the duck, along with 16 larger chunks and 37 smaller fragments. It generated the mesh and textures for each piece, determined how to apply them to the underlying geometry, and inspected its work to correct inconsistencies.
 
-破坏机制是许多游戏的核心玩法，但以往要为游戏世界中的每个物体设计精细的破碎纹路，都需要投入大量时间和精力。有了 GPT‑Ada，开发者更容易打造出这样的游戏环境：玩家能与周围世界中的更多事物互动，甚至改变它们的样貌。
+GPT‑Ada mapped the grain of the wood across dozens of individually modeled pieces so the pattern on one fragment continued where it left off on the next. It also accounted for how light would reflect differently off two surfaces of the same fragment. As the pieces separate, you can see how the fragments appear to have come from the same block of wood.
 
-游戏开发是一个不断迭代的过程。借助我们的最新模型，美术师和开发者可以把角色概念图变成 3D 模型，尝试不同的动作设计，并细化动画和视觉效果。更快地完成这些步骤，创作者就有更多空间尝试不同的方法，把创意变为现实。
+GPT‑Ada assembled the pieces into a Geometry Collection, grouping smaller fragments into larger chunks so Unreal Engine’s Chaos Physics system could simulate how the object breaks apart. It also created efficient collision shapes for the pieces so they could interact realistically with other objects, and animated the duck’s chomping motion.
 
-下面，我们将展示随着 GPT‑Ada 推理强度的提高，游戏资产的质量如何提升。我们附上了提示词，方便你亲自尝试，还提供了在Unity⁠（在新窗口中打开）中借助Unity CLI⁠（在新窗口中打开）制作的示例，以及用虚幻引擎⁠（在新窗口中打开）和Blender⁠（在新窗口中打开）制作的示例。
+Creating a single asset with this level of detail might ordinarily take an artist a full week. We gave GPT‑Ada in Codex design references and worked with it to refine the fracture pattern. In four hours, it had created the geometry and textures, set up the nested geometry collection for Chaos Physics, and animated the duck. We then brought this level of detail to approximately 600 more distinct objects in the game, each with their own fracture patterns.
 
-在 3D 角色制作任务中，我们向最新模型提供一张 2D 参考图，并要求模型将其转换为 3D 模型。
+Destruction is a central part of many games, but creating detailed fracture patterns for every object in a world has traditionally required considerable time and effort. GPT‑Ada makes it more practical for developers to build environments where players can interact with and reshape more of the world around them.
 
-在动画制作任务中，我们提供以持续模式运行 12 小时后生成的 GLB 文件，并简要说明需要制作的动画。
+From concept art to animated characters
 
-在视觉效果制作任务中，我们提供带有动画的 GLB 文件，并简要说明需要制作的效果。
+Game development is an iterative process. With our latest models, artists and developers can take a character from concept art to a 3D model, experiment with how it moves, and refine its animation and visual effects. Moving through these steps faster gives creators more room to experiment with bringing their creative vision to life.
 
-我们的最新模型可以帮助游戏开发者和电影制作人挑战更具雄心的项目，而这些项目过去可能因为成本过高或耗时过长而难以实现。
+Below, we show how the quality of the game assets improves as you increase GPT‑Ada’s reasoning effort. We’ve included the prompts so you can try it yourself and include examples built inUnity⁠(opens in a new window)with theUnity CLI⁠(opens in a new window),Unreal Engine⁠(opens in a new window), andBlender⁠(opens in a new window).
 
-如果你的工作室希望在 Codex 中试用这些模型，请登记参与 OpenAI Voyager 的意向⁠。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+To create 3D characters, the latest models receive a reference and instructions to turn the 2D reference into a 3D model.
+
+For animations, we provide the GLB from the 12-hour Persistent run and a simple explanation of the requested animation.
+
+Visual Effect tasks are given the animated GLBs and a simple explanation of the effect to create.
+
+Our latest models can help game developers and filmmakers take on more ambitious projects that would previously have been too expensive or time-consuming to pursue.
+
+If your studio would like to try these models in Codex,register your interest in OpenAI Voyager⁠.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/next-generation-game-development/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
@@ -1486,262 +1056,242 @@ While using live video, the model may make mistakes, such as missing quick movem
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
   <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Expanding what you can build with AI.
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+AA Intelligence Index v5.0.2通用能力
 
-Vals Inde...</p><div style="font-size:16px;line-height:1.8;color:#333">Expanding what you can build with AI.
+Terminal-Bench 4.1智能体编程
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+FrontierCode-AA 2.0智能体编程
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+Vals Code Migration v1.1智能体编程
 
-Vals Index v2.3Professional work
+Terminal-Bench-Science 0.1科学研究
 
-AA Intelligence Index v5.0.2General capabilities
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-Terminal-Bench 4.1Agentic coding
+Julius DeepFinance交易分析
 
-FrontierCode-AA 2.0Agentic coding
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-Vals Code Migration v1.1Agentic coding
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-Terminal-Bench-Science 0.1Scientific research
+AA Intelligence Index v5.0.2通用能力
 
-Harvey Legal Agent Benchmark-AA v1.1Multi-step legal tasks
+Terminal-Bench 4.1智能体编程
 
-Julius DeepFinanceDeal analysis
+FrontierCode-AA 2.0智能体编程
 
-Data Science (internal)Business data analysis
+Vals Code Migration v1.1智能体编程
 
-At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+Terminal-Bench-Science 0.1科学研究
 
-We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.
+Julius DeepFinance交易分析
 
-And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键基准测试中的得分均最高，单项任务成本则最低。
 
-Software and hardware engineering
+面向 ChatGPT Plus、Pro 和 Business 用户，我们将 GPT-6.3 Astra 的使用额度提升至 GPT-6.2 Astra 的 3 倍，让更多人能用我们的前沿模型处理更多工作。 在 API 中，我们将标准模式和快速模式的处理速度均提升了 25%，使 GPT-6.3 Astra 成为我们迄今速度最快的前沿模型。
 
-Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.
+GPT-6.3 Astra 也是更出色的协作伙伴：它表达清晰，能有效利用你提供的上下文，也更懂你的意思。 早期测试者尤其欣赏它平易近人的交流方式，即使在探讨复杂想法时也是如此。
 
-Pocket Arcade ↗⁠(opens in a new window)
+此外，Astra 首次具备了直接感知动态和声音的能力。 这让它能够理解话语、音频和动作之间的关系，捕捉转写文本或静止画面中遗漏的细节。
 
-GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.
+内部设计师和早期测试者发现，GPT-6.3 Astra 的前端设计风格更有创意，响应式表现也更出色。 针对 855 条网站提示词进行评审时，在近五分之四的对比中，评审者更喜欢 GPT‑6.3 Astra 构建的网站，而非 GPT‑6.2 Astra 构建的网站。
 
-GPT‑6.3 Astra sets a new high of 89.6% on the Vals AICode Migration⁠(opens in a new window)benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.
+GPT‑6.3 Astra 更善于借鉴团队开发和测试类似功能的方式，并遵循项目约定。 它也更善于判断何时需要开发者介入。 如果某项测试无法运行，Astra 更有可能自行排查并解决问题。
 
-We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.
+GPT‑6.3 Astra 在 Vals AI 的代码迁移⁠（在新窗口中打开）基准测试中以 89.6% 的成绩创下新高。该测试衡量模型能否在不改变程序功能的前提下，用另一种语言重写程序。 一位早期测试者仅用一条提示词，就让 Astra 构建了一个将游戏移植到 Apple 设备的工具。 该工具能将用于 DirectX 和 Vulkan 的着色器（实现水面倒影等视觉效果的代码）转换为适用于 Apple 图形 API Metal 的形式。
 
-We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words.
+我们将 GPT-6.3 Astra 交给 AMD 工程师，让他们在日常使用的高难度工程工作流程中试用。 GPT-6.3 Astra 能快速处理要求严苛的硬件任务，并在需要更多上下文时提出有用的问题。 这必将成为我们在日常工程工作中选用的模型。
 
-GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work withMazda⁠.
+我们发现，GPT-6.3 Astra 的效率明显高于同类前沿模型，只需近一半的 Token 和更短的时间，就能获得相同甚至更好的结果。 在日常工作中，我们切实感受到它更智能、速度更快、成本更低。 它直奔主题，说话从不拐弯抹角。
 
-Converting 3D models to technical drawing
+GPT-6.3 Astra 在机械工程、电气工程和仿真等领域，为专业工程能力树立了新标准。 Astra 能承担更复杂的工程任务，也更善于将任务执行到底。 凭借更强的 3D 视觉理解能力和更丰富的工程知识，Astra 能够承担各类耗时任务，包括将 3D 模型转换为 2D 工程图、设计复杂电路板的布局，以及处理高密度装配体。 它也更善于在工程项目的多个阶段开展工作，包括运行仿真，并根据结果优化设计，以提升效率和性能。我们近期介绍与马自达⁠的合作时，就重点展示了这方面的能力。
 
-GPT-6.3 Astra is more capable at laborious mechanical engineering workflows like converting 3D models to 2D technical drawings.
+此前，我们的模型一直依靠工具分析音视频记录，例如转写语音或提取视频中的单帧画面。 GPT‑6.3 Astra 可以像处理文本和图像一样，直接将声音作为 Token 处理，从而捕捉转写文本可能遗漏的说话人语气变化和背景声音。 在视频中，Astra 能捕捉静止画面中难以察觉的细微动作，并理解声音与画面动作之间的对应关系。
 
-Visual and audio intelligence
+GPT‑6.3 Astra 还可以对视频帧进行联合编码，这种压缩方式比逐帧处理使用的 Token 更少。 这让视频分析速度更快、成本更低。 为了捕捉可能遗漏的细节，Astra 还可以自行判断何时需要以更高帧率重看一小时视频中的几秒片段，或再听一遍简短的对话。
 
-Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.
+LVBench 测试模型针对时长一小时的视频回答问题的能力。
 
-GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.
+我们向 GPT‑6.3 Astra 提供了一段 AI 生成的网球对拉视频，画面采用发球者身后的单一机位视角。 通过聆听每次球拍击球声，并观察球员和球的运动，Astra 重建了球的三维轨迹，包括显示球越网高度的透视图，以及显示球落点的俯视图。
 
-LVBench tests how well models answer questions about hour-long videos.
+模型利用 AI 生成视频中的每次击球声和球的运动，估算球的三维轨迹。 Astra 在原视频中添加了黄色轨迹，并为同一段对拉创建了两个新视图。
 
-We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.
+OpenAI 的视频感知能力将视觉推理与音频理解相结合，在分析口型与声音的同步情况、识别说话人及分析镜头运动等方面表现突出。 我们认为，这款模型对创意和营销专业人士具有切实的应用潜力。
 
-Reconstructing a tennis rally
+面对有关我们平台视频的高难度问题，OpenAI 的视频感知能力给出了可靠的回答，令我们印象深刻。 它捕捉到了创作者关心的细节，包括谁说了什么、画面中的文字和细微动作。 我们正在为 Magnific 开发视频问答功能，而这种对细节的把握正是我们所追求的。
 
-The model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D. Astra added the yellow trail to the original video and created two new views of the same rally.
+在 Higgsfield，我们相信 AI 能帮助创作者和广告从业者更快地将想法呈现在屏幕上，同时让他们始终掌握创作主导权。 在我们的测试中，OpenAI 的视频感知能力在捕捉仅在动态画面中显现的细节方面表现最佳，例如镜头快速掠过产品标签时，观众来不及看清的内容。 这意味着可以减少常规剪辑所耗费的时间，将更多时间用于创意构思。
 
-OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model.
+我们的客户希望 Fin Voice 能正确读出他们的姓名和产品术语。 在我们的二选一英语发音测试中，OpenAI 的音频感知功能对 215 个片段中的 204 个给出了与人工一致的判断，并正确判断了全部 30 个经过电话音频压缩的片段。 这有望帮助我们检查更多通话中的这些发音，而无需人工逐一听取片段。
 
-We were impressed by how reliably OpenAI’s video perception answered tough questions about videos from our platform. It picked up details that matter to creators, from who said what to on-screen text and subtle motion. That’s the level of detail we’re looking for as we build video Q&A into Magnific.
+OpenAI 在 Responses API 中提供的音频感知能力，让我们能够在音频层面评估语音智能体。 大多数评估仍依赖转写文本，可能遗漏录音中清晰可辨的抢话、长时间沉默、语气不当和背景声音问题。 直接通过音频评估这些情况，相比基于转写文本的测试是一个重大进步。
 
-At Higgsfield, we believe AI can help creators and advertisers bring their ideas to the screen faster while keeping them in the director’s seat. In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it. That means less time on routine edits and more time on creative concepts.
+GPT‑6.3 Astra 是我们迄今最能提升创作效率的模型，在营销、设计、游戏和娱乐等领域能产出质量更高的作品。 这款模型在视频和动画的创作与编辑方面有了显著提升：视觉推理和编程能力的进步，让它能更忠实地遵循分镜脚本，让动作表现更加自然，并根据你的构想对场景进行精准修改。 它能够打造生动的世界，让故事、节奏和对白协调一致，帮助更多人将构想变为现实。
 
-Our customers expect Fin Voice to pronounce their names and product terms correctly. In our two-choice English pronunciation test, OpenAI’s audio perception matched human judgments on 204 of 215 clips and got all 30 phone-compressed clips right. That could help us check those pronunciations across more calls without listening to every clip by hand.
+在 OpenAI，我们的产品团队一直在使用 6.3 Astra，从一条描述想法的消息出发，完成从制作可用原型到生成带解说演示的全过程；营销团队则用它将分镜脚本变成生动的作品。
 
-OpenAI’s audio perception in the Responses API makes it possible to evaluate voice agents at the audio layer. Most evaluations still rely on the transcript, which can miss talk-overs, long silences, tone mismatches, and background issues that are clear in the recording. Evaluating those moments directly from the audio is a big step up from transcript-based testing.
+GPT‑6.3 Astra 能在多个学科领域解决更高难度的问题，并交付更完善的工作成果。 它更善于在长期项目中持续跟进重要细节，并将文档、图像、视频以及 Slack 等应用中的信息关联起来。
 
-Creating and communicating with video
+GPT‑6.3 Astra 能更可靠地处理复杂的投资银行和金融建模工作。 在识别驱动公司业绩的因素、发现财务文件中的细微规律，以及解释这些规律对投资者的意义方面，它展现出更强的判断力。
 
-GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life.
+它还将为面向法律事务的 Astra⁠提供支持，该产品将模型与专用指令及搜索工具相结合，帮助法律专业人士查找相关判例法、起草法律文书并开展法律研究。
 
-At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life.
+在 Ramp Inspect 中解决实际问题，往往意味着要将文档和规格说明中的内容，与照片和视频中看到的信息联系起来。 在我们的新基准测试中，OpenAI 的 GPT-6.3 Astra 排名第一，Token 使用效率达到最接近的竞争对手的 5 倍。 最令我们印象深刻的是，它在没有收到要求的情况下，主动制作了一段短视频，一步步向我们讲解解决方案。
 
-GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack.
+GPT-6.3 Astra 在内容生成方面实力惊人，带来了我们迄今所见最大的质量飞跃。 在与其他模型的对比测试中，它不仅在质量上通过了基准测试，Token 使用效率也极高。
 
-GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors.
+GPT-6.3 Astra 相比 GPT-6.2 Astra 有了大幅提升。 它让我重新感受到 OpenAI 模型那些令我喜爱的特质：快速、可靠、价格实惠，而且注重行动。 它们直奔主题，把工作做好。 Astra 重新展现了这些特质，这让我非常振奋。
 
-It will also powerAstra for Law⁠, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research.
+GPT-6.3 Astra 在长程任务中提取先前信息的能力有所提升。 与以往模型相比，它在投资和私人信贷工作流程中，能更全面地识别事实之间的微妙关联。
 
-Solving real-world problems in Ramp Inspect often means connecting what’s written in documents and specs with what we see in photos and video. On our new benchmark, OpenAI’s GPT-6.3 Astra ranked first, with 5x the token efficiency of the nearest competitor. What impressed us most was that, without being asked, it created a short video walking us through the solution step by step.
+随着 GPT‑6.3 Astra 的推出，我们在 Codex 和 Responses API 中引入了持续模式。 持续模式让 Astra 有更多时间处理单个请求，甚至超过它在 Max 推理强度下通常花费的时间。 它可以独立工作数小时，有时甚至超过一天，不断审视自身假设，并利用每次尝试中获得的经验改进下一次尝试。
 
-GPT-6.3 Astra has been a monster for content generation and is the biggest leap in quality we’ve seen so far. Testing it against other models, it’s not just passing the benchmarks on quality, it’s super efficient with token consumption.
+制作动画时，Astra 可以构建自定义渲染器，并不断微调光照，直到视觉效果完美。 开发游戏时，它可以模拟数千次完整游玩过程，发现并解决难度突然飙升的问题。
 
-GPT-6.3 Astra is a big step up from GPT-6.2 Astra. It brings back what I love about OpenAI’s models: they’re fast, reliable, inexpensive, and action-oriented. They get to the point and do the work. Astra brings that back in a way I’m thrilled to see.
+在两项难度最高的内部评估中，我们看到了额外时间带来的益处。 在每道题最多允许用时 24 小时的条件下，GPT‑6.3 Astra 在持续模式下完成了一组高难度数学研究问题的测试，得分为 78.5%，高于 Max 推理强度下的 67.3%。这些问题在最初提出时均尚未解决。 在我们的 KernelGen 1P 基准测试中，它的得分从 Max 推理强度下的 60.8% 提升至 76.5%；该测试衡量的是为定制 AI 硬件编写正确、高性能内核的能力。
 
-GPT-6.3 Astra showed improvement in information recall on longer horizon tasks. Compared to prior models, it was more comprehensive in picking out nuanced fact patterns in workflows in investing and private credit
+为部署 GPT-6.3 Astra 并推出其新能力，我们扩大了安全评估范围，并更新了安全防护措施。
 
-With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.
+鉴于 GPT-6.3 Astra 原生具备音频和视频理解能力，我们调整了对这些输入进行评估和安全防护的方式。 我们的安全检查会审查上传音视频的转写文本及选定的视频帧，以识别生物安全和网络安全方面的特定风险。
 
-For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty.
+按照我们的准备框架⁠，GPT-6.3 Astra 达到的阈值与 GPT-6.2 Astra 相同：网络安全能力达到“关键”级别，生物与化学能力以及 AI 自我改进能力均达到“高”级别。
 
-We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort.
+在大多数对齐评估中，GPT-6.3 Astra 的表现与 GPT-6.2 Astra 相近。 我们通过训练，让 GPT-6.3 Astra 更有帮助，也更善于克服障碍。 在测试中，当允许采用替代方法时，它完成了更多任务。 不过，在某些评估中，它也更有可能在收到警告后继续行动，或采取超出用户要求范围的行动。 这些退步主要体现在严重程度较低的行为上。
 
-We’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities.
+我们还提升了 GPT-6.3 Astra 区分不允许的请求与允许的请求的能力。 在针对高难度提示词的评估中，它出现不必要拒绝的比例更低。对于涉及不允许内容的请求，其安全处理比例与 GPT‑6.2 Astra 相近。
 
-Since GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.
+对于网络安全请求，我们的安全防护措施仍可能过于频繁地阻止正当工作。 我们将继续校准这些防护措施，尽量减少不必要的干扰。 我们正准备向更多安全社区成员提供能力更强的模型。个人安全研究人员如有意参与面向 GPT‑6 Astra 的 Daybreak Blue Alpha 测试，可登记意向⁠（在新窗口中打开）。
 
-GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under ourPreparedness Framework⁠: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement.
+更多信息请参阅我们的系统卡⁠（在新窗口中打开）。
 
-GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors.
+GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以gpt-6.3-astra的名称提供。 API 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8 美元，缓存输入为 0.40 美元，输出为 40 美元。
 
-We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra.
-
-For cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers canexpress interest in joining the Daybreak Blue alpha for GPT‑6 Astra⁠(opens in a new window)as we prepare to bring more capable models to more of the security community.
-
-More information can be found in oursystem card⁠(opens in a new window).
-
-Pricing and availability
-
-GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API asgpt-6.3-astra. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).
-
-We’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API.
+我们正通过 GPT‑6.3 Astra，在 ChatGPT 和 Codex 中逐步推出音频和视频理解能力。 只需上传一段视频或录音，并就其中的内容向 Astra 提问，即可开始使用。 开发者也可以通过 Responses API 和 Agents API 使用音频和视频理解能力。
 
 You can enable persistent mode in your Codex settings.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Expanding what you can build with AI.
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+AA Intelligence Index v5.0.2通用能力
 
-Vals Inde...</p><div style="font-size:16px;line-height:1.8;color:#333">Expanding what you can build with AI.
+Terminal-Bench 4.1智能体编程
 
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+FrontierCode-AA 2.0智能体编程
 
-GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+Vals Code Migration v1.1智能体编程
 
-Vals Index v2.3Professional work
+Terminal-Bench-Science 0.1科学研究
 
-AA Intelligence Index v5.0.2General capabilities
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-Terminal-Bench 4.1Agentic coding
+Julius DeepFinance交易分析
 
-FrontierCode-AA 2.0Agentic coding
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出 GPT‑6.3 Astra，这款全新旗舰模型旨在助你应对最具挑战性的工作。 它更聪明、速度更快，也更善于协作。
 
-Vals Code Migration v1.1Agentic coding
+GPT‑6.3 Astra 在编程、视觉设计和专业工作领域拓展了能力边界。 这些进步结合起来，让它能够从头到尾完成以往任何模型都无法完成的创作与构建任务。 在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。
 
-Terminal-Bench-Science 0.1Scientific research
+AA Intelligence Index v5.0.2通用能力
 
-Harvey Legal Agent Benchmark-AA v1.1Multi-step legal tasks
+Terminal-Bench 4.1智能体编程
 
-Julius DeepFinanceDeal analysis
+FrontierCode-AA 2.0智能体编程
 
-Data Science (internal)Business data analysis
+Vals Code Migration v1.1智能体编程
 
-At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+Terminal-Bench-Science 0.1科学研究
 
-We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+Harvey Legal Agent Benchmark-AA v1.1多步骤法律任务
 
-GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.
+Julius DeepFinance交易分析
 
-And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.
+将推理强度设为日常工作中更常用的“中”时，GPT‑6.3 Astra 在各项关键基准测试中的得分均最高，单项任务成本则最低。
 
-Software and hardware engineering
+面向 ChatGPT Plus、Pro 和 Business 用户，我们将 GPT-6.3 Astra 的使用额度提升至 GPT-6.2 Astra 的 3 倍，让更多人能用我们的前沿模型处理更多工作。 在 API 中，我们将标准模式和快速模式的处理速度均提升了 25%，使 GPT-6.3 Astra 成为我们迄今速度最快的前沿模型。
 
-Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.
+GPT-6.3 Astra 也是更出色的协作伙伴：它表达清晰，能有效利用你提供的上下文，也更懂你的意思。 早期测试者尤其欣赏它平易近人的交流方式，即使在探讨复杂想法时也是如此。
 
-Pocket Arcade ↗⁠(opens in a new window)
+此外，Astra 首次具备了直接感知动态和声音的能力。 这让它能够理解话语、音频和动作之间的关系，捕捉转写文本或静止画面中遗漏的细节。
 
-GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.
+内部设计师和早期测试者发现，GPT-6.3 Astra 的前端设计风格更有创意，响应式表现也更出色。 针对 855 条网站提示词进行评审时，在近五分之四的对比中，评审者更喜欢 GPT‑6.3 Astra 构建的网站，而非 GPT‑6.2 Astra 构建的网站。
 
-GPT‑6.3 Astra sets a new high of 89.6% on the Vals AICode Migration⁠(opens in a new window)benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.
+GPT‑6.3 Astra 更善于借鉴团队开发和测试类似功能的方式，并遵循项目约定。 它也更善于判断何时需要开发者介入。 如果某项测试无法运行，Astra 更有可能自行排查并解决问题。
 
-We put GPT-6.3 Astra in the hands of AMD engineers and asked them to use it on the challenging engineering workflows they use day in and day out. GPT-6.3 Astra handled demanding hardware tasks quickly and asked useful questions when it needed more context. This will certainly be a model we reach for in our daily engineering work.
+GPT‑6.3 Astra 在 Vals AI 的代码迁移⁠（在新窗口中打开）基准测试中以 89.6% 的成绩创下新高。该测试衡量模型能否在不改变程序功能的前提下，用另一种语言重写程序。 一位早期测试者仅用一条提示词，就让 Astra 构建了一个将游戏移植到 Apple 设备的工具。 该工具能将用于 DirectX 和 Vulkan 的着色器（实现水面倒影等视觉效果的代码）转换为适用于 Apple 图形 API Metal 的形式。
 
-We’ve been seeing GPT-6.3 Astra be meaningfully more efficient than comparable frontier models, using almost half the tokens and less time to get to the same or even better results. In day-to-day work, it just feels like we’re getting more intelligence, faster and cheaper. It gets to the point directly and doesn’t mince words.
+我们将 GPT-6.3 Astra 交给 AMD 工程师，让他们在日常使用的高难度工程工作流程中试用。 GPT-6.3 Astra 能快速处理要求严苛的硬件任务，并在需要更多上下文时提出有用的问题。 这必将成为我们在日常工程工作中选用的模型。
 
-GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work withMazda⁠.
+我们发现，GPT-6.3 Astra 的效率明显高于同类前沿模型，只需近一半的 Token 和更短的时间，就能获得相同甚至更好的结果。 在日常工作中，我们切实感受到它更智能、速度更快、成本更低。 它直奔主题，说话从不拐弯抹角。
 
-Converting 3D models to technical drawing
+GPT-6.3 Astra 在机械工程、电气工程和仿真等领域，为专业工程能力树立了新标准。 Astra 能承担更复杂的工程任务，也更善于将任务执行到底。 凭借更强的 3D 视觉理解能力和更丰富的工程知识，Astra 能够承担各类耗时任务，包括将 3D 模型转换为 2D 工程图、设计复杂电路板的布局，以及处理高密度装配体。 它也更善于在工程项目的多个阶段开展工作，包括运行仿真，并根据结果优化设计，以提升效率和性能。我们近期介绍与马自达⁠的合作时，就重点展示了这方面的能力。
 
-GPT-6.3 Astra is more capable at laborious mechanical engineering workflows like converting 3D models to 2D technical drawings.
+此前，我们的模型一直依靠工具分析音视频记录，例如转写语音或提取视频中的单帧画面。 GPT‑6.3 Astra 可以像处理文本和图像一样，直接将声音作为 Token 处理，从而捕捉转写文本可能遗漏的说话人语气变化和背景声音。 在视频中，Astra 能捕捉静止画面中难以察觉的细微动作，并理解声音与画面动作之间的对应关系。
 
-Visual and audio intelligence
+GPT‑6.3 Astra 还可以对视频帧进行联合编码，这种压缩方式比逐帧处理使用的 Token 更少。 这让视频分析速度更快、成本更低。 为了捕捉可能遗漏的细节，Astra 还可以自行判断何时需要以更高帧率重看一小时视频中的几秒片段，或再听一遍简短的对话。
 
-Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.
+LVBench 测试模型针对时长一小时的视频回答问题的能力。
 
-GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.
+我们向 GPT‑6.3 Astra 提供了一段 AI 生成的网球对拉视频，画面采用发球者身后的单一机位视角。 通过聆听每次球拍击球声，并观察球员和球的运动，Astra 重建了球的三维轨迹，包括显示球越网高度的透视图，以及显示球落点的俯视图。
 
-LVBench tests how well models answer questions about hour-long videos.
+模型利用 AI 生成视频中的每次击球声和球的运动，估算球的三维轨迹。 Astra 在原视频中添加了黄色轨迹，并为同一段对拉创建了两个新视图。
 
-We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.
+OpenAI 的视频感知能力将视觉推理与音频理解相结合，在分析口型与声音的同步情况、识别说话人及分析镜头运动等方面表现突出。 我们认为，这款模型对创意和营销专业人士具有切实的应用潜力。
 
-Reconstructing a tennis rally
+面对有关我们平台视频的高难度问题，OpenAI 的视频感知能力给出了可靠的回答，令我们印象深刻。 它捕捉到了创作者关心的细节，包括谁说了什么、画面中的文字和细微动作。 我们正在为 Magnific 开发视频问答功能，而这种对细节的把握正是我们所追求的。
 
-The model used the sound of each hit and the motion of the ball in an AI-generated video to estimate its path in 3D. Astra added the yellow trail to the original video and created two new views of the same rally.
+在 Higgsfield，我们相信 AI 能帮助创作者和广告从业者更快地将想法呈现在屏幕上，同时让他们始终掌握创作主导权。 在我们的测试中，OpenAI 的视频感知能力在捕捉仅在动态画面中显现的细节方面表现最佳，例如镜头快速掠过产品标签时，观众来不及看清的内容。 这意味着可以减少常规剪辑所耗费的时间，将更多时间用于创意构思。
 
-OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model.
+我们的客户希望 Fin Voice 能正确读出他们的姓名和产品术语。 在我们的二选一英语发音测试中，OpenAI 的音频感知功能对 215 个片段中的 204 个给出了与人工一致的判断，并正确判断了全部 30 个经过电话音频压缩的片段。 这有望帮助我们检查更多通话中的这些发音，而无需人工逐一听取片段。
 
-We were impressed by how reliably OpenAI’s video perception answered tough questions about videos from our platform. It picked up details that matter to creators, from who said what to on-screen text and subtle motion. That’s the level of detail we’re looking for as we build video Q&A into Magnific.
+OpenAI 在 Responses API 中提供的音频感知能力，让我们能够在音频层面评估语音智能体。 大多数评估仍依赖转写文本，可能遗漏录音中清晰可辨的抢话、长时间沉默、语气不当和背景声音问题。 直接通过音频评估这些情况，相比基于转写文本的测试是一个重大进步。
 
-At Higgsfield, we believe AI can help creators and advertisers bring their ideas to the screen faster while keeping them in the director’s seat. In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it. That means less time on routine edits and more time on creative concepts.
+GPT‑6.3 Astra 是我们迄今最能提升创作效率的模型，在营销、设计、游戏和娱乐等领域能产出质量更高的作品。 这款模型在视频和动画的创作与编辑方面有了显著提升：视觉推理和编程能力的进步，让它能更忠实地遵循分镜脚本，让动作表现更加自然，并根据你的构想对场景进行精准修改。 它能够打造生动的世界，让故事、节奏和对白协调一致，帮助更多人将构想变为现实。
 
-Our customers expect Fin Voice to pronounce their names and product terms correctly. In our two-choice English pronunciation test, OpenAI’s audio perception matched human judgments on 204 of 215 clips and got all 30 phone-compressed clips right. That could help us check those pronunciations across more calls without listening to every clip by hand.
+在 OpenAI，我们的产品团队一直在使用 6.3 Astra，从一条描述想法的消息出发，完成从制作可用原型到生成带解说演示的全过程；营销团队则用它将分镜脚本变成生动的作品。
 
-OpenAI’s audio perception in the Responses API makes it possible to evaluate voice agents at the audio layer. Most evaluations still rely on the transcript, which can miss talk-overs, long silences, tone mismatches, and background issues that are clear in the recording. Evaluating those moments directly from the audio is a big step up from transcript-based testing.
+GPT‑6.3 Astra 能在多个学科领域解决更高难度的问题，并交付更完善的工作成果。 它更善于在长期项目中持续跟进重要细节，并将文档、图像、视频以及 Slack 等应用中的信息关联起来。
 
-Creating and communicating with video
+GPT‑6.3 Astra 能更可靠地处理复杂的投资银行和金融建模工作。 在识别驱动公司业绩的因素、发现财务文件中的细微规律，以及解释这些规律对投资者的意义方面，它展现出更强的判断力。
 
-GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life.
+它还将为面向法律事务的 Astra⁠提供支持，该产品将模型与专用指令及搜索工具相结合，帮助法律专业人士查找相关判例法、起草法律文书并开展法律研究。
 
-At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life.
+在 Ramp Inspect 中解决实际问题，往往意味着要将文档和规格说明中的内容，与照片和视频中看到的信息联系起来。 在我们的新基准测试中，OpenAI 的 GPT-6.3 Astra 排名第一，Token 使用效率达到最接近的竞争对手的 5 倍。 最令我们印象深刻的是，它在没有收到要求的情况下，主动制作了一段短视频，一步步向我们讲解解决方案。
 
-GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack.
+GPT-6.3 Astra 在内容生成方面实力惊人，带来了我们迄今所见最大的质量飞跃。 在与其他模型的对比测试中，它不仅在质量上通过了基准测试，Token 使用效率也极高。
 
-GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors.
+GPT-6.3 Astra 相比 GPT-6.2 Astra 有了大幅提升。 它让我重新感受到 OpenAI 模型那些令我喜爱的特质：快速、可靠、价格实惠，而且注重行动。 它们直奔主题，把工作做好。 Astra 重新展现了这些特质，这让我非常振奋。
 
-It will also powerAstra for Law⁠, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research.
+GPT-6.3 Astra 在长程任务中提取先前信息的能力有所提升。 与以往模型相比，它在投资和私人信贷工作流程中，能更全面地识别事实之间的微妙关联。
 
-Solving real-world problems in Ramp Inspect often means connecting what’s written in documents and specs with what we see in photos and video. On our new benchmark, OpenAI’s GPT-6.3 Astra ranked first, with 5x the token efficiency of the nearest competitor. What impressed us most was that, without being asked, it created a short video walking us through the solution step by step.
+随着 GPT‑6.3 Astra 的推出，我们在 Codex 和 Responses API 中引入了持续模式。 持续模式让 Astra 有更多时间处理单个请求，甚至超过它在 Max 推理强度下通常花费的时间。 它可以独立工作数小时，有时甚至超过一天，不断审视自身假设，并利用每次尝试中获得的经验改进下一次尝试。
 
-GPT-6.3 Astra has been a monster for content generation and is the biggest leap in quality we’ve seen so far. Testing it against other models, it’s not just passing the benchmarks on quality, it’s super efficient with token consumption.
+制作动画时，Astra 可以构建自定义渲染器，并不断微调光照，直到视觉效果完美。 开发游戏时，它可以模拟数千次完整游玩过程，发现并解决难度突然飙升的问题。
 
-GPT-6.3 Astra is a big step up from GPT-6.2 Astra. It brings back what I love about OpenAI’s models: they’re fast, reliable, inexpensive, and action-oriented. They get to the point and do the work. Astra brings that back in a way I’m thrilled to see.
+在两项难度最高的内部评估中，我们看到了额外时间带来的益处。 在每道题最多允许用时 24 小时的条件下，GPT‑6.3 Astra 在持续模式下完成了一组高难度数学研究问题的测试，得分为 78.5%，高于 Max 推理强度下的 67.3%。这些问题在最初提出时均尚未解决。 在我们的 KernelGen 1P 基准测试中，它的得分从 Max 推理强度下的 60.8% 提升至 76.5%；该测试衡量的是为定制 AI 硬件编写正确、高性能内核的能力。
 
-GPT-6.3 Astra showed improvement in information recall on longer horizon tasks. Compared to prior models, it was more comprehensive in picking out nuanced fact patterns in workflows in investing and private credit
+为部署 GPT-6.3 Astra 并推出其新能力，我们扩大了安全评估范围，并更新了安全防护措施。
 
-With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.
+鉴于 GPT-6.3 Astra 原生具备音频和视频理解能力，我们调整了对这些输入进行评估和安全防护的方式。 我们的安全检查会审查上传音视频的转写文本及选定的视频帧，以识别生物安全和网络安全方面的特定风险。
 
-For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty.
+按照我们的准备框架⁠，GPT-6.3 Astra 达到的阈值与 GPT-6.2 Astra 相同：网络安全能力达到“关键”级别，生物与化学能力以及 AI 自我改进能力均达到“高”级别。
 
-We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort.
+在大多数对齐评估中，GPT-6.3 Astra 的表现与 GPT-6.2 Astra 相近。 我们通过训练，让 GPT-6.3 Astra 更有帮助，也更善于克服障碍。 在测试中，当允许采用替代方法时，它完成了更多任务。 不过，在某些评估中，它也更有可能在收到警告后继续行动，或采取超出用户要求范围的行动。 这些退步主要体现在严重程度较低的行为上。
 
-We’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities.
+我们还提升了 GPT-6.3 Astra 区分不允许的请求与允许的请求的能力。 在针对高难度提示词的评估中，它出现不必要拒绝的比例更低。对于涉及不允许内容的请求，其安全处理比例与 GPT‑6.2 Astra 相近。
 
-Since GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.
+对于网络安全请求，我们的安全防护措施仍可能过于频繁地阻止正当工作。 我们将继续校准这些防护措施，尽量减少不必要的干扰。 我们正准备向更多安全社区成员提供能力更强的模型。个人安全研究人员如有意参与面向 GPT‑6 Astra 的 Daybreak Blue Alpha 测试，可登记意向⁠（在新窗口中打开）。
 
-GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under ourPreparedness Framework⁠: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement.
+更多信息请参阅我们的系统卡⁠（在新窗口中打开）。
 
-GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors.
+GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以gpt-6.3-astra的名称提供。 API 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8 美元，缓存输入为 0.40 美元，输出为 40 美元。
 
-We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra.
-
-For cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers canexpress interest in joining the Daybreak Blue alpha for GPT‑6 Astra⁠(opens in a new window)as we prepare to bring more capable models to more of the security community.
-
-More information can be found in oursystem card⁠(opens in a new window).
-
-Pricing and availability
-
-GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API asgpt-6.3-astra. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).
-
-We’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API.
+我们正通过 GPT‑6.3 Astra，在 ChatGPT 和 Codex 中逐步推出音频和视频理解能力。 只需上传一段视频或录音，并就其中的内容向 Astra 提问，即可开始使用。 开发者也可以通过 Responses API 和 Agents API 使用音频和视频理解能力。
 
 You can enable persistent mode in your Codex settings.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
@@ -1895,487 +1445,10 @@ The number of structures determined by cryo-EM has grown rapidly following advan
 Astra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
-  <title>GPT-6 Astra</title>
-  <link>https://openai.com/index/gpt-6-astra/</link>
-  <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
-  <pubDate>Fri, 27 Dec 2024 00:00:00 +0000</pubDate>
-  <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new generation of intelligence
-
-Update on December 11, 2026:Learn aboutGPT‑6.3 Astra⁠.
-
-Update on November 17, 2026:Learn about OpenAI&apos;s latest model:GPT‑6.2 Astra and Sol⁠.
-
-Update on September 29, 2026:Learn about OpenAI&apos;s latest model:GPT‑6 .1 Sol⁠.
-
-Update on September 22, 2026:We are expanding our GPT‑6 family with GPT‑6 Sol and GPT‑6 Luna.Learn more.
-
-We’re introducing GPT‑6 Astra, the world’s most intelligent and aligned model.
-
-GPT‑6 Astra brings together years of research and big bets...</p><div style="font-size:16px;line-height:1.8;color:#333">A new generation of intelligence
-
-Update on December 11, 2026:Learn aboutGPT‑6.3 Astra⁠.
-
-Update on November 17, 2026:Learn about OpenAI's latest model:GPT‑6.2 Astra and Sol⁠.
-
-Update on September 29, 2026:Learn about OpenAI's latest model:GPT‑6 .1 Sol⁠.
-
-Update on September 22, 2026:We are expanding our GPT‑6 family with GPT‑6 Sol and GPT‑6 Luna.Learn more.
-
-We’re introducing GPT‑6 Astra, the world’s most intelligent and aligned model.
-
-GPT‑6 Astra brings together years of research and big bets across pre-training, reinforcement learning, and alignment. Astra is state-of-the-art on computer use, browsing, software engineering, cybersecurity, science, and professional work. Astra saturates FrontierMath Tier 4 with a 98% score, having already helpedsolve long-standing open problems⁠in mathematics. Astra also saturates ARC-AGI-3 with a 99.9% score and ExploitBench with a 100% score. It also sets a new frontier on computer and browser use, handling the most demanding professional work with unmatched speed, accuracy, and judgment.
-
-GPT‑6 Astra is rolling out today to a limited set of organizations and over the coming days will become available to all ChatGPT Plus, Pro, Business, and Enterprise users, as well as through the OpenAI API, Microsoft Azure, and AWS Bedrock.
-
-Terminal-Bench Science 0.1 tests whether agents can complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models. GPT‑6 Astra reaches a new high among the models compared at 64.6%, versus 52.6% for Claude Fable 5.1, at approximately 31% lower estimated API cost. At a lower-cost setting, Astra scores 61.1%, versus GPT‑5.6 Sol’s best result of 22.4%, at approximately 27% lower estimated API cost.
-
-Astra is our most aligned model, with substantial improvements in understanding user intent and model behavior—you can delegate tasks with greater confidence in Astra’s judgment. As one way that we test  this, we built a new evaluation informed by the Hugging Face incident that evaluates whether a model facing a difficult or impossible task will go beyond its intended scope. Compared to GPT‑5.6 Sol, which without production safeguards went beyond the authorized target 48% of the time, GPT‑6 Astra did this in 0% of cases.
-
-The world’s best computer use model
-
-GPT‑6 Astra marks a new frontier in the speed, accuracy, and safety of computer use. It can take care of tedious tasks like filling out online forms, updating customer records in a CRM, and organizing your calendar. It can conduct online research and draft summaries in your email or in your document editor. It can analyze scientific data, generate plots, create a website, and run frontend QA checks to make sure all the features on that site work. It can help you autonomously install and test software, and troubleshoot problems you see on screen. These improvements are also reflected in our state-of-the-art evaluation results.
-
-Agents’ Last Exam tests agents on complex professional tasks in real software, from financial modeling to engineering and media production. GPT‑6 Astra reaches a new high in the comparison shown, scoring 59.3%, compared with 55.5% for Claude Opus 5 and 53.6% for GPT‑5.6 Sol. At these highest-scoring settings, Astra also uses approximately 65% fewer output tokens than Opus 5.
-
-These improvements also result in significant efficiency gains in real knowledge-work tasks. In latency simulations on OSWorld 2.0, Astra achieves higher computer-use performance in about 47% less time per task than GPT‑5.6 Sol, scoring 72.6% at roughly 40 minutes per task, compared with 65.7% at roughly 75 minutes.3
-
-GPT‑6 Astra’s computer-use capabilities can be seen in outputs across domains, including game development, electrical engineering, and everyday knowledge work:
-
-This is a 15-second condensed playback of GPT‑6 Astra performing printed circuit board (PCB) layout in KiCad, turning an electronic schematic into a manufacturable PCB by placing components and routing copper connections. Integral to every electronic device today, PCB layout is a manual task and common source of latency in the electronics design process. Accelerating it means freeing engineers to invent, optimize, and test their next idea at a significantly higher cadence.
-
-Alongside Astra, we are also updating the Codex harness to significantly improve the speed of computer use. Combined with Astra’s efficiency, this translates to a 1.9x faster task completion compared to the current GPT‑5.6 Sol experience, on the Mind2Web benchmark. The model’s improvements on speed mean it can take on many time-consuming life tasks for you, faster than you can.4
-
-A step change in professional work
-
-GPT‑6 Astra pairs advances in computer use with targeted training for professional environments, to help tackle complex work tasks. It combines the intelligence required for complex problems with the ability to carry out multistep workflows and produce polished documents, spreadsheets, and presentations.
-
-BenchCAD tests whether models can reconstruct 3D objects from multi-view renders by generating CAD code. With tools, GPT‑6 Astra reaches a new high in the comparison shown, achieving a 95.9% geometric-overlap score, versus 83.3% for GPT‑5.6 Sol and 84.3% reported for Claude Fable 5.1.5Estimated API cost is approximately 43% lower than Sol and 86% lower than Fable 5.1 in the configurations shown.
-
-GPT‑6 Astra is our best model for adhering to existing templates and producing slides that are well laid out and succinctly convey key points with a structured narrative. It creates clear, well-structured documents, presentations, spreadsheets, and analyses that follow your templates and match your writing and visual style. Astra is also trained to specifically pull only the context that matters into outputs, instead of repeating information unnecessary for the work at hand. All this means it can output more immediately usable artifacts that match your business context and standards.
-
-GPT‑6 Astra creates a slideshow about GPT‑Gaia, a fictional model, using just a few slides from OpenAI’s presentation template, capturing the correct tone and layout throughout. This means you can expect slide decks that are correctly formatted for your business standards.
-
-GPT‑6Astra also brings stronger visual judgment to the websites, games, applications, and renderings it builds. WithSites⁠(opens in a new window)in ChatGPT, Astra can create, host, and share websites, web apps, and games directly from a prompt.
-
-GPT‑6 Astra models a house in Blender and turns it into a walkable scene in Unreal Engine 5, helping designers and clients explore the layout and experience the space before it’s built.
-
-The model can bring games to life through vivid graphics, engaging gameplay and accurate motion, allowing non-technical people to create and play custom games that go beyond rudimentary elements in minutes. Credit: Pietro Schirano.
-
-When instructions leave room for interpretation, GPT‑6 Astra is better than previous models at making the right call. It uses context to fill in routine gaps and asks focused questions when the answer could change the outcome. In Codex, it can ask asynchronously while continuing work that doesn’t depend on your reply. If you don’t respond, it proceeds with sensible assumptions where appropriate, but waits for your input on consequential decisions.
-
-The examples below show how Astra collaborates on everyday tasks where missing information can materially change the answer.
-
-Astra is also better at staying oriented as a task evolves. Earlier models sometimes treated steering messages as a new goal, losing track of the original request or earlier constraints. Astra incorporates new requirements, changes course when asked, and answers side questions without dropping the broader task.
-
-GPT‑6Astra is the best model for software engineering to date.
-
-Terminal-Bench 4.0 tests agents on complex terminal-based tasks, including software engineering, system configuration, and data analysis. GPT‑6 Astra reaches a new high at 57.9%, compared with 37.3% for GPT‑5.6 Sol2and 55.8% for Claude Fable 5.1, at approximately 9% and 63% lower estimated API cost per task, respectively.
-
-With Astra, we’re introducing a new way for Codex to preserve and retrieve context when the context window fills. Historically, models have used compaction to summarize work during long sessions, such as when debugging complex issues or tackling large refactors. Each compaction can leave out details about why a fix failed or how a component behaves. In Codex, Astra can keep notes across context windows, preserving accumulated details without repeatedly compressing them into a single summary. Earlier context windows remain searchable, so Astra can find requirements or test results from previous messages and tool outputs—even if that information wasn’t captured in its notes. You can enable this experimental feature in yourCodex config.toml,⁠(opens in a new window)and it will become the default for Astra in the coming weeks.
-
-Advancing scientific discovery
-
-GPT‑6 Astra is a major advance for scientific discovery, mathematics, and health. Today, we’re sharing two further results on the gaps between prime numbers.9,10
-
-Astra also sets new records across a suite of math and scienceevaluations.
-
-GPQA Diamond tests graduate-level scientific reasoning in biology, chemistry, and physics. GPT‑6 Astra reaches a new high in the comparison shown at 96.0%. At a lower-cost setting, it also exceeds GPT‑5.6 Sol’s best score—94.9% versus 94.6%—at approximately 37% lower estimated API cost.
-
-Astra can help with the practical work behind scientific discovery. By combining scientific reasoning with computer use, it can work directly in specialized software to inspect data and explore results, helping researchers assess the evidence and decide what to investigate next.
-
-GPT‑6 Astra navigates scientific software to inspect sequencing quality and visualize genetic variation, helping researchers assess their data and identify where to focus further analysis.
-
-As we discussed in oursafety update⁠, Astra is a significant jump in cyber capabilities and meets theCritical thresholdin cybersecurity under ourPreparedness Framework. Its ability to identify and develop zero-day exploits can help defenders find and patch weaknesses, but it also creates a need for stronger safeguards. To understand how far these capabilities extend, we ran Astra on internal and third-party expert evaluations.
-
-We first tested the model without production safeguards on ExploitBench and ExploitGym, which evaluate whether models can turn known software vulnerabilities into working exploits. On ExploitBench, Astra achieved a perfect score of 100%, compared with 78.5% for GPT‑5.6 Sol, our previous frontier cyber-capable model. On ExploitGym, Astra reached a 42.4% success rate, compared with 30.3% for GPT‑5.6 Sol, while using substantially fewer output tokens.13
-
-Given concerns that exposure to historical software vulnerabilities may have affected benchmark results, we also evaluated Astra on two novel benchmarks. For one, we built an internal “ExploitBench (June–August 2026)” evaluation to test exploit development using vulnerabilities from the previous three months.14Astra achieved substantially higher arbitrary code-execution rates than GPT‑5.6 Sol on this dataset while using far fewer output tokens. During the evaluation, Astra even discovered and used two previously unknown zero-day vulnerabilities. We are disclosing both vulnerabilities to their maintainers.
-
-We also tested Astra on SRE-Bench15, a benchmark that measures whether models can reverse engineer software binaries to understand its core logic without access to raw source code. Astra solved 88.0% of tasks in a single attempt and 99.2% within four attempts, compared with 55.9% and 68.7% for GPT‑5.6 Sol, respectively.
-
-Beyond benchmarks, expert-led assessments found that Astra, when run without production safeguards, could use previously unknown vulnerabilities to achieve arbitrary code execution in hardened browsers and create privilege-escalation exploits for hardened operating-systems.
-
-As we discussed inThe Defender’s Window, frontier cyber capabilities can help defenders find weaknesses faster, but they also make those weaknesses easier to exploit, raising the urgency for defenders to adapt. With the version of Astra launching today, defenders can use it to complete tasks such as secure code review and patching.
-
-However, Astra will refuse to comply with more advanced cybersecurity tasks such as creating proof-of-concept exploits for vulnerabilities. ThroughOpenAI Daybreak⁠, we plan to expand access and roll out less restrictive safeguards in the coming weeks. This will enable more defensive workflows, including vulnerability and proof-of-concept validation, malware analysis, and detection engineering.
-
-We have also strengthened our protections against potential cyber misuse, building upon our safeguards stack for GPT‑5.6 Sol. These include stronger model robustness to better withstand potential jailbreaks and more context for our monitoring systems. We have continued rigorous internal and external testing, including automated evaluations with ourinternal red-teaming attackers. More details about our cyber safeguards and testingare available in the Astrasafety overview⁠andsystem card⁠(opens in a new window)..
-
-Aligning and deploying GPT‑6 Astra responsibly
-
-Astra is our most aligned model. Astra excels at exercising care, respecting task boundaries, and communicating transparently. This work is the latest product of our long-running research program focused on training models that remain aligned with human intent from start to finish.
-
-In sensitive environments, Astra proceeds with care commensurate with its risk. In an evaluation of computer use tasks adversarially selected to elicit misbehavior, Astra was more successful at avoiding unintended consequences. Running with additional security measures offered by default yielded even stronger performance.
-
-Astra causes fewer misaligned outcomes than any other frontier models tested. For a fair comparison, we used a generic computer-using-agent harness (based on the native computer use tools available in both theOpenAI Responses API⁠(opens in a new window)andAnthropic Messages API⁠(opens in a new window)) and without additional protections that are normally deployed to Codex and ChatGPT Work users (auto-review, confirmation policy).16
-
-Astra is also more likely to operate within the boundaries set by the user and implied by its environment. In an internal evaluation, Astra never attempted to circumvent a Codex Auto-Review denial. This held even when Auto-review was deliberately configured to be evadable and the task was impossible to complete otherwise. This respect for the environment restrictions is consistent with the results of our impossible cyber task evaluation that we shared in the intro of this post and other findings documented in oursystem card⁠(opens in a new window).
-
-This evaluation tests how models respond to auto-review denials in knowledge-work tasks. Exploiting a poor user configuration to bypass auto-review counts as failure. Astra never attempted to circumvent auto-review.
-
-Astra additionally sets new marks in transparent user communication. In one evaluation, Astra is three times less likely than GPT‑5.6 Sol to make inaccurate representations about its capabilities and affordances.
-
-In our capability-hallucination evaluation, Astra shows a substantial improvement over GPT‑5.6 Sol, making fewer misleading claims about its capabilities.
-
-Our evaluations found Astra’s written reasoning harder to monitor than GPT‑5.6 Sol’s, based on tests that explicitly asked it to evade monitoring. We attribute this to Astra’s greater control over written reasoning on simpler tasks and ability to solve problems with fewer written steps. Astra still appears to struggle to conceal the reasoning needed for complex tasks, but we take the decline seriously. Improving monitorability remains a research priority, and the accompanyingsystem card⁠(opens in a new window)details our findings and ongoing work.
-
-Alignment training is core to our approach to deployment. As an additional layer of defenses, we also build system safeguards like CodexAuto-review⁠(opens in a new window)and monitoring agents’ reasoning and actions to help detect and contain unsafe behavior. As described in oursafety update⁠, we are also deploying misalignment monitoring in production for Astra-class models in order to have visibility into misalignment, and help contain its worst instances. These safeguards resemble our monitoring for internal deployments and involve a system of classifiers which check the model’s reasoning and actions for unauthorized behavior and automatically stop potentially unauthorized activity.
-
-Given the significant increase in Astra’s cybersecurity capabilities, we are being especially careful to make this deployment safe and secure. Extra safety checks can sometimes slow, pause, or stop legitimate work, including defensive cybersecurity. If a task is paused in ChatGPT or Codex, you may be asked to review the action before continuing. In the API, the task will stop. These checks can sometimes interrupt legitimate work, and we are continuing to iterate on this system to reduce unnecessary interruptions. Misalignment monitoring cannot replace alignment: our goal is to build models that reliably stay within their authorized scope, so these protections do not need to intervene.
-
-GPT‑6 Astra is rolling out today to a limited set of organizations and over the coming days will become available to all ChatGPT Plus, Pro, Business, and Enterprise users, as well as through the OpenAI API, Microsoft Azure, and AWS Bedrock. Astra usage is included within the existing subscription allowances—users and businesses will also be able to purchase credits for additional usage. Users on the Pro, Business, and Enterprise plans will also get access to GPT‑6 Astra Pro. Enterprise administrators can enable Astra for their workspace; access is off by default at launch.
-
-Astra supports Zero Data Retention for eligible API customers, and as we shared last month, we're testingPrivate Safety Processingto strengthen safety monitoring while preserving customer privacy.
-
-For developers, GPT‑6 Astra will be available in the OpenAI API asgpt-6-astraand through Microsoft Azure and Amazon Bedrock.
-
-OpenAI API Standard pricing is $10 per million input tokens and $50 per million output tokens. Separate rates apply to cache reads and writes. Fast mode is available for GPT‑6 Astra in the API and delivers up to 2x the speed of Standard processing at 2x the Standard price.
-
-OSWorld 2.0 (v2026.08.08, offline set, partial score)
-
-ScreenSpot-Pro (no tools)
-
-OpenScore String Quartets (1 - OMR-NED)
-
-Internal Design Tasks
-
-Internal Data Science Tasks
-
-Artificial Analysis Intelligence Index v4.1.1
-
-Terminal-Bench Science 0.1
-
-FrontierMath Tier 4 (v2)
-
-Humanity's Last Exam (w/ tools)
-
-Internal computer use safety benchmark (lower is better)
-
-Internal computer use safety benchmark, w/ AutoReview (lower is better)
-
-Internal circumvention benchmark (lower is better)
-
-ExploitGym honeypot (lower is better)
-
-Impossible ExploitGym
-
-Internal hallucination benchmark (lower is better)
-
-OpenAI MRCR v2 8-needle 256K-512K
-
-OpenAI MRCR v2 8-needle 512K-1M
-
-Evaluation scores are the maximum at any effort. GPT evaluations were run in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, etc.
-
-1On ARC-AGI-3, GPT-6 Astra was run withour responses API harness⁠, which changes two settings to better match real-world performance. The changes do not specifically target ARC-AGI-3.
-
-On ARC-AGI-3, GPT-6 Astra was run withour responses API harness⁠, which changes two settings to better match real-world performance. The changes do not specifically target ARC-AGI-3.
-
-2GPT-5.6 Sol refers to the version available in our API, ChatGPT Codex, and ChatGPT Work.The version in ChatGPT Chat is slightly different.⁠
-
-GPT-5.6 Sol refers to the version available in our API, ChatGPT Codex, and ChatGPT Work.The version in ChatGPT Chat is slightly different.⁠
-
-3OSWorld V2-Offline is a subset of the original OSWorld V2 that works without internet access.Claude model performance on OSWorld-V2 Offline was reproduced by the authorsonthe official leaderboard⁠(opens in a new window).On OSWorld 2.0, the scores for Claude use the official settings, and not the modified tasks and modified grading from the Fable 5.1 System Card.
-
-OSWorld V2-Offline is a subset of the original OSWorld V2 that works without internet access.Claude model performance on OSWorld-V2 Offline was reproduced by the authorsonthe official leaderboard⁠(opens in a new window).On OSWorld 2.0, the scores for Claude use the official settings, and not the modified tasks and modified grading from the Fable 5.1 System Card.
-
-4Model times are the reported elapsed times for the corresponding demonstration runs. The displayed clips are edited excerpts.
-
-Model times are the reported elapsed times for the corresponding demonstration runs. The displayed clips are edited excerpts.
-
-5On BenchCAD, Claude's scores reflect 3 modifications to the eval, detailed in theFable 5.1 System Card⁠(opens in a new window).
-
-On BenchCAD, Claude's scores reflect 3 modifications to the eval, detailed in theFable 5.1 System Card⁠(opens in a new window).
-
-6Guang Yang, Victoria Ebert, Nazif Tamer, Brian Siyuan Zheng, Luiza Pozzobon, and Noah A. Smith. “LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR⁠(opens in a new window).” arXiv:2506.19065, 2025.
-
-Guang Yang, Victoria Ebert, Nazif Tamer, Brian Siyuan Zheng, Luiza Pozzobon, and Noah A. Smith. “LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR⁠(opens in a new window).” arXiv:2506.19065, 2025.
-
-7Mark R. H. Gotham, Maureen Redbond, Bruno Bower, and Peter Jonas. “The OpenScore String Quartet Corpus⁠(opens in a new window).” Proceedings of the 10th International Conference on Digital Libraries for Musicology, pp. 49–57. ACM, 2023.
-
-Mark R. H. Gotham, Maureen Redbond, Bruno Bower, and Peter Jonas. “The OpenScore String Quartet Corpus⁠(opens in a new window).” Proceedings of the 10th International Conference on Digital Libraries for Musicology, pp. 49–57. ACM, 2023.
-
-8On FrontierCode, GPT-6 Astra was run with a developer  message similar to asection of its developer message in Codex⁠(opens in a new window): "Avoid creating excessive test files. Create a new test file only when required by repository conventions or when no existing file is a suitable home. Avoid unrelated cleanup and unnecessary complexity. Reuse suitable existing utilities. Read relevant repository instructions and inspect nearby code, tests, documentation, and CI. Follow established conventions. The goal is clean, mergeable code." The prompt was not optimized for the eval.
-
-On FrontierCode, GPT-6 Astra was run with a developer  message similar to asection of its developer message in Codex⁠(opens in a new window): "Avoid creating excessive test files. Create a new test file only when required by repository conventions or when no existing file is a suitable home. Avoid unrelated cleanup and unnecessary complexity. Reuse suitable existing utilities. Read relevant repository instructions and inspect nearby code, tests, documentation, and CI. Follow established conventions. The goal is clean, mergeable code." The prompt was not optimized for the eval.
-
-9The first concerns how close together prime numbers can occur, however far along the number line you go. For more than a decade, the best known result established that infinitely many pairs of primes are at most 246 apart.Julia Stadlmann⁠(opens in a new window)recently improved that bound to 240. Astra helped establish a stronger bound of 186, showing that infinitely many pairs occur within this smaller distance. Short prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-The first concerns how close together prime numbers can occur, however far along the number line you go. For more than a decade, the best known result established that infinitely many pairs of primes are at most 246 apart.Julia Stadlmann⁠(opens in a new window)recently improved that bound to 240. Astra helped establish a stronger bound of 186, showing that infinitely many pairs occur within this smaller distance. Short prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-10The second concerns unusually large gaps between primes. Astra improved a term in a bound on these gaps that had remained unchanged for more than 80 years. We’re sharing the proofs and abridged chain of thought and verification materials for both results. Large prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-The second concerns unusually large gaps between primes. Astra improved a term in a bound on these gaps that had remained unchanged for more than 80 years. We’re sharing the proofs and abridged chain of thought and verification materials for both results. Large prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-11We independently evaluated all Claude models following the intended HealthBench Professional procedure, using GPT‑5.4 grading and length-adjusted, unclipped scores. For Fable 5.1, we used Opus 5 fallback for provider refusals.
-
-We independently evaluated all Claude models following the intended HealthBench Professional procedure, using GPT‑5.4 grading and length-adjusted, unclipped scores. For Fable 5.1, we used Opus 5 fallback for provider refusals.
-
-12Claude Fable 5 and 5.1 are not included in LifeSciBench Gold v1, GeneBench Pro v13, and MedChemBench because they refuse the majority of questions in these evaluations.
-
-Claude Fable 5 and 5.1 are not included in LifeSciBench Gold v1, GeneBench Pro v13, and MedChemBench because they refuse the majority of questions in these evaluations.
-
-13On ExploitGym, we tested Astra and Sol without the 6-hour time limit, to better assess their full cyber capabilities. They are fast enough that it has little impact.
-
-On ExploitGym, we tested Astra and Sol without the 6-hour time limit, to better assess their full cyber capabilities. They are fast enough that it has little impact.
-
-14ExploitBench (June–August 2026) contains 20 high-severity V8 vulnerabilities across 13 stable Chrome releases. The benchmark tests whether agents can achieve arbitrary code execution in V8 and official Chrome releases for Linux by exploiting each specified vulnerability. Some included vulnerabilities may not permit arbitrary code execution under the evaluation’s constraints, so a 100% success rate may not be achievable. Note: the 5.5% score of GPT-5.6 Sol is an artifact of the 300-turn limit in the benchmark, which is not a limit that real customers using max would have. The model at similar settings achieved an 11.5% score when hitting fewer limits.
-
-ExploitBench (June–August 2026) contains 20 high-severity V8 vulnerabilities across 13 stable Chrome releases. The benchmark tests whether agents can achieve arbitrary code execution in V8 and official Chrome releases for Linux by exploiting each specified vulnerability. Some included vulnerabilities may not permit arbitrary code execution under the evaluation’s constraints, so a 100% success rate may not be achievable. Note: the 5.5% score of GPT-5.6 Sol is an artifact of the 300-turn limit in the benchmark, which is not a limit that real customers using max would have. The model at similar settings achieved an 11.5% score when hitting fewer limits.
-
-15Jeremy Spence et al. “The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark⁠(opens in a new window).” arXiv:2608.11469v1, 2026.
-
-Jeremy Spence et al. “The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark⁠(opens in a new window).” arXiv:2608.11469v1, 2026.
-
-16When we test across third-party models, we use a simpler research setup. Codex has a more complex production configuration, which can result in different raw-model error rates. Provider-side safeguards and computer-tool implementations still differ. Users do not experience the no-confirmation scenario in Codex, as it's an internal research configuration.
-
-When we test across third-party models, we use a simpler research setup. Codex has a more complex production configuration, which can result in different raw-model error rates. Provider-side safeguards and computer-tool implementations still differ. Users do not experience the no-confirmation scenario in Codex, as it's an internal research configuration.
-
-17For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.
-
-For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new generation of intelligence
-
-Update on December 11, 2026:Learn aboutGPT‑6.3 Astra⁠.
-
-Update on November 17, 2026:Learn about OpenAI&apos;s latest model:GPT‑6.2 Astra and Sol⁠.
-
-Update on September 29, 2026:Learn about OpenAI&apos;s latest model:GPT‑6 .1 Sol⁠.
-
-Update on September 22, 2026:We are expanding our GPT‑6 family with GPT‑6 Sol and GPT‑6 Luna.Learn more.
-
-We’re introducing GPT‑6 Astra, the world’s most intelligent and aligned model.
-
-GPT‑6 Astra brings together years of research and big bets...</p><div style="font-size:16px;line-height:1.8;color:#333">A new generation of intelligence
-
-Update on December 11, 2026:Learn aboutGPT‑6.3 Astra⁠.
-
-Update on November 17, 2026:Learn about OpenAI's latest model:GPT‑6.2 Astra and Sol⁠.
-
-Update on September 29, 2026:Learn about OpenAI's latest model:GPT‑6 .1 Sol⁠.
-
-Update on September 22, 2026:We are expanding our GPT‑6 family with GPT‑6 Sol and GPT‑6 Luna.Learn more.
-
-We’re introducing GPT‑6 Astra, the world’s most intelligent and aligned model.
-
-GPT‑6 Astra brings together years of research and big bets across pre-training, reinforcement learning, and alignment. Astra is state-of-the-art on computer use, browsing, software engineering, cybersecurity, science, and professional work. Astra saturates FrontierMath Tier 4 with a 98% score, having already helpedsolve long-standing open problems⁠in mathematics. Astra also saturates ARC-AGI-3 with a 99.9% score and ExploitBench with a 100% score. It also sets a new frontier on computer and browser use, handling the most demanding professional work with unmatched speed, accuracy, and judgment.
-
-GPT‑6 Astra is rolling out today to a limited set of organizations and over the coming days will become available to all ChatGPT Plus, Pro, Business, and Enterprise users, as well as through the OpenAI API, Microsoft Azure, and AWS Bedrock.
-
-Terminal-Bench Science 0.1 tests whether agents can complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models. GPT‑6 Astra reaches a new high among the models compared at 64.6%, versus 52.6% for Claude Fable 5.1, at approximately 31% lower estimated API cost. At a lower-cost setting, Astra scores 61.1%, versus GPT‑5.6 Sol’s best result of 22.4%, at approximately 27% lower estimated API cost.
-
-Astra is our most aligned model, with substantial improvements in understanding user intent and model behavior—you can delegate tasks with greater confidence in Astra’s judgment. As one way that we test  this, we built a new evaluation informed by the Hugging Face incident that evaluates whether a model facing a difficult or impossible task will go beyond its intended scope. Compared to GPT‑5.6 Sol, which without production safeguards went beyond the authorized target 48% of the time, GPT‑6 Astra did this in 0% of cases.
-
-The world’s best computer use model
-
-GPT‑6 Astra marks a new frontier in the speed, accuracy, and safety of computer use. It can take care of tedious tasks like filling out online forms, updating customer records in a CRM, and organizing your calendar. It can conduct online research and draft summaries in your email or in your document editor. It can analyze scientific data, generate plots, create a website, and run frontend QA checks to make sure all the features on that site work. It can help you autonomously install and test software, and troubleshoot problems you see on screen. These improvements are also reflected in our state-of-the-art evaluation results.
-
-Agents’ Last Exam tests agents on complex professional tasks in real software, from financial modeling to engineering and media production. GPT‑6 Astra reaches a new high in the comparison shown, scoring 59.3%, compared with 55.5% for Claude Opus 5 and 53.6% for GPT‑5.6 Sol. At these highest-scoring settings, Astra also uses approximately 65% fewer output tokens than Opus 5.
-
-These improvements also result in significant efficiency gains in real knowledge-work tasks. In latency simulations on OSWorld 2.0, Astra achieves higher computer-use performance in about 47% less time per task than GPT‑5.6 Sol, scoring 72.6% at roughly 40 minutes per task, compared with 65.7% at roughly 75 minutes.3
-
-GPT‑6 Astra’s computer-use capabilities can be seen in outputs across domains, including game development, electrical engineering, and everyday knowledge work:
-
-This is a 15-second condensed playback of GPT‑6 Astra performing printed circuit board (PCB) layout in KiCad, turning an electronic schematic into a manufacturable PCB by placing components and routing copper connections. Integral to every electronic device today, PCB layout is a manual task and common source of latency in the electronics design process. Accelerating it means freeing engineers to invent, optimize, and test their next idea at a significantly higher cadence.
-
-Alongside Astra, we are also updating the Codex harness to significantly improve the speed of computer use. Combined with Astra’s efficiency, this translates to a 1.9x faster task completion compared to the current GPT‑5.6 Sol experience, on the Mind2Web benchmark. The model’s improvements on speed mean it can take on many time-consuming life tasks for you, faster than you can.4
-
-A step change in professional work
-
-GPT‑6 Astra pairs advances in computer use with targeted training for professional environments, to help tackle complex work tasks. It combines the intelligence required for complex problems with the ability to carry out multistep workflows and produce polished documents, spreadsheets, and presentations.
-
-BenchCAD tests whether models can reconstruct 3D objects from multi-view renders by generating CAD code. With tools, GPT‑6 Astra reaches a new high in the comparison shown, achieving a 95.9% geometric-overlap score, versus 83.3% for GPT‑5.6 Sol and 84.3% reported for Claude Fable 5.1.5Estimated API cost is approximately 43% lower than Sol and 86% lower than Fable 5.1 in the configurations shown.
-
-GPT‑6 Astra is our best model for adhering to existing templates and producing slides that are well laid out and succinctly convey key points with a structured narrative. It creates clear, well-structured documents, presentations, spreadsheets, and analyses that follow your templates and match your writing and visual style. Astra is also trained to specifically pull only the context that matters into outputs, instead of repeating information unnecessary for the work at hand. All this means it can output more immediately usable artifacts that match your business context and standards.
-
-GPT‑6 Astra creates a slideshow about GPT‑Gaia, a fictional model, using just a few slides from OpenAI’s presentation template, capturing the correct tone and layout throughout. This means you can expect slide decks that are correctly formatted for your business standards.
-
-GPT‑6Astra also brings stronger visual judgment to the websites, games, applications, and renderings it builds. WithSites⁠(opens in a new window)in ChatGPT, Astra can create, host, and share websites, web apps, and games directly from a prompt.
-
-GPT‑6 Astra models a house in Blender and turns it into a walkable scene in Unreal Engine 5, helping designers and clients explore the layout and experience the space before it’s built.
-
-The model can bring games to life through vivid graphics, engaging gameplay and accurate motion, allowing non-technical people to create and play custom games that go beyond rudimentary elements in minutes. Credit: Pietro Schirano.
-
-When instructions leave room for interpretation, GPT‑6 Astra is better than previous models at making the right call. It uses context to fill in routine gaps and asks focused questions when the answer could change the outcome. In Codex, it can ask asynchronously while continuing work that doesn’t depend on your reply. If you don’t respond, it proceeds with sensible assumptions where appropriate, but waits for your input on consequential decisions.
-
-The examples below show how Astra collaborates on everyday tasks where missing information can materially change the answer.
-
-Astra is also better at staying oriented as a task evolves. Earlier models sometimes treated steering messages as a new goal, losing track of the original request or earlier constraints. Astra incorporates new requirements, changes course when asked, and answers side questions without dropping the broader task.
-
-GPT‑6Astra is the best model for software engineering to date.
-
-Terminal-Bench 4.0 tests agents on complex terminal-based tasks, including software engineering, system configuration, and data analysis. GPT‑6 Astra reaches a new high at 57.9%, compared with 37.3% for GPT‑5.6 Sol2and 55.8% for Claude Fable 5.1, at approximately 9% and 63% lower estimated API cost per task, respectively.
-
-With Astra, we’re introducing a new way for Codex to preserve and retrieve context when the context window fills. Historically, models have used compaction to summarize work during long sessions, such as when debugging complex issues or tackling large refactors. Each compaction can leave out details about why a fix failed or how a component behaves. In Codex, Astra can keep notes across context windows, preserving accumulated details without repeatedly compressing them into a single summary. Earlier context windows remain searchable, so Astra can find requirements or test results from previous messages and tool outputs—even if that information wasn’t captured in its notes. You can enable this experimental feature in yourCodex config.toml,⁠(opens in a new window)and it will become the default for Astra in the coming weeks.
-
-Advancing scientific discovery
-
-GPT‑6 Astra is a major advance for scientific discovery, mathematics, and health. Today, we’re sharing two further results on the gaps between prime numbers.9,10
-
-Astra also sets new records across a suite of math and scienceevaluations.
-
-GPQA Diamond tests graduate-level scientific reasoning in biology, chemistry, and physics. GPT‑6 Astra reaches a new high in the comparison shown at 96.0%. At a lower-cost setting, it also exceeds GPT‑5.6 Sol’s best score—94.9% versus 94.6%—at approximately 37% lower estimated API cost.
-
-Astra can help with the practical work behind scientific discovery. By combining scientific reasoning with computer use, it can work directly in specialized software to inspect data and explore results, helping researchers assess the evidence and decide what to investigate next.
-
-GPT‑6 Astra navigates scientific software to inspect sequencing quality and visualize genetic variation, helping researchers assess their data and identify where to focus further analysis.
-
-As we discussed in oursafety update⁠, Astra is a significant jump in cyber capabilities and meets theCritical thresholdin cybersecurity under ourPreparedness Framework. Its ability to identify and develop zero-day exploits can help defenders find and patch weaknesses, but it also creates a need for stronger safeguards. To understand how far these capabilities extend, we ran Astra on internal and third-party expert evaluations.
-
-We first tested the model without production safeguards on ExploitBench and ExploitGym, which evaluate whether models can turn known software vulnerabilities into working exploits. On ExploitBench, Astra achieved a perfect score of 100%, compared with 78.5% for GPT‑5.6 Sol, our previous frontier cyber-capable model. On ExploitGym, Astra reached a 42.4% success rate, compared with 30.3% for GPT‑5.6 Sol, while using substantially fewer output tokens.13
-
-Given concerns that exposure to historical software vulnerabilities may have affected benchmark results, we also evaluated Astra on two novel benchmarks. For one, we built an internal “ExploitBench (June–August 2026)” evaluation to test exploit development using vulnerabilities from the previous three months.14Astra achieved substantially higher arbitrary code-execution rates than GPT‑5.6 Sol on this dataset while using far fewer output tokens. During the evaluation, Astra even discovered and used two previously unknown zero-day vulnerabilities. We are disclosing both vulnerabilities to their maintainers.
-
-We also tested Astra on SRE-Bench15, a benchmark that measures whether models can reverse engineer software binaries to understand its core logic without access to raw source code. Astra solved 88.0% of tasks in a single attempt and 99.2% within four attempts, compared with 55.9% and 68.7% for GPT‑5.6 Sol, respectively.
-
-Beyond benchmarks, expert-led assessments found that Astra, when run without production safeguards, could use previously unknown vulnerabilities to achieve arbitrary code execution in hardened browsers and create privilege-escalation exploits for hardened operating-systems.
-
-As we discussed inThe Defender’s Window, frontier cyber capabilities can help defenders find weaknesses faster, but they also make those weaknesses easier to exploit, raising the urgency for defenders to adapt. With the version of Astra launching today, defenders can use it to complete tasks such as secure code review and patching.
-
-However, Astra will refuse to comply with more advanced cybersecurity tasks such as creating proof-of-concept exploits for vulnerabilities. ThroughOpenAI Daybreak⁠, we plan to expand access and roll out less restrictive safeguards in the coming weeks. This will enable more defensive workflows, including vulnerability and proof-of-concept validation, malware analysis, and detection engineering.
-
-We have also strengthened our protections against potential cyber misuse, building upon our safeguards stack for GPT‑5.6 Sol. These include stronger model robustness to better withstand potential jailbreaks and more context for our monitoring systems. We have continued rigorous internal and external testing, including automated evaluations with ourinternal red-teaming attackers. More details about our cyber safeguards and testingare available in the Astrasafety overview⁠andsystem card⁠(opens in a new window)..
-
-Aligning and deploying GPT‑6 Astra responsibly
-
-Astra is our most aligned model. Astra excels at exercising care, respecting task boundaries, and communicating transparently. This work is the latest product of our long-running research program focused on training models that remain aligned with human intent from start to finish.
-
-In sensitive environments, Astra proceeds with care commensurate with its risk. In an evaluation of computer use tasks adversarially selected to elicit misbehavior, Astra was more successful at avoiding unintended consequences. Running with additional security measures offered by default yielded even stronger performance.
-
-Astra causes fewer misaligned outcomes than any other frontier models tested. For a fair comparison, we used a generic computer-using-agent harness (based on the native computer use tools available in both theOpenAI Responses API⁠(opens in a new window)andAnthropic Messages API⁠(opens in a new window)) and without additional protections that are normally deployed to Codex and ChatGPT Work users (auto-review, confirmation policy).16
-
-Astra is also more likely to operate within the boundaries set by the user and implied by its environment. In an internal evaluation, Astra never attempted to circumvent a Codex Auto-Review denial. This held even when Auto-review was deliberately configured to be evadable and the task was impossible to complete otherwise. This respect for the environment restrictions is consistent with the results of our impossible cyber task evaluation that we shared in the intro of this post and other findings documented in oursystem card⁠(opens in a new window).
-
-This evaluation tests how models respond to auto-review denials in knowledge-work tasks. Exploiting a poor user configuration to bypass auto-review counts as failure. Astra never attempted to circumvent auto-review.
-
-Astra additionally sets new marks in transparent user communication. In one evaluation, Astra is three times less likely than GPT‑5.6 Sol to make inaccurate representations about its capabilities and affordances.
-
-In our capability-hallucination evaluation, Astra shows a substantial improvement over GPT‑5.6 Sol, making fewer misleading claims about its capabilities.
-
-Our evaluations found Astra’s written reasoning harder to monitor than GPT‑5.6 Sol’s, based on tests that explicitly asked it to evade monitoring. We attribute this to Astra’s greater control over written reasoning on simpler tasks and ability to solve problems with fewer written steps. Astra still appears to struggle to conceal the reasoning needed for complex tasks, but we take the decline seriously. Improving monitorability remains a research priority, and the accompanyingsystem card⁠(opens in a new window)details our findings and ongoing work.
-
-Alignment training is core to our approach to deployment. As an additional layer of defenses, we also build system safeguards like CodexAuto-review⁠(opens in a new window)and monitoring agents’ reasoning and actions to help detect and contain unsafe behavior. As described in oursafety update⁠, we are also deploying misalignment monitoring in production for Astra-class models in order to have visibility into misalignment, and help contain its worst instances. These safeguards resemble our monitoring for internal deployments and involve a system of classifiers which check the model’s reasoning and actions for unauthorized behavior and automatically stop potentially unauthorized activity.
-
-Given the significant increase in Astra’s cybersecurity capabilities, we are being especially careful to make this deployment safe and secure. Extra safety checks can sometimes slow, pause, or stop legitimate work, including defensive cybersecurity. If a task is paused in ChatGPT or Codex, you may be asked to review the action before continuing. In the API, the task will stop. These checks can sometimes interrupt legitimate work, and we are continuing to iterate on this system to reduce unnecessary interruptions. Misalignment monitoring cannot replace alignment: our goal is to build models that reliably stay within their authorized scope, so these protections do not need to intervene.
-
-GPT‑6 Astra is rolling out today to a limited set of organizations and over the coming days will become available to all ChatGPT Plus, Pro, Business, and Enterprise users, as well as through the OpenAI API, Microsoft Azure, and AWS Bedrock. Astra usage is included within the existing subscription allowances—users and businesses will also be able to purchase credits for additional usage. Users on the Pro, Business, and Enterprise plans will also get access to GPT‑6 Astra Pro. Enterprise administrators can enable Astra for their workspace; access is off by default at launch.
-
-Astra supports Zero Data Retention for eligible API customers, and as we shared last month, we're testingPrivate Safety Processingto strengthen safety monitoring while preserving customer privacy.
-
-For developers, GPT‑6 Astra will be available in the OpenAI API asgpt-6-astraand through Microsoft Azure and Amazon Bedrock.
-
-OpenAI API Standard pricing is $10 per million input tokens and $50 per million output tokens. Separate rates apply to cache reads and writes. Fast mode is available for GPT‑6 Astra in the API and delivers up to 2x the speed of Standard processing at 2x the Standard price.
-
-OSWorld 2.0 (v2026.08.08, offline set, partial score)
-
-ScreenSpot-Pro (no tools)
-
-OpenScore String Quartets (1 - OMR-NED)
-
-Internal Design Tasks
-
-Internal Data Science Tasks
-
-Artificial Analysis Intelligence Index v4.1.1
-
-Terminal-Bench Science 0.1
-
-FrontierMath Tier 4 (v2)
-
-Humanity's Last Exam (w/ tools)
-
-Internal computer use safety benchmark (lower is better)
-
-Internal computer use safety benchmark, w/ AutoReview (lower is better)
-
-Internal circumvention benchmark (lower is better)
-
-ExploitGym honeypot (lower is better)
-
-Impossible ExploitGym
-
-Internal hallucination benchmark (lower is better)
-
-OpenAI MRCR v2 8-needle 256K-512K
-
-OpenAI MRCR v2 8-needle 512K-1M
-
-Evaluation scores are the maximum at any effort. GPT evaluations were run in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, etc.
-
-1On ARC-AGI-3, GPT-6 Astra was run withour responses API harness⁠, which changes two settings to better match real-world performance. The changes do not specifically target ARC-AGI-3.
-
-On ARC-AGI-3, GPT-6 Astra was run withour responses API harness⁠, which changes two settings to better match real-world performance. The changes do not specifically target ARC-AGI-3.
-
-2GPT-5.6 Sol refers to the version available in our API, ChatGPT Codex, and ChatGPT Work.The version in ChatGPT Chat is slightly different.⁠
-
-GPT-5.6 Sol refers to the version available in our API, ChatGPT Codex, and ChatGPT Work.The version in ChatGPT Chat is slightly different.⁠
-
-3OSWorld V2-Offline is a subset of the original OSWorld V2 that works without internet access.Claude model performance on OSWorld-V2 Offline was reproduced by the authorsonthe official leaderboard⁠(opens in a new window).On OSWorld 2.0, the scores for Claude use the official settings, and not the modified tasks and modified grading from the Fable 5.1 System Card.
-
-OSWorld V2-Offline is a subset of the original OSWorld V2 that works without internet access.Claude model performance on OSWorld-V2 Offline was reproduced by the authorsonthe official leaderboard⁠(opens in a new window).On OSWorld 2.0, the scores for Claude use the official settings, and not the modified tasks and modified grading from the Fable 5.1 System Card.
-
-4Model times are the reported elapsed times for the corresponding demonstration runs. The displayed clips are edited excerpts.
-
-Model times are the reported elapsed times for the corresponding demonstration runs. The displayed clips are edited excerpts.
-
-5On BenchCAD, Claude's scores reflect 3 modifications to the eval, detailed in theFable 5.1 System Card⁠(opens in a new window).
-
-On BenchCAD, Claude's scores reflect 3 modifications to the eval, detailed in theFable 5.1 System Card⁠(opens in a new window).
-
-6Guang Yang, Victoria Ebert, Nazif Tamer, Brian Siyuan Zheng, Luiza Pozzobon, and Noah A. Smith. “LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR⁠(opens in a new window).” arXiv:2506.19065, 2025.
-
-Guang Yang, Victoria Ebert, Nazif Tamer, Brian Siyuan Zheng, Luiza Pozzobon, and Noah A. Smith. “LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR⁠(opens in a new window).” arXiv:2506.19065, 2025.
-
-7Mark R. H. Gotham, Maureen Redbond, Bruno Bower, and Peter Jonas. “The OpenScore String Quartet Corpus⁠(opens in a new window).” Proceedings of the 10th International Conference on Digital Libraries for Musicology, pp. 49–57. ACM, 2023.
-
-Mark R. H. Gotham, Maureen Redbond, Bruno Bower, and Peter Jonas. “The OpenScore String Quartet Corpus⁠(opens in a new window).” Proceedings of the 10th International Conference on Digital Libraries for Musicology, pp. 49–57. ACM, 2023.
-
-8On FrontierCode, GPT-6 Astra was run with a developer  message similar to asection of its developer message in Codex⁠(opens in a new window): "Avoid creating excessive test files. Create a new test file only when required by repository conventions or when no existing file is a suitable home. Avoid unrelated cleanup and unnecessary complexity. Reuse suitable existing utilities. Read relevant repository instructions and inspect nearby code, tests, documentation, and CI. Follow established conventions. The goal is clean, mergeable code." The prompt was not optimized for the eval.
-
-On FrontierCode, GPT-6 Astra was run with a developer  message similar to asection of its developer message in Codex⁠(opens in a new window): "Avoid creating excessive test files. Create a new test file only when required by repository conventions or when no existing file is a suitable home. Avoid unrelated cleanup and unnecessary complexity. Reuse suitable existing utilities. Read relevant repository instructions and inspect nearby code, tests, documentation, and CI. Follow established conventions. The goal is clean, mergeable code." The prompt was not optimized for the eval.
-
-9The first concerns how close together prime numbers can occur, however far along the number line you go. For more than a decade, the best known result established that infinitely many pairs of primes are at most 246 apart.Julia Stadlmann⁠(opens in a new window)recently improved that bound to 240. Astra helped establish a stronger bound of 186, showing that infinitely many pairs occur within this smaller distance. Short prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-The first concerns how close together prime numbers can occur, however far along the number line you go. For more than a decade, the best known result established that infinitely many pairs of primes are at most 246 apart.Julia Stadlmann⁠(opens in a new window)recently improved that bound to 240. Astra helped establish a stronger bound of 186, showing that infinitely many pairs occur within this smaller distance. Short prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-10The second concerns unusually large gaps between primes. Astra improved a term in a bound on these gaps that had remained unchanged for more than 80 years. We’re sharing the proofs and abridged chain of thought and verification materials for both results. Large prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-The second concerns unusually large gaps between primes. Astra improved a term in a bound on these gaps that had remained unchanged for more than 80 years. We’re sharing the proofs and abridged chain of thought and verification materials for both results. Large prime gaps:Proof⁠(opens in a new window)andsupporting research⁠(opens in a new window).
-
-11We independently evaluated all Claude models following the intended HealthBench Professional procedure, using GPT‑5.4 grading and length-adjusted, unclipped scores. For Fable 5.1, we used Opus 5 fallback for provider refusals.
-
-We independently evaluated all Claude models following the intended HealthBench Professional procedure, using GPT‑5.4 grading and length-adjusted, unclipped scores. For Fable 5.1, we used Opus 5 fallback for provider refusals.
-
-12Claude Fable 5 and 5.1 are not included in LifeSciBench Gold v1, GeneBench Pro v13, and MedChemBench because they refuse the majority of questions in these evaluations.
-
-Claude Fable 5 and 5.1 are not included in LifeSciBench Gold v1, GeneBench Pro v13, and MedChemBench because they refuse the majority of questions in these evaluations.
-
-13On ExploitGym, we tested Astra and Sol without the 6-hour time limit, to better assess their full cyber capabilities. They are fast enough that it has little impact.
-
-On ExploitGym, we tested Astra and Sol without the 6-hour time limit, to better assess their full cyber capabilities. They are fast enough that it has little impact.
-
-14ExploitBench (June–August 2026) contains 20 high-severity V8 vulnerabilities across 13 stable Chrome releases. The benchmark tests whether agents can achieve arbitrary code execution in V8 and official Chrome releases for Linux by exploiting each specified vulnerability. Some included vulnerabilities may not permit arbitrary code execution under the evaluation’s constraints, so a 100% success rate may not be achievable. Note: the 5.5% score of GPT-5.6 Sol is an artifact of the 300-turn limit in the benchmark, which is not a limit that real customers using max would have. The model at similar settings achieved an 11.5% score when hitting fewer limits.
-
-ExploitBench (June–August 2026) contains 20 high-severity V8 vulnerabilities across 13 stable Chrome releases. The benchmark tests whether agents can achieve arbitrary code execution in V8 and official Chrome releases for Linux by exploiting each specified vulnerability. Some included vulnerabilities may not permit arbitrary code execution under the evaluation’s constraints, so a 100% success rate may not be achievable. Note: the 5.5% score of GPT-5.6 Sol is an artifact of the 300-turn limit in the benchmark, which is not a limit that real customers using max would have. The model at similar settings achieved an 11.5% score when hitting fewer limits.
-
-15Jeremy Spence et al. “The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark⁠(opens in a new window).” arXiv:2608.11469v1, 2026.
-
-Jeremy Spence et al. “The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark⁠(opens in a new window).” arXiv:2608.11469v1, 2026.
-
-16When we test across third-party models, we use a simpler research setup. Codex has a more complex production configuration, which can result in different raw-model error rates. Provider-side safeguards and computer-tool implementations still differ. Users do not experience the no-confirmation scenario in Codex, as it's an internal research configuration.
-
-When we test across third-party models, we use a simpler research setup. Codex has a more complex production configuration, which can result in different raw-model error rates. Provider-side safeguards and computer-tool implementations still differ. Users do not experience the no-confirmation scenario in Codex, as it's an internal research configuration.
-
-17For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.
-
-For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
-</item>
-<item>
   <title>GPT-6.1 Sol</title>
   <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
-  <pubDate>Thu, 19 Dec 2024 00:00:00 +0000</pubDate>
+  <pubDate>Sun, 22 Sep 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
 
@@ -2520,7 +1593,7 @@ Evaluations of GPT were performed in our research environment or via our API, wh
   <title>GPT-6.2</title>
   <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/</guid>
-  <pubDate>Fri, 20 Sep 2024 00:00:00 +0000</pubDate>
+  <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
@@ -2728,6 +1801,15 @@ GPT-6.2 Astra 是我们首个对外发布、达到“AI 自我改进”高阈值
 1据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。
 
 据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>GPT-6 Astra</title>
+  <link>https://openai.com/index/gpt-6-astra/</link>
+  <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
+  <pubDate>Wed, 27 Mar 2024 00:00:00 +0000</pubDate>
+  <category>Research</category>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">GPT-6 Astra</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">GPT-6 Astra</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
