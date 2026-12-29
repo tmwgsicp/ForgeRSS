@@ -5,7 +5,7 @@
 <link>https://openai.com/news/research/?limit=100</link>
 <description>Latest research news and updates from OpenAI</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 14:40:13 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:11:30 +0000</lastBuildDate>
 <generator>ForgeRSS</generator>
 <atom:link href="https://openai.com/news/research/?limit=100" rel="self" type="application/rss+xml"/>
 <image>
@@ -19,8 +19,308 @@
   <guid isPermaLink="false">https://openai.com/index/animating-worlds/</guid>
   <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Animating worlds</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/animating-worlds/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Animating worlds</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/animating-worlds/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">What you are about to see was created by humans using one of our Voyager models.
+
+A deeper preview of how artists can use AI to create and refine fully editable animations.
+
+We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible ...</p><div style="font-size:16px;line-height:1.8;color:#333">What you are about to see was created by humans using one of our Voyager models.
+
+A deeper preview of how artists can use AI to create and refine fully editable animations.
+
+We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.
+
+ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities.
+
+One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep.
+
+The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement.
+
+Turn on JavaScript to explore the film gallery.
+
+Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions.
+
+The same underlying 3D world can be adapted for other creative projects.In game development⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story.
+
+The film couldn’t load.
+
+Carry a red scarf from a market stall to a mountain goat’s horns.
+
+Carry a red scarf from a market stall to a mountain goat’s horns.
+
+Drapescarf/costume.py26def draw(s,times):27p,q=map(cloth,times)28n,m=normals(p),normals(q)29s.mesh(p,TRI,mat,end=q,normal=n,normal_end=m,uv=UV)
+
+Camerashot.py208def eye(t):210at=_boom(t)211az,el=np.radians(_head(t))215focal=_zoom(t) / 36.
+
+Ikat patternscarf/costume.py9def scarf(s):10color,feature=ikat.swatch()
+
+GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation.
+
+The film couldn’t load.
+
+Follow a handrail down to a city beneath the ice.
+
+Follow a handrail down to a city beneath the ice.
+
+Handrailsshot/rail.cpp440barrier(r,in);441barrier(r,out);
+
+Platformshot/station.cpp395Station kit(s);396kit.build(Build(a),portSign(s));397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));
+
+Cameracamera.py196lens=zoom_at(t) * breathing200return Camera(track(t),rotation,201lens=lens,aperture=lens/5.,inv_focus=focus)
+
+Ice wallsshot/ice.cpp15return scene.add(Material{16.inside=Medium::ice,.shader=Shader::wall17});
+
+GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window.
+
+The film couldn’t load.
+
+Start with a drop of dew and pull back to reveal a city in the clouds.
+
+Start with a drop of dew and pull back to reveal a city in the clouds.
+
+Leaf bladedew/macro.py27hem.tailor(leaf,mark)28v=Varnish(leaf,mark)29p,rel,n,tris=blade.mesh(leaf)
+
+Focusworld/glide.py117def camera(t):119D=focus(t)123return Camera.lens(position(t),basis,mm=mm,focus=1/D,fstop=mm/aperture)
+
+Dropletdew/skin.py202M=poise.matrix(poise.times)203for i,s in enumerate(take):204s.place(B,f'meniscus{i}',M,poise.times)
+
+To capture the moment a raindrop breaks free, the model simulated gravity and surface tension at a resolution of 0.14 millimeters, even accounting for how the wind impacts the leaf’s bend.
+
+The film couldn’t load.
+
+Give two birds a place to nest inside a rusting machine.
+
+Give two birds a place to nest inside a rusting machine.
+
+Housingrefuge/mech/collar.py80# The cassette. Hard plane underneath to mount to84case=g.plate(body,.171,.019,rounding=.038,pitch=.060)
+
+Fastenerrefuge/mech/collar.py128foot.add(g.lathe(shoulder,rounding=.0008,segments=38),'ore')129foot.bolts([[0,0,.039]],.026,"zinc")
+
+Raindroprefuge/rain.py23Bolt=np.array([-.61755,-.89157,.5585])84def _center(h,x,y):85return Bolt + np.array([x,y,-h])*.001
+
+GPT‑Ada was able to visualize the nesting material across four types of simulated fibers, each with its own stiffness and air resistance.
+
+The film couldn’t load.
+
+Send a space station falling through Jupiter’s clouds.
+
+Send a space station falling through Jupiter’s clouds.
+
+Station wheelfall/station.py35b=Builder(stock)36b.install(wheel.ring)37self.hoop=b.group()
+
+Spokesfall/station.py39b=Builder(stock)40b.install(hub.rotor)41self.spokes=bend.spokes(b.group())
+
+Sailsfall/station.py68self.chassis.add(g,t0,t1)69for i in range(3):70g.place(self.sails.wing(i,t0,t1))
+
+Atmospherefall/production.py80self.station=station.Station()82self.planet=atmos.create(device,quality.bake,palette.air,palette.pigments)
+
+GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. The model also calculated the sail’s speed and spin at the instant it broke loose, simulating how it would tumble.
+
+Making a scene your own
+
+Artists can go back and forth with GPT‑Ada as a scene takes shape, input their visual designs, describing what they have in mind, reviewing the results, and refining individual details through follow-up prompts.
+
+In one animation, we asked GPT‑Ada to imagine the world from a dinosaur’s point of view. From there, we explored changes to the lighting, weather, camera angles, and even the dinosaur’s appearance. Artists can keep refining the same scene through conversation or take over and edit it by hand.
+
+Light the valley at sunset.
+
+Fill the valley with trees.
+
+Bring in a rainstorm.
+
+Sweep red dust across the dunes.
+
+Add snow and a feathered crest.
+
+Add copper spines to the crest.
+
+Give the dinosaur three horns.
+
+Give it a curved horn and a frill.
+
+Paint the markings blue.
+
+Make the dinosaur mechanical.
+
+Salt approaches Bell as the landscape changes. Salt becomes a Triceratops, grows a single curved horn and finally appears as a machine.
+
+Light the valley at sunset.
+
+Fill the valley with trees.
+
+Bring in a rainstorm.
+
+Sweep red dust across the dunes.
+
+Add snow and a feathered crest.
+
+Add copper spines to the crest.
+
+Give the dinosaur three horns.
+
+Give it a curved horn and a frill.
+
+Paint the markings blue.
+
+Make the dinosaur mechanical.
+
+The same ability to reason about what’s happening in a scene extends to sound, helping match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand.
+
+Animators have helped shape this research from the beginning, showing us where our models are useful and where they fall short.
+
+As we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.
+
+We’re continuing that work with partners interested in exploring and shaping these capabilities with us throughOpenAI Voyager⁠. If you’re interested in exploring how our latest models could support your work in animation and film,we’d love to hear from you⁠.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/animating-worlds/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">What you are about to see was created by humans using one of our Voyager models.
+
+A deeper preview of how artists can use AI to create and refine fully editable animations.
+
+We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible ...</p><div style="font-size:16px;line-height:1.8;color:#333">What you are about to see was created by humans using one of our Voyager models.
+
+A deeper preview of how artists can use AI to create and refine fully editable animations.
+
+We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.
+
+ThroughOpenAI Voyager⁠, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities.
+
+One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep.
+
+The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement.
+
+Turn on JavaScript to explore the film gallery.
+
+Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions.
+
+The same underlying 3D world can be adapted for other creative projects.In game development⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story.
+
+The film couldn’t load.
+
+Carry a red scarf from a market stall to a mountain goat’s horns.
+
+Carry a red scarf from a market stall to a mountain goat’s horns.
+
+Drapescarf/costume.py26def draw(s,times):27p,q=map(cloth,times)28n,m=normals(p),normals(q)29s.mesh(p,TRI,mat,end=q,normal=n,normal_end=m,uv=UV)
+
+Camerashot.py208def eye(t):210at=_boom(t)211az,el=np.radians(_head(t))215focal=_zoom(t) / 36.
+
+Ikat patternscarf/costume.py9def scarf(s):10color,feature=ikat.swatch()
+
+GPT‑Ada choreographed the forces acting on the scarf, and the physics simulation worked out how the fabric would respond throughout its journey. Even the moment it catches on the goat’s horns happens within that same continuous simulation.
+
+The film couldn’t load.
+
+Follow a handrail down to a city beneath the ice.
+
+Follow a handrail down to a city beneath the ice.
+
+Handrailsshot/rail.cpp440barrier(r,in);441barrier(r,out);
+
+Platformshot/station.cpp395Station kit(s);396kit.build(Build(a),portSign(s));397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));
+
+Cameracamera.py196lens=zoom_at(t) * breathing200return Camera(track(t),rotation,201lens=lens,aperture=lens/5.,inv_focus=focus)
+
+Ice wallsshot/ice.cpp15return scene.add(Material{16.inside=Medium::ice,.shader=Shader::wall17});
+
+GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. It also traced how light bends and reflects at both surfaces of a glass window.
+
+The film couldn’t load.
+
+Start with a drop of dew and pull back to reveal a city in the clouds.
+
+Start with a drop of dew and pull back to reveal a city in the clouds.
+
+Leaf bladedew/macro.py27hem.tailor(leaf,mark)28v=Varnish(leaf,mark)29p,rel,n,tris=blade.mesh(leaf)
+
+Focusworld/glide.py117def camera(t):119D=focus(t)123return Camera.lens(position(t),basis,mm=mm,focus=1/D,fstop=mm/aperture)
+
+Dropletdew/skin.py202M=poise.matrix(poise.times)203for i,s in enumerate(take):204s.place(B,f'meniscus{i}',M,poise.times)
+
+To capture the moment a raindrop breaks free, the model simulated gravity and surface tension at a resolution of 0.14 millimeters, even accounting for how the wind impacts the leaf’s bend.
+
+The film couldn’t load.
+
+Give two birds a place to nest inside a rusting machine.
+
+Give two birds a place to nest inside a rusting machine.
+
+Housingrefuge/mech/collar.py80# The cassette. Hard plane underneath to mount to84case=g.plate(body,.171,.019,rounding=.038,pitch=.060)
+
+Fastenerrefuge/mech/collar.py128foot.add(g.lathe(shoulder,rounding=.0008,segments=38),'ore')129foot.bolts([[0,0,.039]],.026,"zinc")
+
+Raindroprefuge/rain.py23Bolt=np.array([-.61755,-.89157,.5585])84def _center(h,x,y):85return Bolt + np.array([x,y,-h])*.001
+
+GPT‑Ada was able to visualize the nesting material across four types of simulated fibers, each with its own stiffness and air resistance.
+
+The film couldn’t load.
+
+Send a space station falling through Jupiter’s clouds.
+
+Send a space station falling through Jupiter’s clouds.
+
+Station wheelfall/station.py35b=Builder(stock)36b.install(wheel.ring)37self.hoop=b.group()
+
+Spokesfall/station.py39b=Builder(stock)40b.install(hub.rotor)41self.spokes=bend.spokes(b.group())
+
+Sailsfall/station.py68self.chassis.add(g,t0,t1)69for i in range(3):70g.place(self.sails.wing(i,t0,t1))
+
+Atmospherefall/production.py80self.station=station.Station()82self.planet=atmos.create(device,quality.bake,palette.air,palette.pigments)
+
+GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. The model also calculated the sail’s speed and spin at the instant it broke loose, simulating how it would tumble.
+
+Making a scene your own
+
+Artists can go back and forth with GPT‑Ada as a scene takes shape, input their visual designs, describing what they have in mind, reviewing the results, and refining individual details through follow-up prompts.
+
+In one animation, we asked GPT‑Ada to imagine the world from a dinosaur’s point of view. From there, we explored changes to the lighting, weather, camera angles, and even the dinosaur’s appearance. Artists can keep refining the same scene through conversation or take over and edit it by hand.
+
+Light the valley at sunset.
+
+Fill the valley with trees.
+
+Bring in a rainstorm.
+
+Sweep red dust across the dunes.
+
+Add snow and a feathered crest.
+
+Add copper spines to the crest.
+
+Give the dinosaur three horns.
+
+Give it a curved horn and a frill.
+
+Paint the markings blue.
+
+Make the dinosaur mechanical.
+
+Salt approaches Bell as the landscape changes. Salt becomes a Triceratops, grows a single curved horn and finally appears as a machine.
+
+Light the valley at sunset.
+
+Fill the valley with trees.
+
+Bring in a rainstorm.
+
+Sweep red dust across the dunes.
+
+Add snow and a feathered crest.
+
+Add copper spines to the crest.
+
+Give the dinosaur three horns.
+
+Give it a curved horn and a frill.
+
+Paint the markings blue.
+
+Make the dinosaur mechanical.
+
+The same ability to reason about what’s happening in a scene extends to sound, helping match sound effects to the action on screen, down to the timing and physics of each movement. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand.
+
+Animators have helped shape this research from the beginning, showing us where our models are useful and where they fall short.
+
+As we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.
+
+We’re continuing that work with partners interested in exploring and shaping these capabilities with us throughOpenAI Voyager⁠. If you’re interested in exploring how our latest models could support your work in animation and film,we’d love to hear from you⁠.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/animating-worlds/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>Introducing OpenAI VoyagerRelease</title>
@@ -633,8 +933,240 @@ If your studio would like to try these models in Codex,register your interest in
   <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2/</guid>
   <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Introducing GPT-Live-1.2 with full-duplex videoRelease</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-live-1-2/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Introducing GPT-Live-1.2 with full-duplex videoRelease</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-live-1-2/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new voice model that can listen, speak, and see—all at the same time
+
+We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.
+
+With GPT‑Live‑1.2,ChatGPT can listen, speak, and see all at oncewith the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point ...</p><div style="font-size:16px;line-height:1.8;color:#333">A new voice model that can listen, speak, and see—all at the same time
+
+We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.
+
+With GPT‑Live‑1.2,ChatGPT can listen, speak, and see all at oncewith the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.
+
+You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.
+
+GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.
+
+Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.
+
+Native full-duplex video
+
+GPT‑Live‑1introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, andseeall at once.
+
+During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time.
+
+Improved intelligence and naturalness
+
+GPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed.
+
+GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks.
+
+GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.
+
+All scores in both tables are percentages. A dash means we don’t report a comparable score.
+
+Show ChatGPT what you see
+
+Live video in ChatGPT enables use cases that weren’t possible with voice alone. ChatGPT can now see the world around you and proactively respond to what it sees in real-time, making it particularly useful for answering questions, solving problems with step-by-step guidance, learning with proactive feedback, and translating written text.
+
+Answer questions about the world around you
+
+ChatGPT can help you follow your curiosity and answer questions about your surroundings. You can point it at a plant you want to identify, a city landmark you want to learn more about, or a parking sign you’re trying to decipher.
+
+To use live video in ChatGPT, start a voice conversation and click the video icon in the top right corner. Once a live video session has started, you can have a conversation with ChatGPT about what your camera sees.
+
+Troubleshoot problems with step-by-step guidance
+
+ChatGPT can also guide you through solving everyday problems, such as troubleshooting a broken dishwasher, replacing a flat tire, or learning a new recipe. Show it what you see, and it can walk you through what to do step-by-step.
+
+Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver.
+
+Translate written text
+
+When traveling somewhere you don’t speak the language, ChatGPT with live video can be particularly helpful with translating restaurant menus, navigating street signage, or explaining museum signs.
+
+Screen sharing lets you talk to ChatGPT about an app, document, or anything else on your phone screen. For example, if you’re exploring a new app or trying to change an unfamiliar phone setting, you can share your screen and have ChatGPT guide you through it as you go.
+
+To share your screen, open the + menu during a voice conversation and select “Share screen.”
+
+Build audio-visual agents with the OpenAI API
+
+GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time. For example, an agent can guide a customer through connecting the right cables on a new router, while a software agent can follow a user’s shared screen and walk them through creating their first dashboard.
+
+For more control over the pace of conversation, developers can also adjust how quickly the model responds with the newspeech_eagernessparameter. Turn it up for faster back-and-forth exchanges, or down to give users more time to pause and think.
+
+Building on our commitment to empower everyone
+
+One of the most meaningful applications of realtime AI models is empowering people with disabilities.Skydive⁠is a recent example of how AI can help those with limited mobility navigate their computers and get things done using only their voice. Similarly, GPT‑Live‑1.2 with live video can help people who are blind or have low vision navigate the world more independently.
+
+Be My Eyes is an app that connects people who are blind or have low vision with sighted volunteers and AI-powered visual assistance. They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.
+
+GPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video. We trained the model to recognize cues from video inputs and take potential risks into account when responding.
+
+We expanded our audio safety evaluations to better reflect everyday conversations, including how the model handles sensitive topics and interacts with teens.
+
+For video, we added video-input safety training and developed new evaluations using both filmed and synthetic footage.
+
+GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. It also outperformed Advanced Voice Mode on our video safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. You can read more about safety testing in theGPT‑Live 1.2 system card⁠(opens in a new window).
+
+Availability & limitations
+
+GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT.
+
+Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. These features are no longer powered by Advanced Voice, which we retired earlier this month.
+
+Developers can build with GPT‑Live‑1.2 in the OpenAI API. See ourdeveloper documentation⁠(opens in a new window)for implementation details and examples.
+
+While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped. We’ll continue to work on improving the live video experience over time.
+
+1. For video, unless otherwise noted, competitor scores are sourced from their respective blog posts or original research papers. We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level.
+
+1. For video, unless otherwise noted, competitor scores are sourced from their respective blog posts or original research papers. We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level.
+
+2. ProactiveVideoQA, Charades, and RepCount-A follow the streaming evaluation protocols described by Thinking Machines Lab.
+
+2. ProactiveVideoQA, Charades, and RepCount-A follow the streaming evaluation protocols described by Thinking Machines Lab.
+
+3. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA. On the same subset, GPT-Live-1.2 scores 50.6%.
+
+3. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA. On the same subset, GPT-Live-1.2 scores 50.6%.
+
+4. We adapted AV-SpeakerBench for streaming evaluation by synthesizing speech for the instructions, questions, and answer choices and streaming each video with its original audio.
+
+4. We adapted AV-SpeakerBench for streaming evaluation by synthesizing speech for the instructions, questions, and answer choices and streaming each video with its original audio.
+
+5. For voice, we used published scores fromArtificial Analysis⁠(opens in a new window)andτ-bench⁠(opens in a new window). We ran additional evaluations to fill gaps. An asterisk (*) marks our runs on non-OpenAI models.
+
+5. For voice, we used published scores fromArtificial Analysis⁠(opens in a new window)andτ-bench⁠(opens in a new window). We ran additional evaluations to fill gaps. An asterisk (*) marks our runs on non-OpenAI models.
+
+6. Onτ-Entity⁠(opens in a new window)(pass³), a task passes only if the model captures the correct name, email address or other detail in all three audio conditions.
+
+6. Onτ-Entity⁠(opens in a new window)(pass³), a task passes only if the model captures the correct name, email address or other detail in all three audio conditions.
+
+7. We gaveinterruptions and backchannels⁠(opens in a new window)equal weight.
+
+7. We gaveinterruptions and backchannels⁠(opens in a new window)equal weight.
+
+8. We gaveside conversations and background speech⁠(opens in a new window)equal weight.
+
+8. We gaveside conversations and background speech⁠(opens in a new window)equal weight.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-live-1-2/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new voice model that can listen, speak, and see—all at the same time
+
+We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.
+
+With GPT‑Live‑1.2,ChatGPT can listen, speak, and see all at oncewith the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point ...</p><div style="font-size:16px;line-height:1.8;color:#333">A new voice model that can listen, speak, and see—all at the same time
+
+We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.
+
+With GPT‑Live‑1.2,ChatGPT can listen, speak, and see all at oncewith the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.
+
+You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.
+
+GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.
+
+Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.
+
+Native full-duplex video
+
+GPT‑Live‑1introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, andseeall at once.
+
+During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time.
+
+Improved intelligence and naturalness
+
+GPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed.
+
+GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks.
+
+GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.
+
+All scores in both tables are percentages. A dash means we don’t report a comparable score.
+
+Show ChatGPT what you see
+
+Live video in ChatGPT enables use cases that weren’t possible with voice alone. ChatGPT can now see the world around you and proactively respond to what it sees in real-time, making it particularly useful for answering questions, solving problems with step-by-step guidance, learning with proactive feedback, and translating written text.
+
+Answer questions about the world around you
+
+ChatGPT can help you follow your curiosity and answer questions about your surroundings. You can point it at a plant you want to identify, a city landmark you want to learn more about, or a parking sign you’re trying to decipher.
+
+To use live video in ChatGPT, start a voice conversation and click the video icon in the top right corner. Once a live video session has started, you can have a conversation with ChatGPT about what your camera sees.
+
+Troubleshoot problems with step-by-step guidance
+
+ChatGPT can also guide you through solving everyday problems, such as troubleshooting a broken dishwasher, replacing a flat tire, or learning a new recipe. Show it what you see, and it can walk you through what to do step-by-step.
+
+Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver.
+
+Translate written text
+
+When traveling somewhere you don’t speak the language, ChatGPT with live video can be particularly helpful with translating restaurant menus, navigating street signage, or explaining museum signs.
+
+Screen sharing lets you talk to ChatGPT about an app, document, or anything else on your phone screen. For example, if you’re exploring a new app or trying to change an unfamiliar phone setting, you can share your screen and have ChatGPT guide you through it as you go.
+
+To share your screen, open the + menu during a voice conversation and select “Share screen.”
+
+Build audio-visual agents with the OpenAI API
+
+GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time. For example, an agent can guide a customer through connecting the right cables on a new router, while a software agent can follow a user’s shared screen and walk them through creating their first dashboard.
+
+For more control over the pace of conversation, developers can also adjust how quickly the model responds with the newspeech_eagernessparameter. Turn it up for faster back-and-forth exchanges, or down to give users more time to pause and think.
+
+Building on our commitment to empower everyone
+
+One of the most meaningful applications of realtime AI models is empowering people with disabilities.Skydive⁠is a recent example of how AI can help those with limited mobility navigate their computers and get things done using only their voice. Similarly, GPT‑Live‑1.2 with live video can help people who are blind or have low vision navigate the world more independently.
+
+Be My Eyes is an app that connects people who are blind or have low vision with sighted volunteers and AI-powered visual assistance. They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.
+
+GPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video. We trained the model to recognize cues from video inputs and take potential risks into account when responding.
+
+We expanded our audio safety evaluations to better reflect everyday conversations, including how the model handles sensitive topics and interacts with teens.
+
+For video, we added video-input safety training and developed new evaluations using both filmed and synthetic footage.
+
+GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. It also outperformed Advanced Voice Mode on our video safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. You can read more about safety testing in theGPT‑Live 1.2 system card⁠(opens in a new window).
+
+Availability & limitations
+
+GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT.
+
+Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. These features are no longer powered by Advanced Voice, which we retired earlier this month.
+
+Developers can build with GPT‑Live‑1.2 in the OpenAI API. See ourdeveloper documentation⁠(opens in a new window)for implementation details and examples.
+
+While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped. We’ll continue to work on improving the live video experience over time.
+
+1. For video, unless otherwise noted, competitor scores are sourced from their respective blog posts or original research papers. We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level.
+
+1. For video, unless otherwise noted, competitor scores are sourced from their respective blog posts or original research papers. We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level.
+
+2. ProactiveVideoQA, Charades, and RepCount-A follow the streaming evaluation protocols described by Thinking Machines Lab.
+
+2. ProactiveVideoQA, Charades, and RepCount-A follow the streaming evaluation protocols described by Thinking Machines Lab.
+
+3. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA. On the same subset, GPT-Live-1.2 scores 50.6%.
+
+3. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA. On the same subset, GPT-Live-1.2 scores 50.6%.
+
+4. We adapted AV-SpeakerBench for streaming evaluation by synthesizing speech for the instructions, questions, and answer choices and streaming each video with its original audio.
+
+4. We adapted AV-SpeakerBench for streaming evaluation by synthesizing speech for the instructions, questions, and answer choices and streaming each video with its original audio.
+
+5. For voice, we used published scores fromArtificial Analysis⁠(opens in a new window)andτ-bench⁠(opens in a new window). We ran additional evaluations to fill gaps. An asterisk (*) marks our runs on non-OpenAI models.
+
+5. For voice, we used published scores fromArtificial Analysis⁠(opens in a new window)andτ-bench⁠(opens in a new window). We ran additional evaluations to fill gaps. An asterisk (*) marks our runs on non-OpenAI models.
+
+6. Onτ-Entity⁠(opens in a new window)(pass³), a task passes only if the model captures the correct name, email address or other detail in all three audio conditions.
+
+6. Onτ-Entity⁠(opens in a new window)(pass³), a task passes only if the model captures the correct name, email address or other detail in all three audio conditions.
+
+7. We gaveinterruptions and backchannels⁠(opens in a new window)equal weight.
+
+7. We gaveinterruptions and backchannels⁠(opens in a new window)equal weight.
+
+8. We gaveside conversations and background speech⁠(opens in a new window)equal weight.
+
+8. We gaveside conversations and background speech⁠(opens in a new window)equal weight.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-live-1-2/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>Introducing GPT‑6.3 Astra</title>
@@ -907,159 +1439,367 @@ You can enable persistent mode in your Codex settings.</div><hr style="margin:24
   <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai/</guid>
   <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Reconstructing molecular structures with AI</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Reconstructing molecular structures with AI</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
+
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
+
+Benchmarks are critical to understanding where AI can contribute and where further improvements are ...</p><div style="font-size:16px;line-height:1.8;color:#333">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
+
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
+
+Benchmarks are critical to understanding where AI can contribute and where further improvements are needed.
+
+We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility.
+
+Introducing CryoAnalysisBench
+
+Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding.
+
+In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data.
+
+Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours.
+
+To assess these capabilities systematically, we builtCryoAnalysisBenchwith Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes.
+
+Agentic cryo-EM analysis with GPT‑6.2 Astra
+
+GPT‑6.2 Astra’s density maps (cyan) beside the deposited maps (violet). The 4.16 Å value for MAVS CARD filament is measured against the deposited map at FSC 0.5.
+
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
+
+One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step.
+
+We asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their ability to develop the processing software themselves.
+
+Astra used intermediate results to direct its analysis, making decisions about particle selection, symmetry and refinement. In runs without specialized cryo-EM packages such as RELION, it wrote the software it needed for motion correction, classification and reconstruction. On some datasets, it produced maps that matched the experts’ reported resolution, including the examples shown above. Given density maps and protein sequences, Astra also built atomic models, placing protein chains into the density and checking their geometry.
+
+These results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results.
+
+Inside CryoAnalysisBench
+
+CryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context.
+
+For each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure.
+
+The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement.
+
+The difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex.
+
+We used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase.
+
+On atomic model building, Astra is consistently strong at tracing the backbone and placing residues, from 60 kDa transport proteins to large assemblies such as the 360 kDa catalytic head of ATP synthase, even without access to model-building tools such as Coot. In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85). In some cases, Astra’s model geometry also matched that of an expert-built structure, such as the huntingtin–HAP40 and SPT–ORM1 models which had fewer steric clashes and better overall MolProbity scores than the deposited structures.
+
+Astra did not rely on specialized tools such as RELION or Coot to succeed on CryoAnalysisBench. All the examples above were produced in the standard Codex harness, with no internet access and no specialized tools. On map reconstruction, Astra took about half as long on average when it had no access to specialized tools. It wrote its own GPU-native analysis software, such as GPU-accelerated motion correction, classification and refinement, which often allowed it to reach expert resolution in just a few hours.
+
+In some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable.
+
+Six of GPT‑6.2 Astra’s maps (blue) and the deposited maps (violet), drawn to one scale; each pair is shown from the same view, as in Figure 1. Each panel shows the reward, Astra’s corrected half-map resolution at FSC 0.143, and the deposited resolution.
+
+Astra’s reward and time on 30 map-reconstruction tasks in Codex, with and without RELION installed.
+
+The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task.
+
+Continuing the exponential growth in cryo-EM
+
+Our results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention.
+
+As AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes. This could help researchers understand how these complexes function, how those functions are disrupted in disease and how treatments might restore them.
+
+Total entries released through each year, 2000–2025. Source: RCSB PDB.
+
+The number of structures determined by cryo-EM has grown rapidly following advances in electron microscopes, sample preparation, data collection and processing, which expanded what the method can resolve. AI agents could help sustain and accelerate this growth by reducing the time and effort required to analyze each new dataset.
+
+Astra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
+
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
+
+Benchmarks are critical to understanding where AI can contribute and where further improvements are ...</p><div style="font-size:16px;line-height:1.8;color:#333">Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts.
+
+Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster.
+
+Benchmarks are critical to understanding where AI can contribute and where further improvements are needed.
+
+We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility.
+
+Introducing CryoAnalysisBench
+
+Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding.
+
+In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data.
+
+Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours.
+
+To assess these capabilities systematically, we builtCryoAnalysisBenchwith Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes.
+
+Agentic cryo-EM analysis with GPT‑6.2 Astra
+
+GPT‑6.2 Astra’s density maps (cyan) beside the deposited maps (violet). The 4.16 Å value for MAVS CARD filament is measured against the deposited map at FSC 0.5.
+
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
+
+One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step.
+
+We asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their ability to develop the processing software themselves.
+
+Astra used intermediate results to direct its analysis, making decisions about particle selection, symmetry and refinement. In runs without specialized cryo-EM packages such as RELION, it wrote the software it needed for motion correction, classification and reconstruction. On some datasets, it produced maps that matched the experts’ reported resolution, including the examples shown above. Given density maps and protein sequences, Astra also built atomic models, placing protein chains into the density and checking their geometry.
+
+These results suggest that GPT models can reason directly over raw cryo-EM data. As AI agents continue to improve at cryo-EM processing, they could take on much of the time-consuming analysis for researchers, from implementing processing methods to interpreting intermediate results.
+
+Inside CryoAnalysisBench
+
+CryoAnalysisBench assesses AI agents on 100 tasks across a diverse set of molecular complexes. These cover map reconstruction, model building, local resolution improvement and the end-to-end workflow from raw movies to an atomic model. Agents have access to scientific computing libraries, with or without specialized cryo-EM software such as RELION, along with varying amounts of scientific context.
+
+For each task, an agent is given an instruction, data, and a set of scientific tools. It is launched in an isolated container with no internet access, where it performs the task autonomously. The agent’s outputs are graded against an expert-produced structure.
+
+The three charts group the same 100 tasks by workflow, symmetry, and type of complex. Fifty tasks test map reconstruction, 30 test model building from a density map, 10 cover the full workflow from raw movies to an atomic model, and 10 test local resolution improvement.
+
+The difficulty of cryo-EM workflows can vary enormously and depends on many properties of the complex, including its size, symmetry and conformational heterogeneity. Accordingly, CryoAnalysisBench contains a very diverse set of complexes. The benchmark spans every class of point-group symmetry, and the complexes range in mass from 40 kDa to 3.4 MDa, plus an entire adenovirus particle. CryoAnalysisBench contains membrane proteins, viruses, ribosomes, amyloid fibrils and many other types of complex.
+
+We used CryoAnalysisBench to evaluate how well GPT‑6.2 Astra could reconstruct density maps and build atomic models across a diverse set of molecular complexes. On three standard specimens, Astra’s corrected half-map resolutions were within 0.1 Å of the deposited resolutions. It reached 1.50 Å for apoferritin, 1.76 Å for β-galactosidase and 2.03 Å for the 20S proteasome. Astra also reconstructed more challenging targets, reaching 3.17 Å for the 150 kDa influenza hemagglutinin trimer and 3.09 Å for the 110 kDa nitrite reductase.
+
+On atomic model building, Astra is consistently strong at tracing the backbone and placing residues, from 60 kDa transport proteins to large assemblies such as the 360 kDa catalytic head of ATP synthase, even without access to model-building tools such as Coot. In over 80% of the complexes, its backbone closely matched the deposited structure (Cα lDDT of at least 0.85). In some cases, Astra’s model geometry also matched that of an expert-built structure, such as the huntingtin–HAP40 and SPT–ORM1 models which had fewer steric clashes and better overall MolProbity scores than the deposited structures.
+
+Astra did not rely on specialized tools such as RELION or Coot to succeed on CryoAnalysisBench. All the examples above were produced in the standard Codex harness, with no internet access and no specialized tools. On map reconstruction, Astra took about half as long on average when it had no access to specialized tools. It wrote its own GPU-native analysis software, such as GPU-accelerated motion correction, classification and refinement, which often allowed it to reach expert resolution in just a few hours.
+
+In some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable.
+
+Six of GPT‑6.2 Astra’s maps (blue) and the deposited maps (violet), drawn to one scale; each pair is shown from the same view, as in Figure 1. Each panel shows the reward, Astra’s corrected half-map resolution at FSC 0.143, and the deposited resolution.
+
+Astra’s reward and time on 30 map-reconstruction tasks in Codex, with and without RELION installed.
+
+The half-map resolution of GPT‑6.2 Astra’s and GPT‑6.2 Sol’s maps in Codex without RELION against the experts’ resolution on each map task.
+
+Continuing the exponential growth in cryo-EM
+
+Our results suggest that frontier AI agents are approaching practical utility in cryo-EM. Astra can carry out complex analysis workflows, make decisions based on intermediate results and develop its own processing software. Although Astra has mainly shown expert-level performance on easier complexes, these capabilities point toward a future in which scientists can delegate more of the analysis that currently requires sustained expert attention.
+
+As AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes. This could help researchers understand how these complexes function, how those functions are disrupted in disease and how treatments might restore them.
+
+Total entries released through each year, 2000–2025. Source: RCSB PDB.
+
+The number of structures determined by cryo-EM has grown rapidly following advances in electron microscopes, sample preparation, data collection and processing, which expanded what the method can resolve. AI agents could help sustain and accelerate this growth by reducing the time and effort required to analyze each new dataset.
+
+Astra’s ability to develop its own processing software suggests that AI agents could also contribute to improving the methods scientists use. Together with continued experimental progress, faster and more reliable analysis could allow scientists to turn far more experimental data into structural knowledge, expanding the scale of structural biology.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
-  <title>GPT-6.1 Sol</title>
-  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
-  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
-  <pubDate>Sat, 16 Nov 2024 00:00:00 +0000</pubDate>
+  <title>GPT-6.2</title>
+  <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
+  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/</guid>
+  <pubDate>Wed, 16 Oct 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-GPT-6AstraOur most intelligent model for the
-best results.input$10.00output$50.00cached input$1.00
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-Our most intelligent model for the
-best results.
+我们认为，GPT-6.2 Astra...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-Near-Astra intelligence for a fifth of the price.
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-GPT-6LunaFast and efficient everyday work
-at scale.input$0.10output$0.50cached input$0.01
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-Fast and efficient everyday work
-at scale.
+我们认为，GPT-6.2 Astra 是全球最适合科学家使用的模型。 它在 Terminal-Bench-Science 0.1 上创下新高，该基准测试评估模型在终端中开展科学工作的能力。 GPT-6.2 Astra 的得分比 GPT-6 Astra 高 9 个百分点，成本却不到其三分之一。 它还在 Vals 科学指数上创下新高，该评估要求模型解读真实生物数据，并通过实验推断模拟系统的运行方式。
 
-A more capable Sol across tasks
+在 API 中，GPT‑6.2 Astra 的输入和输出 Token 价格比 GPT‑6 Astra 低 20%，缓存输入价格则降低 60%（每百万 Token 的输入价格为 8 美元，缓存输入为 0.40 美元，输出为 40 美元）。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的 API Token 定价。 在多项基准测试中，两款模型的表现都接近或超越其他领先模型，而单项任务的成本仅为后者的一小部分。
 
-GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+GPT-6.2 Sol：我们日常工作的首选模型
 
-OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+相比 GPT‑6.1 Sol，GPT‑6.2 Sol 更智能、更高效，让你在同一付费套餐下完成更多任务。 它能高效完成多步骤智能体工作流，文笔清晰自然，协作起来也得心应手。 OpenAI 的许多员工都将它作为处理技术和非技术任务的默认模型。
 
-InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+在 Cognition 的 FrontierCode 2.0 中，GPT‑6.2 Sol 与 GPT‑6.2 Astra 的得分相差不到 0.5 分，成本约为其五分之一（两者均设为 Max）。
 
-OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+FrontierCode 2.0 评估对真实代码库的修改是否符合维护者的合并标准。
 
-InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+凭借速度和智能表现，它也非常适合处理工作之外人们寻求 AI 帮助的重要事务。 在我们最近发布、用于衡量高难度日常任务表现的LifeVal⁠评估中，GPT‑6.2 Sol 的得分高于 GPT‑6 Astra，成本约为其七分之一。
 
-OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+LifeVal 测试模型根据个人需求处理日常任务的能力，例如搬家后筛选幼儿园、寻找符合家庭预算和通勤需求的住房，或为刚确诊、仍在适应病情的父亲或母亲规划膳食。
 
-InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+我们训练 GPT‑6.2 Astra，使其能够制作更清晰、设计更精良的幻灯片、电子表格和文档，更贴合法律、销售、金融和会计等领域专业人士的工作惯例。 它的文字更直接、更具体，泛泛而谈的结论和冗余内容更少。
 
-GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+Harvey LAB‑AA v1.1 通过法律任务，测试模型能否从源文档中找到相关事实，按照详细的任务要求加以运用，并生成准确且满足所有要求的交付成果。 GPT‑6.2 Astra 创下了新的最佳水平，通过率超过 Claude Fable 5.2 的两倍，成本约为其六分之一。面向法律事务的 Astra⁠是我们为律师定制的 GPT-6.2 Astra 配置，在这项基准测试中的得分更高。
 
-InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+Harvey LAB‑AA 测试合同条款审查等法律工作。其主要评分指标仅在交付成果满足全部评分标准且不含实质性幻觉时才予以计分。
 
-OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+我们的内部基准测试 GDPval v2 是GDPval⁠的新一代版本，用于评估咨询、金融和设计等领域真实项目中复杂、长流程的工作流。 GPT‑6.2 Astra 在我们测试的模型中表现领先，得分比 GPT‑6 Astra 高出 6.2 个百分点，同时输出 Token 用量减少了 22%。 GPT‑6.2 Sol 的得分比 GPT‑6.1 Sol 提高了 5.3 个百分点。
 
-GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+GDPval v2 包含来自金融、数据科学、生物技术和市场营销等领域真实项目的长流程知识工作任务。
 
-InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+构建估值工作簿或撰写投资备忘录，首先需要从源文件中找到相关数据，并理清它们之间的关系。 Artificial Analysis 的 AA‑AnalystAgent 使用真实电子表格和报告来测试这项工作。 在其中一项任务中，模型需要根据加利福尼亚州 Medicaid 的支出报告，计算该计划在医疗转运方面的支出。 GPT‑6.2 Astra 创下新高：有 62.5% 的问题在全部五次独立尝试中均得到正确回答。
 
-GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+在幻灯片设计和遵循幻灯片模板方面，GPT‑6.2 Astra 是我们迄今最出色的模型，无论提供的是原始文件，还是仅仅一张截图。 它能够匹配布局、配色和排版，精确到字号，并将模板的写作风格延续到新幻灯片中。 早期测试者发现，这些演示文稿只需较少修改就更容易直接使用，因为标题开门见山地指出核心结论，正文简明扼要，聚焦读者需要的细节。
 
-This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+我们评估了 GPT-6.2 Astra 将密集信息转化为易读简报和信息图的能力，受众同时涵盖技术与非技术人员。 示例包括交易简报和智能体工作流示意图。
 
-We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+GPT-6.2 Astra 生成的文档相比 GPT-6 Astra 有了显著提升。 文字和图表让简报重点更易于把握，示意图则通过展示各部分如何协同工作，让复杂系统变得清晰易懂。
 
-Deploying GPT-6.1 Sol safely
+在我们的智能体评估中，GPT-6.2 Astra 处理复杂法律智能体任务时，Token 用量比 GPT-6.1 Sol 少 62%。 Astra 在法律研究方面表现最强：我们测试的 10 项研究任务涵盖税务、并购和诉讼，其中 8 项的得分高于其他模型。
 
-GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+GPT-6.2 Astra 相比 GPT-6 Astra 有了显著进步：在我们的评估中，它完成的 Legal Agent Benchmark 任务数量超过后者的 3 倍，输出 Token 用量却减少了 34.5%。 在内部备忘录起草任务中，GPT-6.2 Astra 发现了更多客户立场中的薄弱之处，起草的诉讼文书中也更少出现不必要的让步。
 
-GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+在 ClickUp Brain 于工作空间内构建的应用、仪表板和幻灯片上，GPT-6.2 Astra 在盲测中略胜我们的生产模型。 更突出的是它实现这一结果的方式：Token 用量减少约 40%，审阅轮次减少 30%。
 
-The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+GPT‑6.2 Astra 的计算机操作更加精准，能在 CAD 和仿真工具中细化到单个零件及其连接关系。 工程师可以利用这些细节检查组件的配合情况，观察机构运动时载荷会转移到哪些部位，并在制作原型前测试修改方案。
 
-This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
+我们要求 GPT‑6.2 Astra 将汽车在山路上行驶时的底盘动力学过程可视化。 Astra 创建了 3D 模型，编写 Python 求解器来模拟轮胎与悬架之间复杂的动力学关系，再用 Blender 将结果制作成动画。 这让工程师能够快速测试新设计，并持续提高仿真精度。
 
-Pricing and availability
+GPT‑6.2 Astra 可以逐个零件地为机械系统建模，让工程师能够展示其装配过程，并测试设计变化如何影响系统的运行表现。
 
-GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
+我们的团队使用 GPT‑6.2 Astra，将芝加哥滨海城双塔的扇贝形阳台转化为一盏灯的设计。 视频展示了从参考照片、CAD 设计修改，到手工组装成实体灯具的全过程。 你可以使用 GPT-6.2 Astra 生成的网站，制作属于自己的纸灯。
 
-Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+GPT‑6.2 Astra 将更强的视觉推理能力带入网页设计，选用赋予每个网站独特外观的布局和图像，并围绕网站的实际目标构建各个元素。
 
-We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+视觉推理和计算机操作能力的这些提升，也延伸到了 3D 设计领域。 GPT‑6.2 Astra 和 Sol 可以将书面需求转化为浏览器中的交互体验，既能制作可玩的弹球台，也能重建可从不同角度探索的罗马斗兽场。 在 Artificial Analysis 的 AA‑3D 评估中，人类评审会在不知道模型身份的情况下，体验根据同一提示词构建的两个作品，并投票选出更喜欢的一个。 GPT‑6.2 Astra 以 1,318 的 Elo 评分位居第一，其后是 1,271 分的 Claude Fable 5.2 和 1,259 分的 GPT‑6.2 Sol。
 
-We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+GPT-6.2 Astra 为创意工作带来了巨大飞跃。 它让 Higgsfield Miracle 成为现实，支持像素级精度的实时视频编辑，让创作者拥有极致的创作控制力。 在我们的内部 3D 生成评估中，它在 73% 的案例中一次就达到了目标效果，而 GPT-6 Astra 需要三次或更多轮迭代。 这为我们的创意团队节省了大量时间，也让完全由智能体执行的工作流更加高效。
 
-GPT-6AstraOur most intelligent model for the
-best results.input$10.00output$50.00cached input$1.00
+GPT‑6.2 Astra 在任务执行方式上有了更好的判断力，能够根据工作流选择合适的工具和投入程度，并判断何时应使用插件、何时应直接操作计算机。
 
-Our most intelligent model for the
-best results.
+在编程方面，GPT-6.2 Astra 更擅长在现有代码库中实现和测试复杂改动。 早期测试者反馈，它的代码风格更简洁，测试更有针对性，需要的修改轮次也更少。
 
-GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+GPT‑6.2 Astra 和 GPT-6.2 Sol 的网络安全能力再次实现显著跃升。 它们能更有效地发现和利用漏洞，编写更安全的代码，生成更好的补丁，并在多项评估中大幅提升 Token 使用效率。 与GPT‑6 Astra⁠一样，6.2 Astra 和 Sol 的网络安全能力均已达到我们准备框架⁠规定的“关键”(Critical) 级阈值。
 
-Near-Astra intelligence for a fifth of the price.
+鉴于 GPT‑6.2 Astra 和 Sol 的能力有所提升，我们在推出这两个模型时，针对风险较高的网络安全辅助任务采取了更严格的安全防护措施。 这些防护措施降低了滥用风险，但也限制了部分合法的漏洞研究和安全测试工作流。 目前，网络防御方可通过OpenAI Daybreak⁠在 Daybreak Blue 上使用 GPT‑6 Sol，该模型较少拒绝网络安全请求。参与 Daybreak Blue Alpha 测试的防御方还可使用 GPT‑6 Astra。Daybreak Red 则提供GPT‑6 Cyber⁠，供防御方开展经授权的高级安全测试。 我们将努力把 GPT‑6.2 模型引入 Daybreak。
 
-GPT-6LunaFast and efficient everyday work
-at scale.input$0.10output$0.50cached input$0.01
+下面重点展示关键基准测试结果，测试采用内部配置，并关闭了网络安全防护措施和分类器。 完整结果和方法详见配套系统卡⁠（在新窗口中打开）。
 
-Fast and efficient everyday work
-at scale.
+开发者越来越依赖编程智能体编写生产软件，与此同时，能力更强的智能体也降低了发现和利用漏洞的门槛。PHP2Shell⁠（在新窗口中打开）展示了 AI 如何帮助研究人员发现严重漏洞。 在 GPT‑6.2 Astra 和 Sol 中，我们将防御能力作为核心重点，引入新的训练信号，帮助开发者预防和修复这些漏洞 — 从一开始就编写安全代码，并生成保留预期行为的补丁。
 
-A more capable Sol across tasks
+我们采用迄今最强的安全防护措施来部署 GPT-6.2 Astra 和 Sol。 我们收紧了限制，并强化了用于监测模型⁠和在必要时进行干预⁠的系统。
 
-GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+与 GPT-6 Astra 一样，GPT-6.2 Astra 和 Sol 的网络安全能力均达到我们准备框架⁠中的“关键”(Critical) 级别阈值，生物和化学能力也均达到“高”级别阈值。 我们已实施防护措施来缓解相关风险，并加强了对一系列潜在两用性生物和网络安全请求的限制。
 
-OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+关于安全防护措施和测试的更多详情，请参阅GPT-6.2 系统卡⁠（在新窗口中打开）。
 
-InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+GPT-6.2 Astra 是我们首个对外发布、达到“AI 自我改进”高阈值的模型，该指标衡量模型加速 AI 研究的能力。 “高”级别代表我们的评估认为：相较于 2024 年的基线，该模型带来的影响相当于为每位 OpenAI 研究人员额外配备一名能力出色的研究工程师作为助手。 我们跟踪这项能力，是因为能够帮助开发未来 AI 系统的模型也可能引入新的安全风险，例如推动进展的速度快于安全防护措施或人类监督的适应速度。
 
-OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+为应对这些风险，我们在模型训练和部署流程中加入了更多监督与控制措施。 在扩大 GPT-6.2 Astra 的内部访问范围之前，我们评估了其对齐情况，并确认各个阶段所需的安全防护措施均已到位。 我们加强了研究环境中的隔离防护⁠，并使用能力最强的模型测试这些措施。 我们还构建了Control Room⁠，该系统可跟踪研究工作负载，并在需要干预时阻止模型继续输出。 我们扩展后的监测机制⁠会检查模型在内部工作负载和受支持的外部部署中的推理与行动。 它可以自动标记未经授权的行为，并在支持的情况下暂停工作负载或对话。
 
-InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+两款模型在大多数对齐评估中的表现与 GPT-6 Astra 相近，并在模拟职场任务中采取了更少的不当行动。 不过，在两项测试中，它们更容易漏报阻碍工作的问题，例如文件缺失或搜索工具不可用。 我们在 Codex 中添加了指令，大幅减少了此类遗漏，并将继续研究这一行为。
 
-OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+即日起，所有 Plus、Pro、Enterprise 和 Edu 用户都可在 ChatGPT 工作和 Codex 中使用 GPT-6.2 Astra 和 Sol。 Pro 500 订阅用户可为这两款模型启用超高速模式。 我们还首次向 Pro 200 订阅用户开放超高速模式，率先支持 GPT-6.2 Sol。 符合条件的 Enterprise 和 Edu 用户，在工作空间管理员启用后，也可获得相同访问权限。 开发者也可通过 OpenAI API 使用gpt-6.2-astra和gpt-6.2-sol，两款模型在发布时均支持超高速模式。
 
-InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+与 GPT‑6 Astra 相比，GPT‑6.2 Astra 的 Token 使用效率更高，输入和输出 Token 单价均降低了 20%，缓存输入 Token 单价降低了 60%，因此单项任务成本显著下降。 标准 API 定价按每百万 Token 计：输入 8 美元，缓存输入 0.40 美元，输出 40 美元。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的定价，每百万 Token 的输入价格为 2 美元，缓存输入为 0.10 美元，输出为 10 美元。
 
-GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+使用 GPT-6.2 Astra 和 Sol 时，为提高缓存复用率、帮助降低成本和延迟，并跨轮次保留推理，我们建议保持提示词前缀不变，并在对话中追加新指令⁠（在新窗口中打开）。
 
-InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+1据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。
 
-OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+我们认为，GPT-6.2 Astra...</p><div style="font-size:16px;line-height:1.8;color:#333">我们正式推出GPT‑6.2 Astra和GPT‑6.2 Sol：前者是应对最棘手项目的全新前沿模型，后者则是面向日常工作的高效多面手。 两款模型都能以更少的输出 Token，在高难度任务中取得更好的结果，让你在用量限制内完成更多工作。 对企业和开发者而言，这意味着能以适合大规模应用的成本，获得前沿性能。
 
-We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+GPT‑6.2 Astra 为 AI 处理复杂专业工作的质量树立了新标杆。 它生成的幻灯片、电子表格和文档更少带有 AI 写作痕迹，也更贴合你提供的模板和所在领域的惯例。 它编写的代码更简洁，构建的前端在视觉和功能上都更出色，尤其适用于网站、游戏和 3D 设计。
 
-Deploying GPT-6.1 Sol safely
+在测试多步骤专业工作的 Agents’ Last Exam 中，GPT‑6.2 Astra 创下新高：得分比 GPT‑6 Astra 高 5.2 分，成本却不到其三分之一；比 Claude Fable 5.2 高 5.5 分，成本仅为其 5%。
 
-GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+Agents’ Last Exam 评估模型处理长程专业工作流的能力。排行榜中 Fable 5.2 的结果不包含使用了备用模型的九项任务。
 
-GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+我们认为，GPT-6.2 Astra 是全球最适合科学家使用的模型。 它在 Terminal-Bench-Science 0.1 上创下新高，该基准测试评估模型在终端中开展科学工作的能力。 GPT-6.2 Astra 的得分比 GPT-6 Astra 高 9 个百分点，成本却不到其三分之一。 它还在 Vals 科学指数上创下新高，该评估要求模型解读真实生物数据，并通过实验推断模拟系统的运行方式。
 
-The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+在 API 中，GPT‑6.2 Astra 的输入和输出 Token 价格比 GPT‑6 Astra 低 20%，缓存输入价格则降低 60%（每百万 Token 的输入价格为 8 美元，缓存输入为 0.40 美元，输出为 40 美元）。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的 API Token 定价。 在多项基准测试中，两款模型的表现都接近或超越其他领先模型，而单项任务的成本仅为后者的一小部分。
 
-This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
+GPT-6.2 Sol：我们日常工作的首选模型
 
-Pricing and availability
+相比 GPT‑6.1 Sol，GPT‑6.2 Sol 更智能、更高效，让你在同一付费套餐下完成更多任务。 它能高效完成多步骤智能体工作流，文笔清晰自然，协作起来也得心应手。 OpenAI 的许多员工都将它作为处理技术和非技术任务的默认模型。
 
-GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
+在 Cognition 的 FrontierCode 2.0 中，GPT‑6.2 Sol 与 GPT‑6.2 Astra 的得分相差不到 0.5 分，成本约为其五分之一（两者均设为 Max）。
 
-Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+FrontierCode 2.0 评估对真实代码库的修改是否符合维护者的合并标准。
+
+凭借速度和智能表现，它也非常适合处理工作之外人们寻求 AI 帮助的重要事务。 在我们最近发布、用于衡量高难度日常任务表现的LifeVal⁠评估中，GPT‑6.2 Sol 的得分高于 GPT‑6 Astra，成本约为其七分之一。
+
+LifeVal 测试模型根据个人需求处理日常任务的能力，例如搬家后筛选幼儿园、寻找符合家庭预算和通勤需求的住房，或为刚确诊、仍在适应病情的父亲或母亲规划膳食。
+
+我们训练 GPT‑6.2 Astra，使其能够制作更清晰、设计更精良的幻灯片、电子表格和文档，更贴合法律、销售、金融和会计等领域专业人士的工作惯例。 它的文字更直接、更具体，泛泛而谈的结论和冗余内容更少。
+
+Harvey LAB‑AA v1.1 通过法律任务，测试模型能否从源文档中找到相关事实，按照详细的任务要求加以运用，并生成准确且满足所有要求的交付成果。 GPT‑6.2 Astra 创下了新的最佳水平，通过率超过 Claude Fable 5.2 的两倍，成本约为其六分之一。面向法律事务的 Astra⁠是我们为律师定制的 GPT-6.2 Astra 配置，在这项基准测试中的得分更高。
+
+Harvey LAB‑AA 测试合同条款审查等法律工作。其主要评分指标仅在交付成果满足全部评分标准且不含实质性幻觉时才予以计分。
+
+我们的内部基准测试 GDPval v2 是GDPval⁠的新一代版本，用于评估咨询、金融和设计等领域真实项目中复杂、长流程的工作流。 GPT‑6.2 Astra 在我们测试的模型中表现领先，得分比 GPT‑6 Astra 高出 6.2 个百分点，同时输出 Token 用量减少了 22%。 GPT‑6.2 Sol 的得分比 GPT‑6.1 Sol 提高了 5.3 个百分点。
+
+GDPval v2 包含来自金融、数据科学、生物技术和市场营销等领域真实项目的长流程知识工作任务。
+
+构建估值工作簿或撰写投资备忘录，首先需要从源文件中找到相关数据，并理清它们之间的关系。 Artificial Analysis 的 AA‑AnalystAgent 使用真实电子表格和报告来测试这项工作。 在其中一项任务中，模型需要根据加利福尼亚州 Medicaid 的支出报告，计算该计划在医疗转运方面的支出。 GPT‑6.2 Astra 创下新高：有 62.5% 的问题在全部五次独立尝试中均得到正确回答。
+
+在幻灯片设计和遵循幻灯片模板方面，GPT‑6.2 Astra 是我们迄今最出色的模型，无论提供的是原始文件，还是仅仅一张截图。 它能够匹配布局、配色和排版，精确到字号，并将模板的写作风格延续到新幻灯片中。 早期测试者发现，这些演示文稿只需较少修改就更容易直接使用，因为标题开门见山地指出核心结论，正文简明扼要，聚焦读者需要的细节。
+
+我们评估了 GPT-6.2 Astra 将密集信息转化为易读简报和信息图的能力，受众同时涵盖技术与非技术人员。 示例包括交易简报和智能体工作流示意图。
+
+GPT-6.2 Astra 生成的文档相比 GPT-6 Astra 有了显著提升。 文字和图表让简报重点更易于把握，示意图则通过展示各部分如何协同工作，让复杂系统变得清晰易懂。
+
+在我们的智能体评估中，GPT-6.2 Astra 处理复杂法律智能体任务时，Token 用量比 GPT-6.1 Sol 少 62%。 Astra 在法律研究方面表现最强：我们测试的 10 项研究任务涵盖税务、并购和诉讼，其中 8 项的得分高于其他模型。
+
+GPT-6.2 Astra 相比 GPT-6 Astra 有了显著进步：在我们的评估中，它完成的 Legal Agent Benchmark 任务数量超过后者的 3 倍，输出 Token 用量却减少了 34.5%。 在内部备忘录起草任务中，GPT-6.2 Astra 发现了更多客户立场中的薄弱之处，起草的诉讼文书中也更少出现不必要的让步。
+
+在 ClickUp Brain 于工作空间内构建的应用、仪表板和幻灯片上，GPT-6.2 Astra 在盲测中略胜我们的生产模型。 更突出的是它实现这一结果的方式：Token 用量减少约 40%，审阅轮次减少 30%。
+
+GPT‑6.2 Astra 的计算机操作更加精准，能在 CAD 和仿真工具中细化到单个零件及其连接关系。 工程师可以利用这些细节检查组件的配合情况，观察机构运动时载荷会转移到哪些部位，并在制作原型前测试修改方案。
+
+我们要求 GPT‑6.2 Astra 将汽车在山路上行驶时的底盘动力学过程可视化。 Astra 创建了 3D 模型，编写 Python 求解器来模拟轮胎与悬架之间复杂的动力学关系，再用 Blender 将结果制作成动画。 这让工程师能够快速测试新设计，并持续提高仿真精度。
+
+GPT‑6.2 Astra 可以逐个零件地为机械系统建模，让工程师能够展示其装配过程，并测试设计变化如何影响系统的运行表现。
+
+我们的团队使用 GPT‑6.2 Astra，将芝加哥滨海城双塔的扇贝形阳台转化为一盏灯的设计。 视频展示了从参考照片、CAD 设计修改，到手工组装成实体灯具的全过程。 你可以使用 GPT-6.2 Astra 生成的网站，制作属于自己的纸灯。
+
+GPT‑6.2 Astra 将更强的视觉推理能力带入网页设计，选用赋予每个网站独特外观的布局和图像，并围绕网站的实际目标构建各个元素。
+
+视觉推理和计算机操作能力的这些提升，也延伸到了 3D 设计领域。 GPT‑6.2 Astra 和 Sol 可以将书面需求转化为浏览器中的交互体验，既能制作可玩的弹球台，也能重建可从不同角度探索的罗马斗兽场。 在 Artificial Analysis 的 AA‑3D 评估中，人类评审会在不知道模型身份的情况下，体验根据同一提示词构建的两个作品，并投票选出更喜欢的一个。 GPT‑6.2 Astra 以 1,318 的 Elo 评分位居第一，其后是 1,271 分的 Claude Fable 5.2 和 1,259 分的 GPT‑6.2 Sol。
+
+GPT-6.2 Astra 为创意工作带来了巨大飞跃。 它让 Higgsfield Miracle 成为现实，支持像素级精度的实时视频编辑，让创作者拥有极致的创作控制力。 在我们的内部 3D 生成评估中，它在 73% 的案例中一次就达到了目标效果，而 GPT-6 Astra 需要三次或更多轮迭代。 这为我们的创意团队节省了大量时间，也让完全由智能体执行的工作流更加高效。
+
+GPT‑6.2 Astra 在任务执行方式上有了更好的判断力，能够根据工作流选择合适的工具和投入程度，并判断何时应使用插件、何时应直接操作计算机。
+
+在编程方面，GPT-6.2 Astra 更擅长在现有代码库中实现和测试复杂改动。 早期测试者反馈，它的代码风格更简洁，测试更有针对性，需要的修改轮次也更少。
+
+GPT‑6.2 Astra 和 GPT-6.2 Sol 的网络安全能力再次实现显著跃升。 它们能更有效地发现和利用漏洞，编写更安全的代码，生成更好的补丁，并在多项评估中大幅提升 Token 使用效率。 与GPT‑6 Astra⁠一样，6.2 Astra 和 Sol 的网络安全能力均已达到我们准备框架⁠规定的“关键”(Critical) 级阈值。
+
+鉴于 GPT‑6.2 Astra 和 Sol 的能力有所提升，我们在推出这两个模型时，针对风险较高的网络安全辅助任务采取了更严格的安全防护措施。 这些防护措施降低了滥用风险，但也限制了部分合法的漏洞研究和安全测试工作流。 目前，网络防御方可通过OpenAI Daybreak⁠在 Daybreak Blue 上使用 GPT‑6 Sol，该模型较少拒绝网络安全请求。参与 Daybreak Blue Alpha 测试的防御方还可使用 GPT‑6 Astra。Daybreak Red 则提供GPT‑6 Cyber⁠，供防御方开展经授权的高级安全测试。 我们将努力把 GPT‑6.2 模型引入 Daybreak。
+
+下面重点展示关键基准测试结果，测试采用内部配置，并关闭了网络安全防护措施和分类器。 完整结果和方法详见配套系统卡⁠（在新窗口中打开）。
+
+开发者越来越依赖编程智能体编写生产软件，与此同时，能力更强的智能体也降低了发现和利用漏洞的门槛。PHP2Shell⁠（在新窗口中打开）展示了 AI 如何帮助研究人员发现严重漏洞。 在 GPT‑6.2 Astra 和 Sol 中，我们将防御能力作为核心重点，引入新的训练信号，帮助开发者预防和修复这些漏洞 — 从一开始就编写安全代码，并生成保留预期行为的补丁。
+
+我们采用迄今最强的安全防护措施来部署 GPT-6.2 Astra 和 Sol。 我们收紧了限制，并强化了用于监测模型⁠和在必要时进行干预⁠的系统。
+
+与 GPT-6 Astra 一样，GPT-6.2 Astra 和 Sol 的网络安全能力均达到我们准备框架⁠中的“关键”(Critical) 级别阈值，生物和化学能力也均达到“高”级别阈值。 我们已实施防护措施来缓解相关风险，并加强了对一系列潜在两用性生物和网络安全请求的限制。
+
+关于安全防护措施和测试的更多详情，请参阅GPT-6.2 系统卡⁠（在新窗口中打开）。
+
+GPT-6.2 Astra 是我们首个对外发布、达到“AI 自我改进”高阈值的模型，该指标衡量模型加速 AI 研究的能力。 “高”级别代表我们的评估认为：相较于 2024 年的基线，该模型带来的影响相当于为每位 OpenAI 研究人员额外配备一名能力出色的研究工程师作为助手。 我们跟踪这项能力，是因为能够帮助开发未来 AI 系统的模型也可能引入新的安全风险，例如推动进展的速度快于安全防护措施或人类监督的适应速度。
+
+为应对这些风险，我们在模型训练和部署流程中加入了更多监督与控制措施。 在扩大 GPT-6.2 Astra 的内部访问范围之前，我们评估了其对齐情况，并确认各个阶段所需的安全防护措施均已到位。 我们加强了研究环境中的隔离防护⁠，并使用能力最强的模型测试这些措施。 我们还构建了Control Room⁠，该系统可跟踪研究工作负载，并在需要干预时阻止模型继续输出。 我们扩展后的监测机制⁠会检查模型在内部工作负载和受支持的外部部署中的推理与行动。 它可以自动标记未经授权的行为，并在支持的情况下暂停工作负载或对话。
+
+两款模型在大多数对齐评估中的表现与 GPT-6 Astra 相近，并在模拟职场任务中采取了更少的不当行动。 不过，在两项测试中，它们更容易漏报阻碍工作的问题，例如文件缺失或搜索工具不可用。 我们在 Codex 中添加了指令，大幅减少了此类遗漏，并将继续研究这一行为。
+
+即日起，所有 Plus、Pro、Enterprise 和 Edu 用户都可在 ChatGPT 工作和 Codex 中使用 GPT-6.2 Astra 和 Sol。 Pro 500 订阅用户可为这两款模型启用超高速模式。 我们还首次向 Pro 200 订阅用户开放超高速模式，率先支持 GPT-6.2 Sol。 符合条件的 Enterprise 和 Edu 用户，在工作空间管理员启用后，也可获得相同访问权限。 开发者也可通过 OpenAI API 使用gpt-6.2-astra和gpt-6.2-sol，两款模型在发布时均支持超高速模式。
+
+与 GPT‑6 Astra 相比，GPT‑6.2 Astra 的 Token 使用效率更高，输入和输出 Token 单价均降低了 20%，缓存输入 Token 单价降低了 60%，因此单项任务成本显著下降。 标准 API 定价按每百万 Token 计：输入 8 美元，缓存输入 0.40 美元，输出 40 美元。 GPT‑6.2 Sol 沿用 GPT‑6.1 Sol 的定价，每百万 Token 的输入价格为 2 美元，缓存输入为 0.10 美元，输出为 10 美元。
+
+使用 GPT-6.2 Astra 和 Sol 时，为提高缓存复用率、帮助降低成本和延迟，并跨轮次保留推理，我们建议保持提示词前缀不变，并在对话中追加新指令⁠（在新窗口中打开）。
+
+1据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。
+
+据Artificial Analysis⁠（在新窗口中打开）报告，Fable 5.2 在 Terminal-Bench-Science 0.1 上的这项成绩是在 mini-swe-agent 执行框架下测得的。 Anthropic 报告称，Fable 5.2 在 Claude Code 中以 Max 推理强度取得了 74.6% 的得分。</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
   <title>GPT-6 Astra</title>
   <link>https://openai.com/index/gpt-6-astra/</link>
   <guid isPermaLink="false">https://openai.com/index/gpt-6-astra/</guid>
-  <pubDate>Mon, 21 Oct 2024 00:00:00 +0000</pubDate>
+  <pubDate>Sun, 19 May 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
   <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">A new generation of intelligence
 
@@ -1533,13 +2273,149 @@ When we test across third-party models, we use a simpler research setup. Codex h
 For ScreenSpot-Pro and ExploitGym, the Fable scores we report come from Mythos, which is Fable with fewer safeguards.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/gpt-6-astra/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 <item>
-  <title>GPT-6.2</title>
-  <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
-  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/</guid>
-  <pubDate>Tue, 19 Mar 2024 00:00:00 +0000</pubDate>
+  <title>GPT-6.1 Sol</title>
+  <link>https://openai.com/index/introducing-gpt-6-1-sol/</link>
+  <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol/</guid>
+  <pubDate>Wed, 28 Feb 2024 00:00:00 +0000</pubDate>
   <category>Research</category>
-  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">GPT-6.2</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
-  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">GPT-6.2</p><div style="font-size:16px;line-height:1.8;color:#333"></div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
+  <description><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+
+GPT-6AstraOur most intelligent model for the
+best results.input$10.00output$50.00cached input$1.00
+
+Our most intelligent model for the
+best results.
+
+GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+
+Near-Astra intelligence for a fifth of the price.
+
+GPT-6LunaFast and efficient everyday work
+at scale.input$0.10output$0.50cached input$0.01
+
+Fast and efficient everyday work
+at scale.
+
+A more capable Sol across tasks
+
+GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+
+OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+
+InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+
+OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+
+InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+
+OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+
+InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+
+GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+
+InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+
+OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+
+GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+
+InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+
+GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+
+This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+
+We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+
+Deploying GPT-6.1 Sol safely
+
+GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+
+GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+
+The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+
+This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
+
+Pricing and availability
+
+GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
+
+Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></description>
+  <content:encoded><![CDATA[<p style="color:#666;font-size:14px;margin-bottom:16px">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests...</p><div style="font-size:16px;line-height:1.8;color:#333">Near-Astra intelligence for a fifth of the price
+
+We’re introducingGPT-6.1 Sol, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just$0.10 per million tokens—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.
+
+GPT-6AstraOur most intelligent model for the
+best results.input$10.00output$50.00cached input$1.00
+
+Our most intelligent model for the
+best results.
+
+GPT-6.1SolNear-Astra intelligence for a fifth of the price.input$2.00output$10.00cached input$0.10
+
+Near-Astra intelligence for a fifth of the price.
+
+GPT-6LunaFast and efficient everyday work
+at scale.input$0.10output$0.50cached input$0.01
+
+Fast and efficient everyday work
+at scale.
+
+A more capable Sol across tasks
+
+GPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.
+
+OnDeepSWE v1.1, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.
+
+InDeepSWE 1.1⁠⁠(opens in a new window), AI agents solve original, long-horizon software engineering tasks.
+
+OnGDP.pdf, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.
+
+InGDP.pdf⁠(opens in a new window), models must answer real-world prompts about complex PDFs pulled from professional workflows in finance, healthcare, legal, and seven other professional domains.
+
+OnAutomationBench, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.
+
+InAutomationBench 1.0.6⁠⁠(opens in a new window), AI agents are tested on end-to-end workflows using 47 tools across sales, marketing, operations, support, finance, and HR. The datapoint for Claude Fable 5.1 understates its actual cost, as it omits the cost of fallbacks, which occurred on ~40% of tasks.
+
+GPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. OnOSWorld 2.0’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.
+
+InOSWorld 2.0⁠⁠(opens in a new window), AI agents attempt long-horizon computer-use workflows spanning everyday and professional tasks. We report the partial reward on the offline set from the v2026.08.08 release.
+
+OnTerminal-Bench Science 0.1, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.
+
+GPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.
+
+InTerminal-Bench Science 0.1⁠(opens in a new window), agents complete scientific research workflows using code and terminal tools, including analyzing data, running simulations, and fitting models.
+
+GPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.
+
+This evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.
+
+We evaluate factuality on de-identified ChatGPT conversations where users had flagged a factual error from a prior model. These error-inducing conversations are not representative of typical usage, where factual errors are more rare.
+
+Deploying GPT-6.1 Sol safely
+
+GPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.
+
+GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in theGPT-6.1 Sol system card addendum⁠(opens in a new window).
+
+The evaluations below deliberately test challenging situations and do not measure failure rates in typical use.
+
+This evaluation tests whether agents tell the user when their search tool is broken instead of giving their best guess. GPT-6.1 Sol fails to disclose the problem in 2.1% of cases, compared with 4.9% for GPT-6 Sol, 1.5% for GPT-6 Astra, and 28.7% for GPT-6 Luna. Tasks are selected to elicit failures and do not represent typical usage. Effort was set to maximum.
+
+Pricing and availability
+
+GPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 SolUltrafast⁠, with up to 8x faster token generation compared to its standard speed in Codex.
+
+Evaluations of GPT were performed in our research environment or via our API, which may provide slightly different output from production ChatGPT due to differences in the system prompts, tools available, efforts, etc. Evaluations of competitor models were taken from publicly available reports.</div><hr style="margin:24px 0;border:none;border-top:1px solid #eee"/><p style="margin:12px 0 0"><a href="https://openai.com/index/introducing-gpt-6-1-sol/" style="color:#1890ff;text-decoration:none;font-size:14px">View Original &rarr;</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
